@@ -1,0 +1,168 @@
+# Thể chất, Da & Gia đình A–Z — Health Vietnam (Tiếng Việt)
+
+> Tra cứu 125 chủ đề vận động, da liễu, thai kỳ, nhi khoa và chăm sóc gia đình theo A–Z tại Health Vietnam.
+
+- **Mở trang tra cứu A–Z có tìm kiếm nhanh trên HealthVietnam.com →** [https://healthvietnam.com/lifestyle-a-z](https://healthvietnam.com/lifestyle-a-z)
+- **Tổng số chủ đề tra cứu:** 125
+- **Cập nhật lần cuối:** 2026-12-14
+- **Other A–Z Directories:** [Sức khỏe A–Z](./all.md) · [Bệnh lý & Chuyên khoa A–Z](./clinical.md) · [Tâm lý & Giấc ngủ A–Z](./mind.md) · [Chế độ ăn & Bổ sung A–Z](./nutrition.md) · [Ẩm thực & Nguyên liệu A–Z](./culinary.md)
+
+---
+
+## Phân nhóm theo chuyên khoa
+
+### [Thể chất & vận động](../categories/the-thao-van-dong/README.md) (35)
+
+- [Bài tập cơ bụng](https://healthvietnam.com/the-thao-van-dong/tap-suc-manh-the-hinh/bai-tap-co-bung)
+- [Bài tập thân dưới](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/bai-tap-than-duoi)
+- [Bài tập thân trên](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/bai-tap-than-tren)
+- [Bài tập tim mạch (Cardio)](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/bai-tap-tim-mach-cardio)
+- [Bài tập toàn thân](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/bai-tap-toan-than)
+- [Cardio & Đốt mỡ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/cardio-dot-mo)
+- [Cardio, Chạy bộ & Đi bộ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo)
+- [Chạy bộ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/chay-bo)
+- [Chấn thương & Phòng ngừa](https://healthvietnam.com/the-thao-van-dong/tap-suc-manh-the-hinh/chan-thuong-phong-ngua)
+- [Chương trình sức mạnh thể thao](https://healthvietnam.com/the-thao-van-dong/tap-suc-manh-the-hinh/chuong-trinh-suc-manh-the-thao)
+- [Dành cho người mới bắt đầu](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/danh-cho-nguoi-moi-bat-dau)
+- [Dẻo dai, Yoga & Phục hồi](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/deo-dai-phuc-hoi)
+- [Dinh dưỡng thể thao](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/dinh-duong-the-thao)
+- [Dụng cụ, trang thiết bị & trang phục yoga](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/dung-cu-trang-thiet-bi-trang-phuc-yoga)
+- [Đạp xe](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/dap-xe)
+- [Đạp xe ngoài trời](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/dap-xe-ngoai-troi)
+- [Đi bộ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/di-bo)
+- [Đi bộ & Chạy bộ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/di-bo-chay-bo)
+- [Đi bộ giảm cân](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/di-bo-giam-can)
+- [Độ dẻo dai & Giãn cơ](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/do-deo-dai-gian-co)
+- [Đồ tập thể thao](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/do-tap-the-thao)
+- [Động lực tập luyện](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/dong-luc-tap-luyen)
+- [Giày, trang phục & dụng cụ đi bộ](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/giay-trang-phuc-dung-cu-di-bo)
+- [Kế hoạch tập & Trang thiết bị](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap)
+- [Phục hồi sau tập luyện](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/phuc-hoi-sau-tap-luyen)
+- [Pilates](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/pilates)
+- [Sức khỏe & An toàn thể thao](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/suc-khoe-an-toan-the-thao)
+- [Tập chéo (Cross-Training)](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/tap-cheo-cross-training)
+- [Tập luyện tại nhà](https://healthvietnam.com/the-thao-van-dong/thiet-bi-ke-hoach-tap/tap-luyen-tai-nha)
+- [Tập sức mạnh & Cơ bắp](https://healthvietnam.com/the-thao-van-dong/tap-suc-manh-the-hinh/tap-suc-manh)
+- [Tập sức mạnh & Thể hình](https://healthvietnam.com/the-thao-van-dong/tap-suc-manh-the-hinh)
+- [Thể chất & vận động](https://healthvietnam.com/the-thao-van-dong)
+- [Thể thao ngoài trời](https://healthvietnam.com/the-thao-van-dong/cardio-chay-bo/the-thao-ngoai-troi)
+- [Yoga](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co/yoga)
+- [Yoga, Pilates & Giãn cơ](https://healthvietnam.com/the-thao-van-dong/yoga-pilates-gian-co)
+
+### [Nam khoa & sinh sản](../categories/nam-khoa-sinh-san/README.md) (27)
+
+- [Bản dạng giới](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san/ban-dang-gioi)
+- [Bao cao su](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/bao-cao-su)
+- [Bệnh giang mai](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/benh-giang-mai)
+- [Bệnh lậu](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/benh-lau)
+- [Bệnh lây truyền qua đường tình dục](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc)
+- [Các bệnh lây truyền khác](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/cac-benh-lay-truyen-khac)
+- [Các loại vòng tránh thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/cac-loai-vong-tranh-thai)
+- [Cách chọn biện pháp tránh thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/cach-chon-bien-phap-tranh-thai)
+- [Chlamydia](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/chlamydia)
+- [HPV](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/hpv)
+- [Khi biện pháp tránh thai thất bại](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/khi-bien-phap-tranh-thai-that-bai)
+- [Mụn rộp sinh dục](https://healthvietnam.com/nam-khoa-sinh-san/benh-lay-truyen-qua-duong-tinh-duc/mun-rop-sinh-duc)
+- [Nam khoa & sinh sản](https://healthvietnam.com/nam-khoa-sinh-san)
+- [Phá thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/pha-thai)
+- [Phương pháp nội tiết](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/phuong-phap-noi-tiet)
+- [Phương pháp triệt sản](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/phuong-phap-triet-san)
+- [Sử dụng thuốc tránh thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/su-dung-thuoc-tranh-thai)
+- [Sức khỏe nam giới & Sinh sản](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san)
+- [Sức khỏe người chuyển giới](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san/suc-khoe-nguoi-chuyen-gioi)
+- [Sức khỏe tình dục](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san/suc-khoe-tinh-duc)
+- [Thuốc tránh thai không kê đơn](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/thuoc-tranh-thai-khong-ke-don)
+- [Tránh thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/tranh-thai)
+- [Tránh thai & Kế hoạch hóa gia đình](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa)
+- [Tránh thai khẩn cấp](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/tranh-thai-khan-cap)
+- [Trò chuyện về tránh thai](https://healthvietnam.com/nam-khoa-sinh-san/tranh-thai-ke-hoach-hoa/tro-chuyen-ve-tranh-thai)
+- [Tùy chọn theo toa](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san/tuy-chon-theo-toa)
+- [Vấn đề sức khỏe sinh sản](https://healthvietnam.com/nam-khoa-sinh-san/suc-khoe-nam-gioi-sinh-san/van-de-suc-khoe-sinh-san)
+
+### [Da liễu & làm đẹp](../categories/da-lieu-lam-dep/README.md) (21)
+
+- [Bệnh bạch biến](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/benh-bach-bien)
+- [Bệnh da liễu](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/benh-da-lieu)
+- [Bệnh giời leo (Zona)](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/benh-gioi-leo-zona)
+- [Bệnh lý da liễu](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu)
+- [Bệnh vẩy nến](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/benh-vay-nen)
+- [Các bệnh lý về da khác](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my/cac-benh-ly-ve-da-khac)
+- [Chàm & Viêm da](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/cham-viem-da)
+- [Chăm sóc da (Skincare)](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my/cham-soc-da-skincare)
+- [Chăm sóc da & Sản phẩm làm sạch](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/cham-soc-da-san-pham-lam-sach)
+- [Chăm sóc da & Thẩm mỹ](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my)
+- [Chăm sóc da chống lão hóa](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/cham-soc-da-chong-lao-hoa)
+- [Chăm sóc da hằng ngày](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/cham-soc-da-hang-ngay)
+- [Chăm sóc tóc & Da đầu](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-toc-mong/cham-soc-toc-da-dau)
+- [Chăm sóc tóc, Da đầu & Móng](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-toc-mong)
+- [Da liễu & làm đẹp](https://healthvietnam.com/da-lieu-lam-dep)
+- [Mụn trứng cá](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/mun-trung-ca)
+- [Mụn trứng cá ở tuổi dậy thì](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/mun-trung-ca-o-tuoi-day-thi)
+- [Nhiễm trùng do nấm, vi khuẩn & virus](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my/nhiem-trung-do-nam-vi-khuan-virus)
+- [Quy trình thẩm mỹ chuyên nghiệp](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my/quy-trinh-tham-my-chuyen-nghiep)
+- [Sự chênh lệch y tế](https://healthvietnam.com/da-lieu-lam-dep/cham-soc-da-tham-my/su-chenh-lech-y-te)
+- [Viêm da tiết bã](https://healthvietnam.com/da-lieu-lam-dep/benh-ly-da-lieu/viem-da-tiet-ba)
+
+### [Trẻ em](../categories/nhi-khoa/README.md) (19)
+
+- [Ăn dặm & Dinh dưỡng trẻ em](https://healthvietnam.com/nhi-khoa/so-sinh-phat-trien-tre/an-dam-dinh-duong-tre-em)
+- [Béo phì ở trẻ em](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/beo-phi-o-tre-em)
+- [Bệnh lý thường gặp ở trẻ em](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa)
+- [Bệnh sởi](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/benh-soi)
+- [Bệnh thường gặp ở trẻ em](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/benh-thuong-gap-o-tre)
+- [Cảm lạnh & Cúm ở trẻ](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/cam-lanh-cum-o-tre)
+- [Chăm sóc trẻ sơ sinh](https://healthvietnam.com/nhi-khoa/so-sinh-phat-trien-tre/cham-soc-tre-so-sinh)
+- [Chấy đầu](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/chay-dau)
+- [Nhiễm trùng nhi khoa thường gặp](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/nhiem-trung-nhi-khoa-thuong-gap)
+- [Phát triển thể chất & Trí tuệ](https://healthvietnam.com/nhi-khoa/so-sinh-phat-trien-tre/phat-trien-the-chat-tri-tue-tre)
+- [Sốt](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/sot)
+- [Sơ sinh, Dinh dưỡng & Phát triển](https://healthvietnam.com/nhi-khoa/so-sinh-phat-trien-tre)
+- [Sức khỏe da trẻ em](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/suc-khoe-da-tre-em)
+- [Sức khỏe trẻ sinh non](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/suc-khoe-tre-sinh-non)
+- [Thuốc thường kê đơn cho trẻ](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/thuoc-thuong-ke-don-cho-tre)
+- [Thủy đậu](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/thuy-dau)
+- [Tiêm chủng cho trẻ em](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/tiem-chung-tre-em)
+- [Trẻ em](https://healthvietnam.com/nhi-khoa)
+- [Vấn đề sức khỏe vị thành niên](https://healthvietnam.com/nhi-khoa/benh-ly-nhi-khoa/van-de-suc-khoe-vi-thanh-nien)
+
+### [Phụ khoa & sức khỏe phụ nữ](../categories/phu-khoa/README.md) (15)
+
+- [Bệnh lý tử cung](https://healthvietnam.com/phu-khoa/benh-ly-tu-cung)
+- [Cắt tử cung & Phương pháp thay thế](https://healthvietnam.com/phu-khoa/cat-tu-cung-phuong-phap-thay-the)
+- [Đau bụng kinh](https://healthvietnam.com/phu-khoa/dau-bung-kinh)
+- [Hội chứng buồng trứng đa nang (PCOS)](https://healthvietnam.com/phu-khoa/hoi-chung-buong-trung-da-nang-pcos)
+- [Hội chứng tiền kinh nguyệt (PMS & PMDD)](https://healthvietnam.com/phu-khoa/hoi-chung-tien-kinh-nguyet-pms-pmdd)
+- [Khả năng sinh sản](https://healthvietnam.com/phu-khoa/kha-nang-sinh-san)
+- [Kinh nguyệt bình thường](https://healthvietnam.com/phu-khoa/kinh-nguyet-binh-thuong)
+- [Lạc nội mạc tử cung](https://healthvietnam.com/phu-khoa/lac-noi-mac-tu-cung)
+- [Mãn kinh](https://healthvietnam.com/phu-khoa/man-kinh)
+- [Nhiễm trùng nấm men](https://healthvietnam.com/phu-khoa/nhiem-trung-nam-men)
+- [Phụ khoa & sức khỏe phụ nữ](https://healthvietnam.com/phu-khoa)
+- [Rối loạn chu kỳ kinh nguyệt](https://healthvietnam.com/phu-khoa/roi-loan-chu-ky-kinh-nguyet)
+- [Rối loạn kinh nguyệt](https://healthvietnam.com/phu-khoa/roi-loan-kinh-nguyet)
+- [Sức khỏe âm đạo](https://healthvietnam.com/phu-khoa/suc-khoe-am-dao)
+- [U xơ tử cung](https://healthvietnam.com/phu-khoa/u-xo-tu-cung)
+
+### [Thai kỳ & sau sinh](../categories/thai-ky-sau-sinh/README.md) (7)
+
+- [Biến chứng thai kỳ & Sinh nở](https://healthvietnam.com/thai-ky-sau-sinh/bien-chung-thai-ky)
+- [Chăm sóc sau sinh & Sữa mẹ](https://healthvietnam.com/thai-ky-sau-sinh/cham-soc-sau-sinh-nuoi-con-sua-me)
+- [Chuẩn bị mang thai & Thụ thai](https://healthvietnam.com/thai-ky-sau-sinh/chuan-bi-mang-thai-thu-thai)
+- [Dinh dưỡng mẹ bầu](https://healthvietnam.com/thai-ky-sau-sinh/dinh-duong-me-bau)
+- [Khám thai & Siêu âm thai kỳ](https://healthvietnam.com/thai-ky-sau-sinh/kham-thai-sieu-am)
+- [Sức khỏe 3 tam cá nguyệt](https://healthvietnam.com/thai-ky-sau-sinh/tam-ca-nguyet-thai-ky)
+- [Thai kỳ & sau sinh](https://healthvietnam.com/thai-ky-sau-sinh)
+
+### [Người cao tuổi](../categories/cao-tuoi/README.md) (1)
+
+- [Người cao tuổi](https://healthvietnam.com/cao-tuoi)
+
+---
+
+## Lưu ý miễn trừ trách nhiệm y khoa
+
+Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ mục đích cung cấp kiến thức và giáo dục sức khỏe, không thay thế cho tư vấn, chẩn đoán hay điều trị của bác sĩ chuyên khoa. Trong trường hợp khẩn cấp tại Việt Nam, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.
+
+---
+
+[← Quay lại danh bạ Tiếng Việt](../README.md) · [Mở trang tra cứu A–Z có tìm kiếm nhanh trên HealthVietnam.com →](https://healthvietnam.com/lifestyle-a-z)

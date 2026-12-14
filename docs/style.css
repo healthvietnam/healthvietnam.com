@@ -1,0 +1,28 @@
+:root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--brand:#0f766e;--brand-dark:#115e59;--line:#e2e8f0}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:var(--brand-dark);color:#fff;padding:2.2rem 1rem}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1rem}
+header h1{margin:0 0 .5rem;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.25}
+header p{margin:0 0 1rem;color:#ccfbf1;max-width:78ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1rem}
+.btn{display:inline-block;padding:.55rem 1rem;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+nav.langbar{background:#fff;border-bottom:1px solid var(--line);padding:.65rem 1rem;font-size:.9rem}
+nav.langbar a{color:var(--brand-dark);text-decoration:none;margin-right:.9rem;font-weight:500}
+nav.langbar a:hover{text-decoration:underline}
+main{padding:1.8rem 0 3rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;margin-bottom:1.4rem}
+h2{margin:0 0 .8rem;font-size:1.3rem;color:var(--brand-dark)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1f5f9;font-weight:600}
+a{color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.9rem}
+.card{border:1px solid var(--line);border-radius:10px;padding:1rem;background:#fff}
+.card h3{margin:0 0 .35rem;font-size:1rem}
+.card p{margin:0 0 .6rem;color:var(--muted);font-size:.9rem}
+.badge{display:inline-block;background:#f0fdfa;color:var(--brand-dark);border:1px solid #99f6e4;border-radius:999px;padding:.15rem .55rem;font-size:.78rem;font-weight:600}
+footer{border-top:1px solid var(--line);padding:1.5rem 1rem;color:var(--muted);font-size:.88rem;background:#fff}
+@media (max-width:640px){table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border-bottom:none;padding:.25rem 0}tr{border-bottom:1px solid var(--line);padding:.6rem 0}}

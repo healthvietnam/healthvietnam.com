@@ -1,0 +1,54 @@
+# ဓာတ်မတည့်မှုနှင့် ကိုယ်ခံအား — Health Vietnam (မြန်မာဘာသာ)
+
+> ဓာတ်မတည့်မှုနှင့် ကိုယ်ခံအားကဏ္ဍတွင် အစားအစာဓာတ်မတည့်ခြင်း၊ ဆေးဝါးဓာတ်မတည့်ခြင်း၊ အင်ပျဉ်ထခြင်း၊ ပြင်းထန်ဓာတ်မတည့်ရှော့ခ်ဖြစ်ခြင်းနှင့် လူးပတ်စ်ကဲ့သို့ ကိုယ်ခံအားဆိုင်ရာရောဂါများကို ရှင်းလင်းထားပါသည်။ အရေပြားနှင့် သွေးဓာတ်မတည့်စစ်ဆေးမှုများ၊ ဓာတ်မတည့်ပျောက်ဆေးနှင့် အရေးပေါ်ဆေးဘေးကင်းစွာသုံးနည်းနှင့် ဓာတ်မတည့်အကြောင်းရင်းရှောင်ကြဉ်နည်းများကို လေ့လာနိုင်ပါသည်။ Health Vietnam ၏ လမ်းညွှန်များသည် ကိုယ်ခံအားဟန်ချက်ထိန်းသိမ်းရန်နှင့် ပြင်းထန်တုံ့ပြန်မှုအန္တရာယ်လျှော့ချရန် ကူညီပေးပါသည်။
+
+- **HealthVietnam.com တွင် အပြည့်အစုံ ဖတ်ရှုရန် →** [https://healthvietnam.com/my/allergies-immunity](https://healthvietnam.com/my/allergies-immunity)
+- **ဆောင်းပါးအရေအတွက်:** 4,485 ဆောင်းပါး
+- **အသေးစိတ် ခေါင်းစဉ်ခွဲများ:** 6
+- **နောက်ဆုံးပြင်ဆင်သည့်ရက်:** 2026-12-14
+- **အခြားဘာသာစကားဖြင့် ဖတ်ရှုရန်:** [Tiếng Việt](../../../vi/categories/di-ung-mien-dich/README.md) · [English](../../../en/categories/di-ung-mien-dich/README.md) · [简体中文](../../../zh/categories/di-ung-mien-dich/README.md) · [ภาษาไทย](../../../th/categories/di-ung-mien-dich/README.md) · [Bahasa Indonesia](../../../id/categories/di-ung-mien-dich/README.md) · [ພາສາລາວ](../../../lo/categories/di-ung-mien-dich/README.md) · [ភាសាខ្មែរ](../../../km/categories/di-ung-mien-dich/README.md) · **မြန်မာဘာသာ**
+
+---
+
+## အသေးစိတ် ခေါင်းစဉ်ခွဲများ
+
+| ကဏ္ဍ | ပါဝင်သော သီးသန့်ခေါင်းစဉ်များ | Curated Guides | တရားဝင် ဝဘ်စာမျက်နှာ |
+| :--- | :---: | :---: | :--- |
+| [လူးပတ်စ် ကိုယ်ခံအားစနစ်ရောဂါ](./benh-lupus-ban-do.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/lupus](https://healthvietnam.com/my/allergies-immunity/lupus) |
+| [ကိုယ်ခံအားစနစ်ဆိုင်ရာရောဂါများ](./benh-tu-mien.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/autoimmune-conditions](https://healthvietnam.com/my/allergies-immunity/autoimmune-conditions) |
+| [အဖြစ်များသော ဓာတ်မတည့်မှုအမျိုးအစားများ](./cac-loai-di-ung-pho-bien.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/common-food-allergies](https://healthvietnam.com/my/allergies-immunity/common-food-allergies) |
+| [အရေပြားဓာတ်မတည့်မှုများ](./di-ung-da.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/skin-allergies-overview](https://healthvietnam.com/my/allergies-immunity/skin-allergies-overview) |
+| [တိရစ္ဆာန်နှင့် အင်းဆက်ဓာတ်မတည့်မှုများ](./di-ung-dong-vat-con-trung.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/animal-and-insect-allergies](https://healthvietnam.com/my/allergies-immunity/animal-and-insect-allergies) |
+| [နှာခေါင်းနှင့် မျက်စိဓာတ်မတည့်မှုများ](./di-ung-mui-mat.md) | 0 | — | [https://healthvietnam.com/my/allergies-immunity/nose-and-eye-allergies](https://healthvietnam.com/my/allergies-immunity/nose-and-eye-allergies) |
+
+
+
+---
+
+## ဆက်စပ် ကျန်းမာရေးတွက်ချက်ကိရိယာများ
+
+- [BMI၊ BMR နှင့် TDEE တွက်ချက်ကိရိယာ (WHO အာရှ-ပစိဖိတ် စံနှုန်း)](../../calculators/bmi.md) — WHO အာရှ-ပစိဖိတ် စံနှုန်းဖြင့် အရွယ်ရောက်ပြီးသူ BMI၊ အခြေခံဇီဝကမ္မနှုန်း (BMR) နှင့် နေ့စဉ်စွမ်းအင်လိုအပ်ချက် (TDEE) ကို တွက်ချက်ပါ။ ([အခမဲ့ တွက်ချက်ကိရိယာ ဖွင့်ရန် →](https://healthvietnam.com/my/tools/bmi))
+- [နေ့စဉ် ပရိုတင်းနှင့် ကြွက်သားထိန်းသိမ်းမှု တွက်ချက်ကိရိယာ (GLP-1 နှင့် လေ့ကျင့်ခန်း)](../../calculators/protein.md) — GLP-1 ကုသမှု၊ ကိုယ်အလေးချိန်လျှော့ချခြင်း သို့မဟုတ် လေ့ကျင့်ခန်းလုပ်စဉ် ကြွက်သားထိန်းသိမ်းရန် နေ့စဉ်နှင့် တစ်နပ်စာ ပရိုတင်းပမာဏကို ခန့်မှန်းပါ။ ([အခမဲ့ တွက်ချက်ကိရိယာ ဖွင့်ရန် →](https://healthvietnam.com/my/tools/protein))
+- [ခါးနှင့်အရပ်အချိုး (WHtR) နှင့် ခန္ဓာကိုယ်အဆီရာခိုင်နှုန်း ခန့်မှန်းကိရိယာ](../../calculators/waist-body-fat.md) — ခါးနှင့်အရပ်အချိုး (WHtR)၊ WHO အာရှ ခါးပတ်လည်စံနှုန်းနှင့် US Navy ခန္ဓာကိုယ်အဆီခန့်မှန်းနည်းဖြင့် ဝမ်းဗိုက်အဆီအန္တရာယ်ကို စစ်ဆေးပါ။ ([အခမဲ့ တွက်ချက်ကိရိယာ ဖွင့်ရန် →](https://healthvietnam.com/my/tools/waist-body-fat))
+
+---
+
+## မေးလေ့ရှိသော မေးခွန်းများ
+
+### Health Vietnam ရှိ ဓာတ်မတည့်မှုနှင့် ကိုယ်ခံအား ကဏ္ဍတွင် မည်သည့်အချက်အလက်များ ပါဝင်သနည်း?
+
+ဓာတ်မတည့်မှုနှင့် ကိုယ်ခံအားကဏ္ဍတွင် အစားအစာဓာတ်မတည့်ခြင်း၊ ဆေးဝါးဓာတ်မတည့်ခြင်း၊ အင်ပျဉ်ထခြင်း၊ ပြင်းထန်ဓာတ်မတည့်ရှော့ခ်ဖြစ်ခြင်းနှင့် လူးပတ်စ်ကဲ့သို့ ကိုယ်ခံအားဆိုင်ရာရောဂါများကို ရှင်းလင်းထားပါသည်။ အရေပြားနှင့် သွေးဓာတ်မတည့်စစ်ဆေးမှုများ၊ ဓာတ်မတည့်ပျောက်ဆေးနှင့် အရေးပေါ်ဆေးဘေးကင်းစွာသုံးနည်းနှင့် ဓာတ်မတည့်အကြောင်းရင်းရှောင်ကြဉ်နည်းများကို လေ့လာနိုင်ပါသည်။ Health Vietnam ၏ လမ်းညွှန်များသည် ကိုယ်ခံအားဟန်ချက်ထိန်းသိမ်းရန်နှင့် ပြင်းထန်တုံ့ပြန်မှုအန္တရာယ်လျှော့ချရန် ကူညီပေးပါသည်။
+
+### Health Vietnam ရှိ ကျန်းမာရေးအချက်အလက်များ ယုံကြည်စိတ်ချရပါသလား?
+
+Health Vietnam ရှိ ဆောင်းပါးများသည် WHO, AHA/ESC, ADA, KDIGO ကဲ့သို့သော နိုင်ငံတကာ ဆေးဘက်ဆိုင်ရာ လမ်းညွှန်ချက်များကို ကိုးကား၍ ပွင့်လင်းမြင်သာသော တည်းဖြတ်စိစစ်မှုစံနှုန်းဖြင့် ပြုစုထားပါသည်။
+
+---
+
+## ဆေးဘက်ဆိုင်ရာ ရှင်းလင်းချက်
+
+ဤလမ်းညွှန်စာရင်းနှင့် HealthVietnam.com ရှိ အချက်အလက်များသည် ကျန်းမာရေးပညာပေးရန်အတွက်သာ ဖြစ်ပြီး ဆရာဝန်၏ ရောဂါရှာဖွေမှု သို့မဟုတ် ကုသမှုကို အစားမထိုးနိုင်ပါ။
+
+---
+
+[← မြန်မာဘာသာ စာရင်းသို့ ပြန်သွားရန်](../../README.md) · [ကဏ္ဍ ၂၈ ခုလုံး](../../README.md) · [HealthVietnam.com တွင် အပြည့်အစုံ ဖတ်ရှုရန် →](https://healthvietnam.com/my/allergies-immunity)

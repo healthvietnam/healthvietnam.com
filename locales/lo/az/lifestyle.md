@@ -1,0 +1,168 @@
+# ການອອກກຳລັງກາຍ, ຜິວໜັງ ແລະ ຄອບຄົວ A–Z — Health Vietnam (ພາສາລາວ)
+
+> Explore 125 fitness, skincare, pregnancy, pediatrics, and family wellness topics A–Z on Health Vietnam.
+
+- **ເປີດສາລະບານ A–Z ໃນ HealthVietnam.com →** [https://healthvietnam.com/lo/lifestyle-a-z](https://healthvietnam.com/lo/lifestyle-a-z)
+- **ຈຳນວນຫົວຂໍ້ທັງໝົດ:** 125
+- **ອັບເດດລ່າສຸດ:** 2026-12-14
+- **Other A–Z Directories:** [ສຸຂະພາບ A–Z](./all.md) · [ພະຍາດ ແລະ ວິຊາສະເພາະ A–Z](./clinical.md) · [ສຸຂະພາບຈິດ ແລະ ການນອນ A–Z](./mind.md) · [ອາຫານ ແລະ ອາຫານເສີມ A–Z](./nutrition.md) · [ສູດອາຫານ ແລະ ວັດຖຸດິບ A–Z](./culinary.md)
+
+---
+
+## ຈັດກຸ່ມຕາມຂະແໜງ
+
+### [ສຸຂະພາບກາຍ & ການອອກກຳລັງກາຍ](../categories/the-thao-van-dong/README.md) (35)
+
+- [ການຂີ່ລົດຖີບ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/cycling-overview)
+- [ການຂີ່ລົດຖີບກາງແຈ້ງ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/outdoor-cycling)
+- [ການຍ່າງ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/walking-overview)
+- [ການຍ່າງ & ການແລ່ນ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/walking-running)
+- [ການຍ່າງເພື່ອຫຼຸດນ້ຳໜັກ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/walking-for-weight-loss)
+- [ການບາດເຈັບ & ການປ້ອງກັນ](https://healthvietnam.com/lo/fitness-exercise/strength-training-hub/walking-injuries-and-prevention)
+- [ການຝຶກຄວາມແຂງແຮງ & ກ້າມເນື້ອ](https://healthvietnam.com/lo/fitness-exercise/strength-training-hub/strength-training)
+- [ການຝຶກຄວາມແຂງແຮງ & ກ້າມເນື້ອ](https://healthvietnam.com/lo/fitness-exercise/strength-training-hub)
+- [ການຝຶກຊ້ອມແບບປະສົມປະສານ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/crosstraining-overview)
+- [ການຟື້ນຟູຮ່າງກາຍຫຼັງອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/workout-recovery)
+- [ການແລ່ນອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/running-overview)
+- [ການອອກກຳລັງກາຍກາງແຈ້ງ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/outdoor-fitness-experiences)
+- [ການອອກກຳລັງກາຍຄາດິໂອ & ເຜົາຜານໄຂມັນ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/cardio-workouts)
+- [ການອອກກຳລັງກາຍຢູ່ບ້ານ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/home-workouts)
+- [ການອອກກຳລັງກາຍຫົວໃຈ (ຄາດິໂອ)](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/cardio)
+- [ເກີບ, ເຄື່ອງນຸ່ງ & ອຸປະກອນການຍ່າງ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/walking-shoes-apparel-gear)
+- [ຄວາມອ່ອນຕົວ & ການຢືດຢຸ່ນກ້າມເນື້ອ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/flexibility-and-stretching)
+- [ຄວາມອ່ອນຕົວ, ໂຢຄະ & ການຟື້ນຟູ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/flexibility-recovery)
+- [ຄາດິໂອ, ການແລ່ນ & ການຍ່າງ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking)
+- [ສຳລັບຜູ້ເລີ່ມຕົ້ນ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/fitness-beginners-overview)
+- [ສຸຂະພາບ & ຄວາມປອດໄພໃນການອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/fitness-health-and-safety)
+- [ສຸຂະພາບກາຍ & ການອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise)
+- [ຊຸດອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/activewear)
+- [ທ່າອອກກຳລັງກາຍກ້າມທ້ອງ](https://healthvietnam.com/lo/fitness-exercise/strength-training-hub/fitness-abs-overview)
+- [ທ່າອອກກຳລັງກາຍຊ່ວງເທິງ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/upper-body-workouts)
+- [ທ່າອອກກຳລັງກາຍຊ່ວງລ່າງ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/lower-body-workouts)
+- [ທ່າອອກກຳລັງກາຍທົ່ວຮ່າງກາຍ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/full-body-workouts)
+- [ໂປຣແກຣມຝຶກກຳລັງສຳລັບກິລາ](https://healthvietnam.com/lo/fitness-exercise/strength-training-hub/strength-programs-for-sports)
+- [ແຜນການອອກກຳລັງກາຍ & ອຸປະກອນ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear)
+- [ພິລາທິສ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/pilates)
+- [ໂພຊະນາການສຳລັບນັກກິລາ](https://healthvietnam.com/lo/fitness-exercise/cardio-running-walking/sports-nutrition)
+- [ໂຢຄະ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/yoga)
+- [ໂຢຄະ, ພິລາທິສ & ການຢືດຢຸ່ນ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility)
+- [ອຸປະກອນ, ເຄື່ອງມື & ຊຸດໂຢຄະ](https://healthvietnam.com/lo/fitness-exercise/yoga-pilates-flexibility/yoga-equipment-gear-clothing)
+- [ແຮງຈູງໃຈໃນການອອກກຳລັງກາຍ](https://healthvietnam.com/lo/fitness-exercise/workout-plans-gear/fitness-motivation-overview)
+
+### [ສຸຂະພາບຜູ້ຊາຍ & ລະບົບຈະເລີນພັນ](../categories/nam-khoa-sinh-san/README.md) (27)
+
+- [ການຄຸມກຳເນີດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-overview)
+- [ການຄຸມກຳເນີດ & ການວາງແຜນຄອບຄົວ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception)
+- [ການຄຸມກຳເນີດສຸກເສີນ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/emergency-contraception-overview)
+- [ການສົນທະນາກ່ຽວກັບການຄຸມກຳເນີດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-discussions)
+- [ການໃຊ້ຢາເມັດຄຸມກຳເນີດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-the-pill)
+- [ການເອົາລູກອອກ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/abortion)
+- [ສຸຂະພາບຂອງຄົນຂ້າມເພດ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility/transgender-health)
+- [ສຸຂະພາບທາງເພດ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility/sexual-health)
+- [ສຸຂະພາບຜູ້ຊາຍ & ພາວະຈະເລີນພັນ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility)
+- [ສຸຂະພາບຜູ້ຊາຍ & ລະບົບຈະເລີນພັນ](https://healthvietnam.com/lo/mens-reproductive-health)
+- [ເຊື້ອໄວຣັສ HPV](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/hpv)
+- [ຖົງຢາງອະນາໄມ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/male-condoms-overview)
+- [ທາງເລືອກການຄຸມກຳເນີດຕາມໃບສັ່ງແພດ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility/birth-control-prescription-options)
+- [ບັນຫາສຸຂະພາບຈະເລີນພັນ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility/reproductive-health-issues)
+- [ປະເພດຂອງຫ່ວງຄຸມກຳເນີດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-iuds)
+- [ພະຍາດຊິຟິລິສ](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/syphilis)
+- [ພະຍາດຕິດເຊື້ອຄລາມີເດຍ](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/chlamydia)
+- [ພະຍາດຕິດຕໍ່ທາງເພດສຳພັນ (STIs)](https://healthvietnam.com/lo/mens-reproductive-health/std-overview)
+- [ພະຍາດຕິດຕໍ່ທາງເພດສຳພັນອື່ນໆ](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/more-std)
+- [ພະຍາດເຣີມອະໄວຍະວະເພດ](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/herpes)
+- [ພະຍາດໜອງໃນແທ້](https://healthvietnam.com/lo/mens-reproductive-health/std-overview/gonorrhea)
+- [ເມື່ອວິທີຄຸມກຳເນີດລົ້ມເຫຼວ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-failure)
+- [ຢາຄຸມກຳເນີດຊື້ໄດ້ໂດຍບໍ່ຕ້ອງມີໃບສັ່ງແພດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-over-the-counter-choices)
+- [ວິທີຄຸມກຳເນີດດ້ວຍຮໍໂມນ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/hormonal-contraception)
+- [ວິທີຄຸມກຳເນີດຖາວອນ (ເຮັດໝັນ)](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-permanent-methods)
+- [ວິທີເລືອກການຄຸມກຳເນີດ](https://healthvietnam.com/lo/mens-reproductive-health/birth-control-contraception/birth-control-how-to-choose)
+- [ອັດຕະລັກທາງເພດ](https://healthvietnam.com/lo/mens-reproductive-health/mens-health-fertility/gender-identity)
+
+### [ຜິວໜັງ & ຄວາມງາມ](../categories/da-lieu-lam-dep/README.md) (21)
+
+- [ການດູແລຜິວໜັງ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty/skincare)
+- [ການດູແລຜິວໜັງ & ຄວາມງາມ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty)
+- [ການດູແລຜິວໜັງ & ຜະລິດຕະພັນທຳຄວາມສະອາດ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/skin-care-and-cleansing-products)
+- [ການດູແລຜິວໜັງຕ້ານຄວາມແກ່](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/anti-aging-beauty)
+- [ການດູແລຜິວໜັງປະຈຳວັນ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/acne-daily-skin-care)
+- [ການດູແລຜົມ & ໜັງຫົວ](https://healthvietnam.com/lo/skin-beauty/hair-scalp-nails/hair-and-scalp-care)
+- [ການດູແລຜົມ, ໜັງຫົວ & ເລັບ](https://healthvietnam.com/lo/skin-beauty/hair-scalp-nails)
+- [ການຕິດເຊື້ອຈາກເຊື້ອລາ, ແບັກທີເຣຍ & ໄວຣັສ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty/fungal-bacterial-viral-infections)
+- [ຄວາມເຫຼື່ອມລ້ຳທາງສຸຂະພາບ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty/health-divide-skin-conditions)
+- [ສິວ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/acne-overview)
+- [ຜິວໜັງ & ຄວາມງາມ](https://healthvietnam.com/lo/skin-beauty)
+- [ຜິວໜັງອັກເສບຈາກຕ່ອມໄຂມັນ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/seborrheic-dermatitis)
+- [ພະຍາດງູສະຫວັດ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/shingles)
+- [ພະຍາດສະເກັດເງິນ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/psoriasis)
+- [ພະຍາດດ່າງຂາວ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/vitiligo)
+- [ພະຍາດຜິວໜັງ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/skin-conditions)
+- [ພະຍາດຜິວໜັງ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub)
+- [ພະຍາດຜິວໜັງອື່ນໆ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty/more-skin-conditions)
+- [ພະຍາດຜື່ນຄັນ & ຜິວໜັງອັກເສບ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/eczema-and-dermatitis)
+- [ໄວລຸ້ນ & ສິວ](https://healthvietnam.com/lo/skin-beauty/skin-conditions-hub/acne-in-teens)
+- [ຫັດຖະການເສີມຄວາມງາມໂດຍຊ່ຽວຊານ](https://healthvietnam.com/lo/skin-beauty/skincare-beauty/acne-professional-procedures)
+
+### [ສຸຂະພາບເດັກນ້ອຍ](../categories/nhi-khoa/README.md) (19)
+
+- [ການດູແລເດັກເກີດໃໝ່ & ເດັກອ່ອນ](https://healthvietnam.com/lo/childrens-health/newborn-child-development/newborn-baby-care)
+- [ການຕິດເຊື້ອທີ່ພົບເລື້ອຍໃນເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/kids-health-common-infections)
+- [ການເຕີບໂຕ & ພັດທະນາການຂອງເດັກ](https://healthvietnam.com/lo/childrens-health/newborn-child-development/child-growth-development)
+- [ໄຂ້ຫວັດທຳມະດາ & ໄຂ້ຫວັດໃຫຍ່](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/kids-cold-and-flu)
+- [ສຸຂະພາບເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health)
+- [ສຸຂະພາບຜິວໜັງເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/kids-dermatology-topics)
+- [ເດັກເກີດໃໝ່, ໂພຊະນາການ & ການພັດທະນາ](https://healthvietnam.com/lo/childrens-health/newborn-child-development)
+- [ບັນຫາສຸຂະພາບເດັກເກີດກ່ອນກຳນົດ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/preemie-health-issues)
+- [ບັນຫາສຸຂະພາບໄວລຸ້ນ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/teen-health-issues)
+- [ພະຍາດທີ່ພົບເລື້ອຍໃນເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/common-childhood-illnesses)
+- [ພະຍາດທົ່ວໄປໃນເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions)
+- [ພະຍາດໝາກແດງໃຫຍ່ (ໄຂ້ອອກຕຸ່ມແດງ)](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/measles)
+- [ພະຍາດອີສຸກອີໃສ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/chicken-pox)
+- [ພາວະອ້ວນໃນເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/child-obesity)
+- [ໂພຊະນາການເດັກ & ການໃຫ້ອາຫານເສີມ](https://healthvietnam.com/lo/childrens-health/newborn-child-development/child-nutrition-weaning)
+- [ຢາທີ່ມັກສັ່ງຈ່າຍໃຫ້ເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/kids-health-drug-profiles)
+- [ວັກຊີນສຳລັບເດັກນ້ອຍ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/childhood-vaccines)
+- [ເຫົາ](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/head-lice)
+- [ອາການໄຂ້](https://healthvietnam.com/lo/childrens-health/pediatric-conditions/fever)
+
+### [ສຸຂະພາບແມ່ຍິງ & ນາລີເວດ](../categories/phu-khoa/README.md) (15)
+
+- [ການຕິດເຊື້ອລາ](https://healthvietnam.com/lo/womens-health/yeast-infections)
+- [ການຜ່າຕັດຕັດມົດລູກ & ທາງເລືອກອື່ນ](https://healthvietnam.com/lo/womens-health/hysterectomy-and-alternatives)
+- [ກຸ່ມອາການກ່ອນມີປະຈຳເດືອນ (PMS & PMDD)](https://healthvietnam.com/lo/womens-health/pms-pmdd-overview)
+- [ກຸ່ມອາການຖົງນ້ຳໃນຮວຍໄຂ່ຫຼາຍໃບ (PCOS)](https://healthvietnam.com/lo/womens-health/pcos-overview)
+- [ຄວາມຜິດປົກກະຕິຂອງປະຈຳເດືອນ](https://healthvietnam.com/lo/womens-health/menstrual-disorders-overview)
+- [ຄວາມຜິດປົກກະຕິຂອງຮອບປະຈຳເດືອນ](https://healthvietnam.com/lo/womens-health/menstrual-cycle-disorders)
+- [ສຸຂະພາບຊ່ອງຄອດ](https://healthvietnam.com/lo/womens-health/vaginal-health)
+- [ສຸຂະພາບແມ່ຍິງ & ນາລີເວດ](https://healthvietnam.com/lo/womens-health)
+- [ເນື້ອງອກກ້າມຊີ້ນມົດລູກ](https://healthvietnam.com/lo/womens-health/uterine-fibroids)
+- [ປະຈຳເດືອນປົກກະຕິ](https://healthvietnam.com/lo/womens-health/normal-menstruation-overview)
+- [ພະຍາດກ່ຽວກັບມົດລູກ](https://healthvietnam.com/lo/womens-health/uterine-conditions)
+- [ພະຍາດເຍື່ອບຸໂພງມົດລູກຈະເລີນຜິດທີ່](https://healthvietnam.com/lo/womens-health/endometriosis)
+- [ພາວະຈະເລີນພັນ](https://healthvietnam.com/lo/womens-health/pcos-fertility-overview)
+- [ໄວໝົດປະຈຳເດືອນ](https://healthvietnam.com/lo/womens-health/menopause-overview)
+- [ອາການປວດທ້ອງປະຈຳເດືອນ](https://healthvietnam.com/lo/womens-health/menstrual-cramps-overview)
+
+### [ສຳລັບແມ່ຖືພາ & ຫຼັງເກີດ](../categories/thai-ky-sau-sinh/README.md) (7)
+
+- [ການກຽມພ້ອມຖືພາ & ການປະຕິສົນທິ](https://healthvietnam.com/lo/pregnancy-postpartum/trying-to-conceive)
+- [ການດູແລຫຼັງເກີດ & ການລ້ຽງລູກດ້ວຍນົມແມ່](https://healthvietnam.com/lo/pregnancy-postpartum/postpartum-breastfeeding)
+- [ການຝາກທ້ອງ & ການກວດອັນຕຣາຊາວ](https://healthvietnam.com/lo/pregnancy-postpartum/prenatal-care-ultrasound)
+- [ສຳລັບແມ່ຖືພາ & ຫຼັງເກີດ](https://healthvietnam.com/lo/pregnancy-postpartum)
+- [ພາວະແຊກຊ້ອນໃນການຖືພາ & ການເກີດລູກ](https://healthvietnam.com/lo/pregnancy-postpartum/pregnancy-complications-labor)
+- [ໂພຊະນາການສຳລັບແມ່ຖືພາ](https://healthvietnam.com/lo/pregnancy-postpartum/pregnancy-nutrition)
+- [ອາການ & ສຸຂະພາບໃນ 3 ໄຕມາດຂອງການຖືພາ](https://healthvietnam.com/lo/pregnancy-postpartum/trimesters-pregnancy-symptoms)
+
+### [ສຳລັບຜູ້ສູງອາຍຸ](../categories/cao-tuoi/README.md) (1)
+
+- [ສຳລັບຜູ້ສູງອາຍຸ](https://healthvietnam.com/lo/healthy-aging)
+
+---
+
+## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+
+ຂໍ້ມູນໃນສາລະບານນີ້ ແລະ ໃນ HealthVietnam.com ແມ່ນເພື່ອການສຶກສາ ແລະ ຄວາມຮູ້ດ້ານສຸຂະພາບເທົ່ານັ້ນ, ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກແພດໝໍໄດ້.
+
+---
+
+[← ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດສາລະບານ A–Z ໃນ HealthVietnam.com →](https://healthvietnam.com/lo/lifestyle-a-z)

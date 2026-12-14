@@ -1,0 +1,51 @@
+# សរីរាង្គខាងក្នុង — រាងកាយមនុស្ស (ភាសាខ្មែរ)
+
+> ផ្នែក សរីរាង្គខាងក្នុង ស្ថិតក្រោមក្រុម រាងកាយមនុស្ស ប្រមូលផ្តុំចំណេះដឹងវេជ្ជសាស្ត្រផ្អែកលើភស្តុតាងអំពីមូលហេតុ យន្តការជំងឺ រោគសញ្ញាព្រមានដំបូង និងកត្តាហានិភ័យសំខាន់ៗ។ អត្ថបទនីមួយៗពន្យល់លម្អិតពីវិធីវិនិច្ឆ័យ សរីរាង្គខាងក្នុង ស្តង់ដារព្យាបាលបច្ចុប្បន្ន ផលប៉ះពាល់ដែលគួរតាមដាន និងវិធីថែទាំសុខភាពដោយសុវត្ថិភាពនៅផ្ទះ។ មគ្គុទ្ទេសក៍អំពី សរីរាង្គខាងក្នុង នៅលើ Health Vietnam យោងតាមគោលការណ៍វេជ្ជសាស្ត្រគួរឱ្យទុកចិត្ត ជួយអ្នកសម្គាល់សញ្ញាគ្រោះថ្នាក់ទាន់ពេល និងពិភាក្សាជាមួយគ្រូពេទ្យបានច្បាស់លាស់។
+
+- **អានព័ត៌មានពេញលេញនៅលើ HealthVietnam.com →** [https://healthvietnam.com/km/human-body/organs](https://healthvietnam.com/km/human-body/organs)
+- **ឯកទេសមេ:** [រាងកាយមនុស្ស](./README.md) ([https://healthvietnam.com/km/human-body](https://healthvietnam.com/km/human-body))
+- **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
+- **អានជាភាសាផ្សេងទៀត:** [Tiếng Việt](../../../vi/categories/co-the-nguoi/noi-tang.md) · [English](../../../en/categories/co-the-nguoi/noi-tang.md) · [简体中文](../../../zh/categories/co-the-nguoi/noi-tang.md) · [ภาษาไทย](../../../th/categories/co-the-nguoi/noi-tang.md) · [Bahasa Indonesia](../../../id/categories/co-the-nguoi/noi-tang.md) · [ພາສາລາວ](../../../lo/categories/co-the-nguoi/noi-tang.md) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../../my/categories/co-the-nguoi/noi-tang.md)
+
+
+
+---
+
+## ឧបករណ៍គណនាសុខភាពពាក់ព័ន្ធ
+
+- [ឧបករណ៍គណនា BMI, BMR និង TDEE (ស្តង់ដារ WHO អាស៊ី-ប៉ាស៊ីហ្វិក)](../../calculators/bmi.md) — គណនា BMI មនុស្សពេញវ័យតាមស្តង់ដារ WHO អាស៊ី-ប៉ាស៊ីហ្វិក អត្រាមេតាប៉ូលីសមូលដ្ឋាន (BMR) និងថាមពលប្រើប្រាស់សរុបប្រចាំថ្ងៃ (TDEE)។ ([បើកឧបករណ៍គណនាឥតគិតថ្លៃ →](https://healthvietnam.com/km/tools/bmi))
+- [ឧបករណ៍គណនាប្រូតេអ៊ីន និងការរក្សាសាច់ដុំ (GLP-1 និងកាយសម្បទា)](../../calculators/protein.md) — ប៉ាន់ស្មានគោលដៅប្រូតេអ៊ីនប្រចាំថ្ងៃ និងតាមពេលបាយ ដើម្បីការពារសាច់ដុំអំឡុងពេលប្រើ GLP-1 សម្រកទម្ងន់ ឬហាត់លើកទម្ងន់។ ([បើកឧបករណ៍គណនាឥតគិតថ្លៃ →](https://healthvietnam.com/km/tools/protein))
+- [ឧបករណ៍ប៉ាន់ស្មានសមាមាត្រចង្កេះ-កម្ពស់ (WHtR) និងជាតិខ្លាញ់ក្នុងរាងកាយ](../../calculators/waist-body-fat.md) — វាយតម្លៃជាតិខ្លាញ់ពោះតាមសមាមាត្រចង្កេះ-កម្ពស់ (WHtR) កម្រិតចង្កេះ WHO អាស៊ី និងការប៉ាន់ស្មានជាតិខ្លាញ់រាងកាយ US Navy។ ([បើកឧបករណ៍គណនាឥតគិតថ្លៃ →](https://healthvietnam.com/km/tools/waist-body-fat))
+
+
+---
+
+## ប្រធានបទរងផ្សេងទៀតក្នុងឯកទេសដូចគ្នា
+
+- [សាច់ដុំ](./co-bap.md) — [https://healthvietnam.com/km/human-body/muscles](https://healthvietnam.com/km/human-body/muscles)
+- [សរសៃប្រសាទ](./day-than-kinh.md) — [https://healthvietnam.com/km/human-body/nerves](https://healthvietnam.com/km/human-body/nerves)
+- [សរសៃឈាមអាកទែរ](./dong-mach.md) — [https://healthvietnam.com/km/human-body/arteries](https://healthvietnam.com/km/human-body/arteries)
+- [សរសៃឈាមវ៉ែន](./tinh-mach.md) — [https://healthvietnam.com/km/human-body/veins](https://healthvietnam.com/km/human-body/veins)
+- [ឆ្អឹង](./xuong.md) — [https://healthvietnam.com/km/human-body/bones](https://healthvietnam.com/km/human-body/bones)
+
+---
+
+## សំណួរដែលសួរញឹកញាប់
+
+### តើប្រធានបទ សរីរាង្គខាងក្នុង នៅលើ Health Vietnam មានខ្លឹមសារអ្វីខ្លះ?
+
+ផ្នែក សរីរាង្គខាងក្នុង ស្ថិតក្រោមក្រុម រាងកាយមនុស្ស ប្រមូលផ្តុំចំណេះដឹងវេជ្ជសាស្ត្រផ្អែកលើភស្តុតាងអំពីមូលហេតុ យន្តការជំងឺ រោគសញ្ញាព្រមានដំបូង និងកត្តាហានិភ័យសំខាន់ៗ។ អត្ថបទនីមួយៗពន្យល់លម្អិតពីវិធីវិនិច្ឆ័យ សរីរាង្គខាងក្នុង ស្តង់ដារព្យាបាលបច្ចុប្បន្ន ផលប៉ះពាល់ដែលគួរតាមដាន និងវិធីថែទាំសុខភាពដោយសុវត្ថិភាពនៅផ្ទះ។ មគ្គុទ្ទេសក៍អំពី សរីរាង្គខាងក្នុង នៅលើ Health Vietnam យោងតាមគោលការណ៍វេជ្ជសាស្ត្រគួរឱ្យទុកចិត្ត ជួយអ្នកសម្គាល់សញ្ញាគ្រោះថ្នាក់ទាន់ពេល និងពិភាក្សាជាមួយគ្រូពេទ្យបានច្បាស់លាស់។
+
+### តើព័ត៌មានសុខភាពនៅលើ Health Vietnam អាចទុកចិត្តបានទេ?
+
+ខ្លឹមសារនៅលើ Health Vietnam ត្រូវបានរៀបចំតាមស្តង់ដារផ្អែកលើភស្តុតាងវេជ្ជសាស្ត្រ ដោយយោងតាមគោលការណ៍អន្តរជាតិ (WHO, AHA/ESC, ADA, KDIGO) និងការត្រួតពិនិត្យដោយក្រុមការងារជំនាញ។
+
+---
+
+## ការបដិសេធការទទួលខុសត្រូវផ្នែកវេជ្ជសាស្ត្រ
+
+ព័ត៌មាននៅក្នុងបញ្ជីនេះ និងនៅលើ HealthVietnam.com គឺសម្រាប់គោលបំណងអប់រំសុខភាពតែប៉ុណ្ណោះ និងមិនអាចជំនួសការពិគ្រោះយោបល់ ឬការព្យាបាលពីវេជ្ជបណ្ឌិតជំនាញបានឡើយ។
+
+---
+
+[← រាងកាយមនុស្ស](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../../README.md) · [អានព័ត៌មានពេញលេញនៅលើ HealthVietnam.com →](https://healthvietnam.com/km/human-body/organs)

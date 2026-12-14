@@ -1,0 +1,54 @@
+# និរន្តរភាព — សុខុមាលភាពទូទៅ (ភាសាខ្មែរ)
+
+> ផ្នែក និរន្តរភាព ស្ថិតក្រោមក្រុម សុខុមាលភាពទូទៅ ប្រមូលផ្តុំចំណេះដឹងវេជ្ជសាស្ត្រផ្អែកលើភស្តុតាងអំពីមូលហេតុ យន្តការជំងឺ រោគសញ្ញាព្រមានដំបូង និងកត្តាហានិភ័យសំខាន់ៗ។ អត្ថបទនីមួយៗពន្យល់លម្អិតពីវិធីវិនិច្ឆ័យ និរន្តរភាព ស្តង់ដារព្យាបាលបច្ចុប្បន្ន ផលប៉ះពាល់ដែលគួរតាមដាន និងវិធីថែទាំសុខភាពដោយសុវត្ថិភាពនៅផ្ទះ។ មគ្គុទ្ទេសក៍អំពី និរន្តរភាព នៅលើ Health Vietnam យោងតាមគោលការណ៍វេជ្ជសាស្ត្រគួរឱ្យទុកចិត្ត ជួយអ្នកសម្គាល់សញ្ញាគ្រោះថ្នាក់ទាន់ពេល និងពិភាក្សាជាមួយគ្រូពេទ្យបានច្បាស់លាស់។
+
+- **អានព័ត៌មានពេញលេញនៅលើ HealthVietnam.com →** [https://healthvietnam.com/km/general-wellness/sustainability](https://healthvietnam.com/km/general-wellness/sustainability)
+- **ឯកទេសមេ:** [សុខុមាលភាពទូទៅ](./README.md) ([https://healthvietnam.com/km/general-wellness](https://healthvietnam.com/km/general-wellness))
+- **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
+- **អានជាភាសាផ្សេងទៀត:** [Tiếng Việt](../../../vi/categories/suc-khoe-chung/tinh-ben-vung.md) · [English](../../../en/categories/suc-khoe-chung/tinh-ben-vung.md) · [简体中文](../../../zh/categories/suc-khoe-chung/tinh-ben-vung.md) · [ภาษาไทย](../../../th/categories/suc-khoe-chung/tinh-ben-vung.md) · [Bahasa Indonesia](../../../id/categories/suc-khoe-chung/tinh-ben-vung.md) · [ພາສາລາວ](../../../lo/categories/suc-khoe-chung/tinh-ben-vung.md) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../../my/categories/suc-khoe-chung/tinh-ben-vung.md)
+
+
+---
+
+## ប្រធានបទជាក់លាក់ដែលគ្របដណ្តប់ (1)
+
+- [សត្វចិញ្ចឹមមានសុខភាពល្អ](https://healthvietnam.com/km/general-wellness/sustainability/healthy-pets)
+
+
+---
+
+## ឧបករណ៍គណនាសុខភាពពាក់ព័ន្ធ
+
+- [ឧបករណ៍អានលទ្ធផលគ្រាប់ឈាមមូលដ្ឋាន (CBC) និងគណនា ANC](../../calculators/cbc.md) — ពិនិត្យសូចនាករគ្រាប់ឈាម CBC នីមួយៗ (ដោយផ្តល់អាទិភាពដល់កម្រិតយោងមន្ទីរពិសោធន៍របស់អ្នក) និងគណនាចំនួនណឺត្រូហ្វីលដាច់ខាត (ANC)។ ([បើកឧបករណ៍គណនាឥតគិតថ្លៃ →](https://healthvietnam.com/km/tools/cbc))
+- [ឧបករណ៍រៀបចំផែនការផឹកទឹកប្រចាំថ្ងៃ និងវដ្តគេង ៩០ នាទី](../../calculators/sleep.md) — ប៉ាន់ស្មានតម្រូវការទឹកប្រចាំថ្ងៃតាមទម្ងន់ ការហាត់ប្រាណ និងអាកាសធាតុ បូករួមម៉ោងចូលគេងសមស្របតាមវដ្តគេង ៩០ នាទី។ ([បើកឧបករណ៍គណនាឥតគិតថ្លៃ →](https://healthvietnam.com/km/tools/sleep))
+
+
+---
+
+## ប្រធានបទរងផ្សេងទៀតក្នុងឯកទេសដូចគ្នា
+
+- [ទម្លាប់ល្អសម្រាប់សុខភាព](./thoi-quen-lanh-manh.md) — [https://healthvietnam.com/km/general-wellness/healthy-habits](https://healthvietnam.com/km/general-wellness/healthy-habits)
+- [ការថែទាំសក់ ស្បែកក្បាល និងក្រចក](./he-thong-y-te-bao-hiem.md) — [https://healthvietnam.com/km/general-wellness/healthcare-insurance](https://healthvietnam.com/km/general-wellness/healthcare-insurance)
+- [ចំណេះដឹងសុខភាពទូទៅ](./suc-khoe-tong-quat-khac.md) — [https://healthvietnam.com/km/general-wellness/general-health-guides](https://healthvietnam.com/km/general-wellness/general-health-guides)
+
+---
+
+## សំណួរដែលសួរញឹកញាប់
+
+### តើប្រធានបទ និរន្តរភាព នៅលើ Health Vietnam មានខ្លឹមសារអ្វីខ្លះ?
+
+ផ្នែក និរន្តរភាព ស្ថិតក្រោមក្រុម សុខុមាលភាពទូទៅ ប្រមូលផ្តុំចំណេះដឹងវេជ្ជសាស្ត្រផ្អែកលើភស្តុតាងអំពីមូលហេតុ យន្តការជំងឺ រោគសញ្ញាព្រមានដំបូង និងកត្តាហានិភ័យសំខាន់ៗ។ អត្ថបទនីមួយៗពន្យល់លម្អិតពីវិធីវិនិច្ឆ័យ និរន្តរភាព ស្តង់ដារព្យាបាលបច្ចុប្បន្ន ផលប៉ះពាល់ដែលគួរតាមដាន និងវិធីថែទាំសុខភាពដោយសុវត្ថិភាពនៅផ្ទះ។ មគ្គុទ្ទេសក៍អំពី និរន្តរភាព នៅលើ Health Vietnam យោងតាមគោលការណ៍វេជ្ជសាស្ត្រគួរឱ្យទុកចិត្ត ជួយអ្នកសម្គាល់សញ្ញាគ្រោះថ្នាក់ទាន់ពេល និងពិភាក្សាជាមួយគ្រូពេទ្យបានច្បាស់លាស់។
+
+### តើព័ត៌មានសុខភាពនៅលើ Health Vietnam អាចទុកចិត្តបានទេ?
+
+ខ្លឹមសារនៅលើ Health Vietnam ត្រូវបានរៀបចំតាមស្តង់ដារផ្អែកលើភស្តុតាងវេជ្ជសាស្ត្រ ដោយយោងតាមគោលការណ៍អន្តរជាតិ (WHO, AHA/ESC, ADA, KDIGO) និងការត្រួតពិនិត្យដោយក្រុមការងារជំនាញ។
+
+---
+
+## ការបដិសេធការទទួលខុសត្រូវផ្នែកវេជ្ជសាស្ត្រ
+
+ព័ត៌មាននៅក្នុងបញ្ជីនេះ និងនៅលើ HealthVietnam.com គឺសម្រាប់គោលបំណងអប់រំសុខភាពតែប៉ុណ្ណោះ និងមិនអាចជំនួសការពិគ្រោះយោបល់ ឬការព្យាបាលពីវេជ្ជបណ្ឌិតជំនាញបានឡើយ។
+
+---
+
+[← សុខុមាលភាពទូទៅ](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../../README.md) · [អានព័ត៌មានពេញលេញនៅលើ HealthVietnam.com →](https://healthvietnam.com/km/general-wellness/sustainability)

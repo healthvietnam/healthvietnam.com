@@ -1,9 +1,11 @@
-# Health Vietnam — Open Multilingual Health Directory, 5 Clinical Agent Skills & Zero-Auth Health MCP
+# Health Vietnam — 41 Free Clinical Tools, Open Multilingual Health Directory, 5 Agent Skills & Zero-Auth Health MCP
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181432.svg)](https://doi.org/10.5281/zenodo.25181432)
 [![Skills.sh](https://img.shields.io/badge/skills.sh-5%20Agent%20Skills-0f766e)](https://www.skills.sh/healthvietnam/healthvietnam.com)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-emerald.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Streamable%20HTTP-047857)](https://healthvietnam.com/mcp)
+[![41 Clinical Tools](https://img.shields.io/badge/Clinical%20Tools-41%20Free%20%26%20Browser--Private-0f7a8a)](https://healthvietnam.com/en/tools)
+[![37 MCP APIs](https://img.shields.io/badge/MCP%20%26%20JSON%20APIs-37%20Stateless%20Calculators-047857)](https://healthvietnam.com/api/tools/catalog.json)
 
 > **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) combines an open 8-language evidence-based health reference directory (28 clinical specialties, 131 sub-specialties, 961 A–Z topics, >1,028,000 pages) with 5 installable AI Agent Skills (`SKILL.md`), a zero-auth Remote Health MCP server (`https://healthvietnam.com/mcp`), and 41 free browser-private clinical calculators & screeners calibrated for WHO Asia-Pacific and international medical guidelines.**
 
@@ -13,12 +15,13 @@
 - **Last Updated:** 2026-12-14
 - **Languages Covered (15):** 8 live site editions (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) + 7 global reference gateways (`ru` Русский, `pt` Português, `fr` Français, `de` Deutsch, `ja` 日本語, `ko` 한국어, `hi` हिन्दी)
 - **What's Inside:**
+  - **41 Free Clinical Tools Across 9 Domains ([Full Catalog](./HEALTH-CALCULATORS.md) · [Live Hub](https://healthvietnam.com/en/tools)):** AHA PREVENT™ 2024 cardiovascular risk, CKD-EPI 2021 eGFR & KFRE kidney risk, FIB-4 liver fibrosis, HbA1c/Lipid/VNHA Blood Pressure/HOMA-IR, WHO Asia-Pacific BMI/TDEE/GLP-1 Protein, 16-pathway hybrid Symptom Triage, PHQ-9/GAD-7/MDQ & AUDIT-C/BAC, WHO/CDC Child Growth & Milestones, Hearing HHIA-S + Web Audio tone check, Menopause STRAW+10, Colorectal/IBS/Celiac risk, Vietnam BHYT insurance, plus zero-storage AI Lab Report OCR (**37 callable via Remote MCP & JSON API**)
   - **5 Installable Agent Skills ([`skills/`](./skills/README.md)):** Medical Q&A, Lab Result Interpreter, WHO Asia-Pacific Nutrition & GLP-1 Planner, Maternal/Sleep/Cardio Wellness, and 8-Language SEA Health Navigator (Claude Code, Cursor, Antigravity, Codex, Windsurf)
   - **Zero-Auth Remote Health MCP ([`mcp/`](./mcp/README.md)):** Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with 5 clinical & knowledge tools — no API key required
   - **Curated Prompts & Cursor Rule ([`prompts/`](./prompts/README.md) · [`.cursor/rules/`](./.cursor/rules/health-vietnam-reference.mdc)):** Copy-paste clinical & nutrition prompts for ChatGPT, Claude, Perplexity, Gemini & Cursor
   - **2,235+ Structured Health Guides ([`locales/`](./locales) · [`topics/`](./topics)):** Complete 15-language coverage — 420 specialty hubs, 1,048 sub-specialty guides, 615 localized calculator guides, 90 A–Z directories, plus native MCP/Skills & FAQ portals
 
-> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [15 Languages](#15-language-global--southeast-asia-health-directories) · [41 Free Calculators](#41-free-browser-private-clinical-calculators) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
+> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [15 Languages](#15-language-global--southeast-asia-health-directories) · [41 Free Clinical Tools](#41-free-clinical-calculators-risk-screeners--lab-interpreters) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
 
 ---
 
@@ -75,7 +78,7 @@ This open reference directory maps the complete editorial structure of **[Health
 | **Languages Covered** | **8 languages** (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) | [8-Language Table](#8-language-health-directories) |
 | **Clinical & Wellness Specialties** | **28 root specialties · 131 sub-specialties** | [Conditions & Specialties](https://healthvietnam.com/en/conditions) |
 | **A–Z Indexed Topics per Language** | **961 unique topics** (663 Health A–Z + 298 Recipes & Ingredients A–Z) | [Health A–Z](https://healthvietnam.com/en/health-a-z) |
-| **Free Clinical Calculators** | **41 calculators & screeners** (100% browser-private, zero login, WHO-APAC adapted) | [Health Calculators Hub](https://healthvietnam.com/en/tools) |
+| **Free Clinical Calculators** | **41 calculators & screeners (37 MCP APIs)** (100% browser-private, zero login, WHO-APAC adapted) | [Health Calculators Hub](https://healthvietnam.com/en/tools) |
 | **Editorial Governance** | Transparent evidence-based review & medical expert board | [Editorial Process](https://healthvietnam.com/en/pages/about) · [Review Board](https://healthvietnam.com/en/pages/medical-expert-board) |
 
 ---
@@ -117,28 +120,95 @@ Explore curated cross-language guides organized by the most common real-world pa
 
 ---
 
-## 41 free browser-private clinical calculators & screeners
+## 41 Free Clinical Calculators, Risk Screeners & Lab Interpreters
 
-> **100% private in your browser:** All 41 calculators & screeners on [HealthVietnam.com/tools](https://healthvietnam.com/en/tools) run locally without requiring registration or uploading personal health measurements. Review complete formulas and peer-reviewed references at [Clinical Methodology](https://healthvietnam.com/en/tools/methodology) or browse our [Full Calculator Guide](./HEALTH-CALCULATORS.md).
+> **Built for real clinical impact — 100% free, zero login, browser-private:** All **41 tools** across **9 medical domains** on [HealthVietnam.com/tools](https://healthvietnam.com/en/tools) cite peer-reviewed international & Vietnamese clinical standards (**AHA PREVENT™ 2024, WHO Asia-Pacific, CKD-EPI 2021, KDIGO/KFRE, VNHA/ESC, ADA, EASL, USPSTF, PHQ-9/GAD-7/MDQ, ROME IV, STRAW+10, ACOG, ISSN**), support both **SI (`mmol/L`, `µmol/L`, `g/L`) and US (`mg/dL`)** lab units, include zero-storage **AI Lab Report OCR** on lab tools, and expose **37 stateless tools via Remote MCP & JSON API** (`MCP` tag below). Review exact formulas at [Clinical Methodology](https://healthvietnam.com/en/tools/methodology) or open the [Complete Reference (`HEALTH-CALCULATORS.md`)](./HEALTH-CALCULATORS.md).
 
-| Clinical Calculator | What It Measures & Clinical Standard | Calculate Free Online |
+### Body & Nutrition (Thể trạng & Dinh dưỡng) — 4 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
 | :--- | :--- | :--- |
-| [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./locales/en/calculators/bmi.md) | Calculate adult BMI with WHO Asia-Pacific cutoffs, resting metabolic rate (BMR), and total daily energy expenditure (TDEE). | [Use EN](https://healthvietnam.com/en/tools/bmi) · [Dùng VI](https://healthvietnam.com/tools/bmi) |
-| [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./locales/en/calculators/protein.md) | Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training. | [Use EN](https://healthvietnam.com/en/tools/protein) · [Dùng VI](https://healthvietnam.com/tools/protein) |
-| [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./locales/en/calculators/waist-body-fat.md) | Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation. | [Use EN](https://healthvietnam.com/en/tools/waist-body-fat) · [Dùng VI](https://healthvietnam.com/tools/waist-body-fat) |
-| [Daily Macro & Fiber Calculator](./locales/en/calculators/macro.md) | Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal. | [Use EN](https://healthvietnam.com/en/tools/macro) · [Dùng VI](https://healthvietnam.com/tools/macro) |
-| [HbA1c ↔ Average Blood Glucose (eAG) Converter](./locales/en/calculators/hba1c.md) | Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation. | [Use EN](https://healthvietnam.com/en/tools/hba1c) · [Dùng VI](https://healthvietnam.com/tools/hba1c) |
-| [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./locales/en/calculators/lipid.md) | Interpret Total Cholesterol, HDL, Triglycerides, Non-HDL, TC/HDL ratio, and Friedewald LDL in mmol/L or mg/dL. | [Use EN](https://healthvietnam.com/en/tools/lipid) · [Dùng VI](https://healthvietnam.com/tools/lipid) |
-| [Blood Pressure Category, MAP & Pulse Pressure Calculator](./locales/en/calculators/blood-pressure.md) | Classify systolic/diastolic blood pressure per VNHA/ESC guidelines, compute MAP & pulse pressure, and flag hypertensive crisis. | [Use EN](https://healthvietnam.com/en/tools/blood-pressure) · [Dùng VI](https://healthvietnam.com/tools/blood-pressure) |
-| [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./locales/en/calculators/homa-ir.md) | Estimate insulin resistance with HOMA-IR (fasting insulin + glucose) or TyG Index (fasting triglycerides + glucose). | [Use EN](https://healthvietnam.com/en/tools/homa-ir) · [Dùng VI](https://healthvietnam.com/tools/homa-ir) |
-| [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./locales/en/calculators/lab-units.md) | Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin. | [Use EN](https://healthvietnam.com/en/tools/lab-units) · [Dùng VI](https://healthvietnam.com/tools/lab-units) |
-| [Kidney Function eGFR Calculator (CKD-EPI 2021)](./locales/en/calculators/egfr.md) | Estimate glomerular filtration rate (eGFR) using the 2021 race-free CKD-EPI creatinine equation with KDIGO G1–G5 staging. | [Use EN](https://healthvietnam.com/en/tools/egfr) · [Dùng VI](https://healthvietnam.com/tools/egfr) |
-| [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./locales/en/calculators/fib4.md) | Calculate non-invasive FIB-4 liver fibrosis score and AST/ALT ratio from age, AST, ALT, and platelet count. | [Use EN](https://healthvietnam.com/en/tools/fib4) · [Dùng VI](https://healthvietnam.com/tools/fib4) |
-| [Basic CBC Marker Interpreter & ANC Calculator](./locales/en/calculators/cbc.md) | Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC). | [Use EN](https://healthvietnam.com/en/tools/cbc) · [Dùng VI](https://healthvietnam.com/tools/cbc) |
-| [Daily Hydration & 90-Minute Sleep Cycle Planner](./locales/en/calculators/sleep.md) | Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles. | [Use EN](https://healthvietnam.com/en/tools/sleep) · [Dùng VI](https://healthvietnam.com/tools/sleep) |
-| [Exercise Calories Burned (MET) & Heart Rate Zones](./locales/en/calculators/exercise-calories.md) | Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka). | [Use EN](https://healthvietnam.com/en/tools/exercise-calories) · [Dùng VI](https://healthvietnam.com/tools/exercise-calories) |
-| [Pregnancy Due Date & Gestational Age Calculator](./locales/en/calculators/due-date.md) | Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound. | [Use EN](https://healthvietnam.com/en/tools/due-date) · [Dùng VI](https://healthvietnam.com/tools/due-date) |
-| [Ovulation & Fertile Window Calculator](./locales/en/calculators/ovulation.md) | Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles. | [Use EN](https://healthvietnam.com/en/tools/ovulation) · [Dùng VI](https://healthvietnam.com/tools/ovulation) |
+| [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./locales/en/calculators/bmi.md) · `MCP` | Calculate adult BMI with WHO Asia-Pacific cutoffs, resting metabolic rate (BMR), and total daily energy expenditure (TDEE). | [EN](https://healthvietnam.com/en/tools/bmi) · [VI](https://healthvietnam.com/tools/bmi) |
+| [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./locales/en/calculators/protein.md) · `MCP` | Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training. | [EN](https://healthvietnam.com/en/tools/protein) · [VI](https://healthvietnam.com/tools/protein) |
+| [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./locales/en/calculators/waist-body-fat.md) · `MCP` | Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation. | [EN](https://healthvietnam.com/en/tools/waist-body-fat) · [VI](https://healthvietnam.com/tools/waist-body-fat) |
+| [Daily Macro & Fiber Calculator](./locales/en/calculators/macro.md) · `MCP` | Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal. | [EN](https://healthvietnam.com/en/tools/macro) · [VI](https://healthvietnam.com/tools/macro) |
+
+### Heart & Metabolism (Tim mạch & Chuyển hóa) — 5 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [HbA1c ↔ Average Blood Glucose (eAG) Converter](./locales/en/calculators/hba1c.md) · `MCP` | Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation. | [EN](https://healthvietnam.com/en/tools/hba1c) · [VI](https://healthvietnam.com/tools/hba1c) |
+| [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./locales/en/calculators/lipid.md) · `MCP` | Interpret Total Cholesterol, HDL, Triglycerides, Non-HDL, TC/HDL ratio, and Friedewald LDL in mmol/L or mg/dL. | [EN](https://healthvietnam.com/en/tools/lipid) · [VI](https://healthvietnam.com/tools/lipid) |
+| [Blood Pressure Category, MAP & Pulse Pressure Calculator](./locales/en/calculators/blood-pressure.md) · `MCP` | Classify systolic/diastolic blood pressure per VNHA/ESC guidelines, compute MAP & pulse pressure, and flag hypertensive crisis. | [EN](https://healthvietnam.com/en/tools/blood-pressure) · [VI](https://healthvietnam.com/tools/blood-pressure) |
+| [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./locales/en/calculators/cardio-prevent.md) · `MCP` | Estimate 10-year Total CVD and ASCVD risk for adults 30–79 using the race-free AHA PREVENT™ 2024 base equations, incorporating eGFR and CKM syndrome staging. | [EN](https://healthvietnam.com/en/tools/cardio-prevent) · [VI](https://healthvietnam.com/tools/cardio-prevent) |
+| [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./locales/en/calculators/homa-ir.md) · `MCP` | Estimate insulin resistance with HOMA-IR (fasting insulin + glucose) or TyG Index (fasting triglycerides + glucose). | [EN](https://healthvietnam.com/en/tools/homa-ir) · [VI](https://healthvietnam.com/tools/homa-ir) |
+
+### Lab Test Interpreters (Đọc phiếu Xét nghiệm) — 4 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./locales/en/calculators/lab-units.md) | Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin. | [EN](https://healthvietnam.com/en/tools/lab-units) · [VI](https://healthvietnam.com/tools/lab-units) |
+| [Kidney Function eGFR Calculator (CKD-EPI 2021)](./locales/en/calculators/egfr.md) · `MCP` | Estimate glomerular filtration rate (eGFR) using the 2021 race-free CKD-EPI creatinine equation with KDIGO G1–G5 staging. | [EN](https://healthvietnam.com/en/tools/egfr) · [VI](https://healthvietnam.com/tools/egfr) |
+| [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./locales/en/calculators/fib4.md) · `MCP` | Calculate non-invasive FIB-4 liver fibrosis score and AST/ALT ratio from age, AST, ALT, and platelet count. | [EN](https://healthvietnam.com/en/tools/fib4) · [VI](https://healthvietnam.com/tools/fib4) |
+| [Basic CBC Marker Interpreter & ANC Calculator](./locales/en/calculators/cbc.md) | Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC). | [EN](https://healthvietnam.com/en/tools/cbc) · [VI](https://healthvietnam.com/tools/cbc) |
+
+### Lifestyle, Fitness & Maternity (Đời sống, Vận động & Thai sản) — 4 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Daily Hydration & 90-Minute Sleep Cycle Planner](./locales/en/calculators/sleep.md) · `MCP` | Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles. | [EN](https://healthvietnam.com/en/tools/sleep) · [VI](https://healthvietnam.com/tools/sleep) |
+| [Exercise Calories Burned (MET) & Heart Rate Zones](./locales/en/calculators/exercise-calories.md) · `MCP` | Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka). | [EN](https://healthvietnam.com/en/tools/exercise-calories) · [VI](https://healthvietnam.com/tools/exercise-calories) |
+| [Pregnancy Due Date & Gestational Age Calculator](./locales/en/calculators/due-date.md) · `MCP` | Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound. | [EN](https://healthvietnam.com/en/tools/due-date) · [VI](https://healthvietnam.com/tools/due-date) |
+| [Ovulation & Fertile Window Calculator](./locales/en/calculators/ovulation.md) | Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles. | [EN](https://healthvietnam.com/en/tools/ovulation) · [VI](https://healthvietnam.com/tools/ovulation) |
+
+### Pediatrics & Child Growth (Nhi khoa & Tăng trưởng) — 2 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)](./locales/en/calculators/child-bmi.md) · `MCP` | Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve. | [EN](https://healthvietnam.com/en/tools/child-bmi) · [VI](https://healthvietnam.com/tools/child-bmi) |
+| [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./locales/en/calculators/child-milestones.md) · `MCP` | Track all 12 CDC 2022 developmental age bands with preterm correction, skill-regression red flags, and exact M-CHAT-R scoring (16–30m). | [EN](https://healthvietnam.com/en/tools/child-milestones) · [VI](https://healthvietnam.com/tools/child-milestones) |
+
+### Chronic Disease & Cancer Screening (Sàng lọc Bệnh mạn & Ung thư) — 8 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./locales/en/calculators/diabetes-risk.md) · `MCP` | Assess prediabetes and type 2 diabetes risk in 60 seconds using the validated ADA/CDC (Bang 2009) score adapted with WHO Asia-Pacific BMI cutoffs (≥23) and waist screening. | [EN](https://healthvietnam.com/en/tools/diabetes-risk) · [VI](https://healthvietnam.com/tools/diabetes-risk) |
+| [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./locales/en/calculators/kidney-risk.md) · `MCP` | Screen chronic kidney disease risk factors (NKF) and map eGFR & uACR onto the KDIGO 2024 CGA prognosis matrix. | [EN](https://healthvietnam.com/en/tools/kidney-risk) · [VI](https://healthvietnam.com/tools/kidney-risk) |
+| [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./locales/en/calculators/colorectal-cancer-risk.md) · `MCP` | Assess colorectal cancer risk with the Asia-Pacific APCS score (Yeoh 2011), alarm-symptom gate, and FIT vs colonoscopy guidance. | [EN](https://healthvietnam.com/en/tools/colorectal-cancer-risk) · [VI](https://healthvietnam.com/tools/colorectal-cancer-risk) |
+| [Irritable Bowel Syndrome (IBS) Screener — Rome IV & Bristol](./locales/en/calculators/ibs-screening.md) · `MCP` | Screen IBS via Rome IV criteria, classify IBS-C/D/M/U by Bristol stool proportions, and flag 7 GI alarm features. | [EN](https://healthvietnam.com/en/tools/ibs-screening) · [VI](https://healthvietnam.com/tools/ibs-screening) |
+| [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./locales/en/calculators/hearing-check.md) · `MCP` | Auto-scored HHIA-S (0–40) and NIDCD hearing check with an urgent 72-hour sudden hearing loss red-flag alert. | [EN](https://healthvietnam.com/en/tools/hearing-check) · [VI](https://healthvietnam.com/tools/hearing-check) |
+| [Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)](./locales/en/calculators/menopause-map.md) · `MCP` | Stage reproductive aging per STRAW+10, score 11 MRS symptoms across 3 domains, and screen postmenopausal bleeding red flags. | [EN](https://healthvietnam.com/en/tools/menopause-map) · [VI](https://healthvietnam.com/tools/menopause-map) |
+| [Celiac Disease Risk Assessment (NICE NG20)](./locales/en/calculators/celiac-risk.md) · `MCP` | Screen GI, systemic, and autoimmune celiac indicators per NICE NG20 with an automatic false-negative gluten-free diet guard. | [EN](https://healthvietnam.com/en/tools/celiac-risk) · [VI](https://healthvietnam.com/tools/celiac-risk) |
+| [Palliative Care Needs & Symptom Burden (CAPC + ESAS-r)](./locales/en/calculators/palliative-care.md) · `MCP` | Evaluate serious illness burden using CAPC criteria and 0–10 ESAS-r symptom ratings to determine when palliative care co-management can help. | [EN](https://healthvietnam.com/en/tools/palliative-care) · [VI](https://healthvietnam.com/tools/palliative-care) |
+
+### Mental & Behavioral Health (Tâm thần & Hành vi) — 6 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./locales/en/calculators/depression-anxiety-bipolar.md) · `MCP` | Validated PHQ-9, GAD-7, and MDQ mental health screeners running 100% privately in your browser with immediate crisis support guidance. | [EN](https://healthvietnam.com/en/tools/depression-anxiety-bipolar) · [VI](https://healthvietnam.com/tools/depression-anxiety-bipolar) |
+| [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./locales/en/calculators/alcohol-suite.md) · `MCP` | Screen drinking patterns with AUDIT-C, convert drinks to WHO 10g units, estimate Watson (1980) TBW BAC with conservative clearance bands, and tally weekly calories & spending. | [EN](https://healthvietnam.com/en/tools/alcohol-suite) · [VI](https://healthvietnam.com/tools/alcohol-suite) |
+| [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./locales/en/calculators/nicotine-quit.md) · `MCP` | Measure physical nicotine dependence with the 6-item Fagerström Test (0–10), compute pack-years for USPSTF lung screening eligibility, and estimate financial savings. | [EN](https://healthvietnam.com/en/tools/nicotine-quit) · [VI](https://healthvietnam.com/tools/nicotine-quit) |
+| [Early Psychosis Risk Screener (PQ-B 21-Item)](./locales/en/calculators/psychosis-screening.md) · `MCP` | Private 21-item PQ-B screening with conditional distress scoring (0–105) and transparent clinical (≥6) and public (≥24) cutoffs. | [EN](https://healthvietnam.com/en/tools/psychosis-screening) · [VI](https://healthvietnam.com/tools/psychosis-screening) |
+| [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./locales/en/calculators/substance-addiction.md) · `MCP` | Evaluate 11 past-year DSM-5 criteria across alcohol, substances, or behavioral habits plus CAGE-AID and medical withdrawal safety alerts — 100% anonymous. | [EN](https://healthvietnam.com/en/tools/substance-addiction) · [VI](https://healthvietnam.com/tools/substance-addiction) |
+| [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./locales/en/calculators/teen-self-esteem.md) · `MCP` | Validated 10-item Rosenberg Self-Esteem Scale (0–30 with exact reverse scoring) for teens and young adults, 100% browser-private. | [EN](https://healthvietnam.com/en/tools/teen-self-esteem) · [VI](https://healthvietnam.com/tools/teen-self-esteem) |
+
+### Symptoms & Allergy Triage (Triệu chứng & Dị ứng) — 3 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)](./locales/en/calculators/symptom-checker.md) · `MCP` | 16 formally verified pediatric & adult symptom triage pathways with step-1 emergency red-flag gating and safety-netting return precautions. | [EN](https://healthvietnam.com/en/tools/symptom-checker) · [VI](https://healthvietnam.com/tools/symptom-checker) |
+| [7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)](./locales/en/calculators/allergy-navigator.md) · `MCP` | Select multiple symptoms across 7 body zones with automatic WAO 2020 multi-organ anaphylaxis alerting and condition matching. | [EN](https://healthvietnam.com/en/tools/allergy-navigator) · [VI](https://healthvietnam.com/tools/allergy-navigator) |
+| [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./locales/en/calculators/seasonal-disease-advisor.md) · `MCP` | Compare Flu, Dengue, RSV, and HFMD using Vietnam's 3-region seasonal profile, optimal diagnostic test windows, and MoH hospitalization red flags. | [EN](https://healthvietnam.com/en/tools/seasonal-disease-advisor) · [VI](https://healthvietnam.com/tools/seasonal-disease-advisor) |
+
+### Clinical Nutrition & Care Utilities (Dinh dưỡng Chuyên sâu & Tiện ích Y tế) — 5 Tools
+
+| Clinical Tool | What It Measures & Clinical Standard | Open Free |
+| :--- | :--- | :--- |
+| [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./locales/en/calculators/bhyt-calculator.md) · `MCP` | Estimate Vietnam household BHYT contributions with progressive discounts and check 3-tier hospital reimbursement, direct rare-disease routing, and 5-year co-pay caps. | [EN](https://healthvietnam.com/en/tools/bhyt-calculator) · [VI](https://healthvietnam.com/tools/bhyt-calculator) |
+| [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./locales/en/calculators/calcium-bone.md) · `MCP` | Estimate daily calcium from Vietnamese foods, convert carbonate/citrate supplements to elemental calcium, and compare against NIN Vietnam & IOF targets. | [EN](https://healthvietnam.com/en/tools/calcium-bone) · [VI](https://healthvietnam.com/tools/calcium-bone) |
+| [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./locales/en/calculators/diabetes-plate.md) · `MCP` | Build balanced 50/25/25 meals with Vietnamese staples & tropical fruits, calculate exact Net Carb & Glycemic Load (GL), and get instant Smart Swaps — zero login. | [EN](https://healthvietnam.com/en/tools/diabetes-plate) · [VI](https://healthvietnam.com/tools/diabetes-plate) |
+| [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./locales/en/calculators/doctor-visit-prep.md) | Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists — 100% private in browser. | [EN](https://healthvietnam.com/en/tools/doctor-visit-prep) · [VI](https://healthvietnam.com/tools/doctor-visit-prep) |
+| [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./locales/en/calculators/noise-exposure.md) · `MCP` | Calculate Daily Noise Dose % and 8-hour L_EX per NIOSH/WHO 3 dB exchange rules, plus an optional cross-platform live Web Audio microphone estimator. | [EN](https://healthvietnam.com/en/tools/noise-exposure) · [VI](https://healthvietnam.com/tools/noise-exposure) |
 
 ---
 
@@ -180,7 +250,7 @@ Explore curated cross-language guides organized by the most common real-world pa
 ## Reference Guides in This Repository
 
 - **[Platform Comparisons (`COMPARISONS.md`)](./COMPARISONS.md)** — Objective side-by-side comparison of Health Vietnam with WebMD, Healthline, MedlinePlus, MDCalc, Omni Calculator, and regional hospital portals.
-- **[Complete Guide to 41 Clinical Calculators (`HEALTH-CALCULATORS.md`)](./HEALTH-CALCULATORS.md)** — Formulas, WHO Asia-Pacific cutoffs, clinical limitations, and primary medical references.
+- **[Complete Guide to 41 Clinical Calculators & Screeners (`HEALTH-CALCULATORS.md`)](./HEALTH-CALCULATORS.md)** — Formulas, WHO Asia-Pacific cutoffs, clinical limitations, and primary medical references.
 - **[Frequently Asked Questions (`FAQ.md`)](./FAQ.md)** — Direct answers to 25+ high-intent medical reference, lab-unit, WHO-APAC BMI, and multilingual health questions.
 - **[Editorial Standards & Medical Disclaimer (`EDITORIAL-STANDARDS.md`)](./EDITORIAL-STANDARDS.md)** — Evidence sourcing, medical review governance, and YMYL safety standards.
 - **[Contributing (`CONTRIBUTING.md`)](./CONTRIBUTING.md)** — How to suggest new health topics, report broken links, or propose clinical reference updates.

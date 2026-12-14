@@ -43,4 +43,4 @@ Les informations de ce répertoire et de HealthVietnam.com sont fournies à titr
 
 ---
 
-[← 16 Calculateurs Cliniques Gratuits](./README.md) · [Retour au Répertoire Français](../README.md) · [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/exercise-calories)
+[← 41 Calculateurs Cliniques Gratuits](./README.md) · [Retour au Répertoire Français](../README.md) · [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/exercise-calories)

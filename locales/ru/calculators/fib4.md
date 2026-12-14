@@ -43,4 +43,4 @@ Best validated for ages 35–65 (cutoff shifts to < 2.0 for age ≥ 65). Does no
 
 ---
 
-[← 16 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/fib4)
+[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/fib4)

@@ -1,6 +1,6 @@
-# Health Vietnam — Полный медицинский справочник и 16 бесплатных калькуляторов (Русский)
+# Health Vietnam — Полный медицинский справочник и 41 бесплатных калькуляторов (Русский)
 
-> Health Vietnam (healthvietnam.com) — научно обоснованная многоязычная медицинская библиотека, охватывающая 28 клинических специальностей, 131 подкатегорию, 961 тему A–Z, более 1 028 000 страниц на 8 языках, 16 бесплатных клинических калькуляторов (с порогами ВОЗ для Азиатско-Тихоокеанского региона и единицами СИ) и открытый Remote MCP-сервер с 5 ИИ-навыками.
+> Health Vietnam (healthvietnam.com) — научно обоснованная многоязычная медицинская библиотека, охватывающая 28 клинических специальностей, 131 подкатегорию, 961 тему A–Z, более 1 028 000 страниц на 8 языках, 41 бесплатных клинических калькуляторов (с порогами ВОЗ для Азиатско-Тихоокеанского региона и единицами СИ) и открытый Remote MCP-сервер с 5 ИИ-навыками.
 
 - **Последнее обновление:** 2026-12-14
 - **Открыть на HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [https://healthvietnam.com](https://healthvietnam.com)
@@ -13,7 +13,7 @@
 
 - **Главная (EN):** [https://healthvietnam.com/en](https://healthvietnam.com/en)
 - **Болезни и клинические специальности:** [https://healthvietnam.com/en/conditions](https://healthvietnam.com/en/conditions)
-- **16 бесплатных медицинских калькуляторов:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Hub](./calculators/README.md)
+- **41 бесплатных медицинских калькуляторов:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Hub](./calculators/README.md)
 - **ИИ-навыки (5 Skills) и Remote MCP без API-ключа:** [Setup Guide](./mcp-and-skills.md) · `npx skills add healthvietnam/healthvietnam.com`
 - **Часто задаваемые вопросы (FAQ):** [FAQ](./faq.md)
 - **Клиническая методология и формулы:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
@@ -69,7 +69,7 @@
 
 ---
 
-## 16 бесплатных клинических калькуляторов (100% приватно в браузере)
+## 41 бесплатных клинических калькуляторов (100% приватно в браузере)
 
 > 100% вычислений выполняются локально в вашем браузере — без регистрации и без передачи личных медицинских данных на сервер.
 

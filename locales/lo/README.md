@@ -1,6 +1,6 @@
 # ສາລະບານສຸຂະພາບ ແລະ ການແພດ Health Vietnam (ພາສາລາວ)
 
-> Health Vietnam (healthvietnam.com) ແມ່ນຫ້ອງສະໝຸດຄວາມຮູ້ດ້ານສຸຂະພາບ, ພະຍາດ, ຜົນກວດຫ້ອງທົດລອງ, ໂພຊະນາການ ແລະ 16 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ ໃນ 8 ພາສາ ໂດຍອີງຕາມຫຼັກຖານທາງການແພດ ແລະ ມາດຕະຖານ WHO ອາຊີ-ປາຊີຟິກ.
+> Health Vietnam (healthvietnam.com) ແມ່ນຫ້ອງສະໝຸດຄວາມຮູ້ດ້ານສຸຂະພາບ, ພະຍາດ, ຜົນກວດຫ້ອງທົດລອງ, ໂພຊະນາການ ແລະ 41 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ ໃນ 8 ພາສາ ໂດຍອີງຕາມຫຼັກຖານທາງການແພດ ແລະ ມາດຕະຖານ WHO ອາຊີ-ປາຊີຟິກ.
 
 - **ອັບເດດລ່າສຸດ:** 2026-12-14
 - **ເຂົ້າເບິ່ງໃນ HealthVietnam.com:** [https://healthvietnam.com/lo](https://healthvietnam.com/lo)
@@ -12,7 +12,7 @@
 
 - **ໜ້າຫຼັກ:** [https://healthvietnam.com/lo](https://healthvietnam.com/lo)
 - **ພະຍາດ ແລະ ຂະແໜງການແພດ:** [https://healthvietnam.com/lo/conditions](https://healthvietnam.com/lo/conditions)
-- **16 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ:** [https://healthvietnam.com/lo/tools](https://healthvietnam.com/lo/tools) · [Local Index](./calculators/README.md)
+- **41 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ:** [https://healthvietnam.com/lo/tools](https://healthvietnam.com/lo/tools) · [Local Index](./calculators/README.md)
 - **ບົດຄວາມຫຼ້າສຸດ:** [https://healthvietnam.com/lo/articles](https://healthvietnam.com/lo/articles)
 - **ວິທີການຄິດໄລ່ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
 - **ມາດຕະຖານບັນນາທິການ:** [https://healthvietnam.com/lo/pages/about](https://healthvietnam.com/lo/pages/about) · **ຄະນະກຳມະການຜູ້ຊ່ຽວຊານການແພດ:** [https://healthvietnam.com/lo/pages/medical-expert-board](https://healthvietnam.com/lo/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ (ປອດໄພ 100% ໃນບຣາວເຊີ)
+## 41 ເຄື່ອງມືຄິດໄລ່ສຸຂະພາບຟຣີ (ປອດໄພ 100% ໃນບຣາວເຊີ)
 
 > ຄິດໄລ່ໃນບຣາວເຊີ 100% — ບໍ່ຕ້ອງເຂົ້າສູ່ລະບົບ ແລະ ບໍ່ສົ່ງຂໍ້ມູນສ່ວນຕົວໄປຫາເຊີບເວີ.
 

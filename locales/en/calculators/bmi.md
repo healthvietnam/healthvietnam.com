@@ -7,7 +7,7 @@
 - **Category:** Body & Nutrition
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ For adults ≥ 18 years only. Not intended for children, pregnant individuals, o
 - [WHO WPRO Asia-Pacific BMI Perspective (2000)](https://iris.who.int/handle/10665/206936)
 - [Mifflin et al., Am J Clin Nutr 1990](https://pubmed.ncbi.nlm.nih.gov/2305711/)
 
-
----
-
-## Parent Specialty
-
-- [Nutrition & Diets](../categories/dinh-duong/README.md) — [https://healthvietnam.com/en/nutrition-diets](https://healthvietnam.com/en/nutrition-diets)
-- [Diabetes & Endocrinology](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/en/diabetes-endocrinology](https://healthvietnam.com/en/diabetes-endocrinology)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,9 @@ Asian adults typically carry higher visceral fat at lower BMI values, so WHO WPR
 
 ## Related Free Clinical Calculators
 
-- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator →](https://healthvietnam.com/en/tools/protein)
-- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator →](https://healthvietnam.com/en/tools/waist-body-fat)
-- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator →](https://healthvietnam.com/en/tools/macro)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
 
 ---
 
@@ -61,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/bmi)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/bmi)

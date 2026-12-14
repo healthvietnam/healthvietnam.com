@@ -7,7 +7,7 @@
 - **Category:** Đọc phiếu Xét nghiệm
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,15 +22,6 @@ Chỉ dùng cho người trưởng thành ≥ 18 tuổi có Creatinine ổn đ�
 - [Inker et al., NEJM 2021 (CKD-EPI 2021)](https://pubmed.ncbi.nlm.nih.gov/34554658/)
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Thận & tiết niệu](../categories/than-tiet-nieu/README.md) — [https://healthvietnam.com/than-tiet-nieu](https://healthvietnam.com/than-tiet-nieu)
-- [Xét nghiệm & chẩn đoán](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/xet-nghiem-chan-doan](https://healthvietnam.com/xet-nghiem-chan-doan)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +34,9 @@ Chưa đủ để kết luận ngay. Theo KDIGO, chẩn đoán bệnh thận m�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Đổi đơn vị Xét nghiệm (mmol/L ↔ mg/dL, µmol/L)](./lab-units.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lab-units)
-- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/fib4)
-- [Đọc chỉ số Công thức máu cơ bản (CBC & ANC)](./cbc.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/cbc)
+- [Đổi đơn vị Xét nghiệm (mmol/L ↔ mg/dL, µmol/L)](./lab-units.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lab-units)
+- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/fib4)
+- [Đọc chỉ số Công thức máu cơ bản (CBC & ANC)](./cbc.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cbc)
 
 ---
 
@@ -61,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/egfr)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/egfr)

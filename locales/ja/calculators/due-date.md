@@ -42,4 +42,4 @@ Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the 
 
 ---
 
-[← 16種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/due-date)
+[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/due-date)

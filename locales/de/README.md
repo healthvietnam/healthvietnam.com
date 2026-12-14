@@ -1,6 +1,6 @@
 # Health Vietnam — Vollständiges Gesundheitsverzeichnis & 16 Klinische Rechner (Deutsch)
 
-> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 16 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
+> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 41 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
 
 - **Zuletzt aktualisiert:** 2026-12-14
 - **Auf HealthVietnam.com öffnen:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [https://healthvietnam.com](https://healthvietnam.com)

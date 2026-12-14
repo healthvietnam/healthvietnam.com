@@ -7,7 +7,7 @@
 - **Category:** Body & Nutrition
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,15 +21,6 @@ Individuals with chronic kidney disease (CKD) should consult a physician before 
 
 - [ISSN Position Stand: Protein and Exercise (2017)](https://pubmed.ncbi.nlm.nih.gov/28642676/)
 
-
----
-
-## Parent Specialty
-
-- [Nutrition & Diets](../categories/dinh-duong/README.md) — [https://healthvietnam.com/en/nutrition-diets](https://healthvietnam.com/en/nutrition-diets)
-- [Fitness & Exercise](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/en/fitness-exercise](https://healthvietnam.com/en/fitness-exercise)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -42,9 +33,9 @@ Hitting ~25–35g of protein per meal supports muscle protein synthesis and is e
 
 ## Related Free Clinical Calculators
 
-- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator →](https://healthvietnam.com/en/tools/bmi)
-- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator →](https://healthvietnam.com/en/tools/waist-body-fat)
-- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator →](https://healthvietnam.com/en/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
 
 ---
 
@@ -60,4 +51,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/protein)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/protein)

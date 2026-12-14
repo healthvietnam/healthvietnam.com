@@ -7,7 +7,7 @@
 - **Category:** Lab Test Interpreters
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,14 +21,6 @@ Conversion factors depend on molar mass and differ by analyte; always select the
 
 - [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
 
-
----
-
-## Parent Specialty
-
-- [Tests & Diagnostics](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/en/tests-diagnostics](https://healthvietnam.com/en/tests-diagnostics)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -41,9 +33,9 @@ Vietnam and Europe follow the International System of Units (SI), whereas the Un
 
 ## Related Free Clinical Calculators
 
-- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator →](https://healthvietnam.com/en/tools/egfr)
-- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator →](https://healthvietnam.com/en/tools/fib4)
-- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator →](https://healthvietnam.com/en/tools/cbc)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
 
 ---
 
@@ -59,4 +51,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/lab-units)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/lab-units)

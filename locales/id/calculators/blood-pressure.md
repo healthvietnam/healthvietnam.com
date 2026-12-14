@@ -2,32 +2,24 @@
 
 > Klasifikasikan tekanan darah sistolik/diastolik sesuai pedoman VNHA/ESC, hitung MAP & tekanan nadi, serta deteksi krisis hipertensi.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/blood-pressure**](https://healthvietnam.com/id/tools/blood-pressure)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/blood-pressure**](https://healthvietnam.com/id/tools/blood-pressure)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
 - **Category:** Jantung & Metabolisme
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Khusus dewasa. Tekanan darah ≥ 180/120 mmHg disertai nyeri dada, sesak napas, gejala neurologis, atau gangguan penglihatan memerlukan penanganan gawat darurat segera.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
-
-
----
-
-## Spesialisasi Induk
-
-- [Jantung & Tekanan Darah](../categories/tim-mach/README.md) — [https://healthvietnam.com/id/heart-blood-pressure](https://healthvietnam.com/id/heart-blood-pressure)
-
 
 ---
 
@@ -39,11 +31,12 @@ VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and cl
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Konverter HbA1c ↔ Glukosa Darah Rata-Rata (eAG)](./hba1c.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/hba1c)
-- [Analisis Panel Lipid (Non-HDL, Rasio TC/HDL & LDL Friedewald)](./lipid.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/lipid)
-- [Kalkulator Resistensi Insulin (HOMA-IR & Indeks TyG)](./homa-ir.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/homa-ir)
+- [Konverter HbA1c ↔ Glukosa Darah Rata-Rata (eAG)](./hba1c.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/hba1c)
+- [Analisis Panel Lipid (Non-HDL, Rasio TC/HDL & LDL Friedewald)](./lipid.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/lipid)
+- [Kalkulator Risiko Kardiovaskular 10 Tahun (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/cardio-prevent)
+- [Kalkulator Resistensi Insulin (HOMA-IR & Indeks TyG)](./homa-ir.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/homa-ir)
 
 ---
 
@@ -55,8 +48,8 @@ VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and cl
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/blood-pressure)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/blood-pressure)

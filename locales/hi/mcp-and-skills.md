@@ -1,6 +1,6 @@
 # 5 AI Agent Skills और ज़ीरो-ऑथ Remote MCP — Health Vietnam (हिन्दी)
 
-> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 16 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
+> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 41 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
 
 - **Remote MCP Endpoint (Zero-Auth Streamable HTTP):** `https://healthvietnam.com/mcp`
 - **Full Technical Reference (EN):** [`mcp/README.md`](../../mcp/README.md) · [`skills/README.md`](../../skills/README.md)

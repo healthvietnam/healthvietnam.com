@@ -2,32 +2,24 @@
 
 > Konversi satuan dua arah instan untuk 9 tes darah umum: glukosa, kolesterol, trigliserida, kreatinin, asam urat, ureum/BUN, bilirubin, kalsium, dan hemoglobin.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/lab-units**](https://healthvietnam.com/id/tools/lab-units)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/lab-units**](https://healthvietnam.com/id/tools/lab-units)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Interpretasi Hasil Lab
+- **Category:** Analisis Hasil Lab
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Faktor konversi bergantung pada massa molar dan berbeda untuk setiap zat; selalu pilih nama pemeriksaan yang tepat sebelum mengonversi.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
-
-
----
-
-## Spesialisasi Induk
-
-- [Tes & Diagnostik Medis](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/id/tests-diagnostics](https://healthvietnam.com/id/tests-diagnostics)
-
 
 ---
 
@@ -39,11 +31,11 @@ Vietnam and Europe follow the International System of Units (SI), whereas the Un
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Kalkulator Fungsi Ginjal eGFR (CKD-EPI 2021)](./egfr.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/egfr)
-- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/fib4)
-- [Interpretasi Darah Lengkap (CBC) Dasar & Kalkulator ANC](./cbc.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/cbc)
+- [Kalkulator Fungsi Ginjal eGFR (CKD-EPI 2021)](./egfr.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/egfr)
+- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/fib4)
+- [Interpretasi Darah Lengkap (CBC) Dasar & Kalkulator ANC](./cbc.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/cbc)
 
 ---
 
@@ -55,8 +47,8 @@ Vietnam and Europe follow the International System of Units (SI), whereas the Un
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/lab-units)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/lab-units)

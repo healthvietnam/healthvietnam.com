@@ -43,4 +43,4 @@ Friedewald LDL is invalid when triglycerides ≥ 400 mg/dL (4.52 mmol/L). LDL ta
 
 ---
 
-[← 16 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/lipid)
+[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/lipid)

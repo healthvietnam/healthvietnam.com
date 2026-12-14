@@ -2,33 +2,24 @@
 
 > แบ่งเป้าหมายแคลอรีต่อวันของคุณเป็นกรัมของโปรตีน คาร์โบไฮเดรต ไขมันดี และใยอาหาร ตามเป้าหมายของคุณ
 
-- **คำนวณออนไลน์:** [**https://healthvietnam.com/th/tools/macro**](https://healthvietnam.com/th/tools/macro)
-- **ตรวจสอบทางการแพทย์ล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
+- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/macro**](https://healthvietnam.com/th/tools/macro)
+- **ตรวจสอบล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
 - **Category:** รูปร่างและโภชนาการ
-- **สูตรคำนวณและหลักฐานทางคลินิก:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
 
-> **Privacy & Speed:** คำนวณบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบ และไม่ส่งข้อมูลสุขภาพส่วนบุคคลไปยังเซิร์ฟเวอร์
+> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัดทางการแพทย์
+## ขอบเขตการใช้งานและข้อจำกัด
 
 เป็นแนวทางทั่วไปสำหรับผู้ใหญ่ที่มีสุขภาพดี หากต้องการโภชนบำบัดทางการแพทย์ ควรปรึกษานักกำหนดอาหารวิชาชีพ
 
 ---
 
-## เอกสารอ้างอิงและแนวทางเวชปฏิบัติ
+## เอกสารอ้างอิงทางคลินิก
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
-
-
----
-
-## หมวดหมู่หลัก
-
-- [โภชนาการและการควบคุมอาหาร](../categories/dinh-duong/README.md) — [https://healthvietnam.com/th/nutrition-diets](https://healthvietnam.com/th/nutrition-diets)
-- [สมรรถภาพทางกายและการออกกำลังกาย](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/th/fitness-exercise](https://healthvietnam.com/th/fitness-exercise)
-
 
 ---
 
@@ -40,11 +31,11 @@ Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorpti
 
 ---
 
-## เครื่องมือคำนวณสุขภาพที่เกี่ยวข้อง
+## เครื่องมือที่เกี่ยวข้อง
 
-- [เครื่องคำนวณ BMI, BMR และ TDEE (เกณฑ์ WHO เอเชีย-แปซิฟิก)](./bmi.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/bmi)
-- [เครื่องคำนวณความต้องการโปรตีนและการรักษามวลกล้ามเนื้อ (GLP-1 และการออกกำลังกาย)](./protein.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/protein)
-- [เครื่องประเมินอัตราส่วนเส้นรอบเอวต่อส่วนสูง (WHtR) และไขมันในร่างกาย](./waist-body-fat.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/waist-body-fat)
+- [เครื่องคำนวณ BMI, BMR และ TDEE (เกณฑ์ WHO เอเชีย-แปซิฟิก)](./bmi.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/bmi)
+- [เครื่องคำนวณความต้องการโปรตีนและการรักษามวลกล้ามเนื้อ (GLP-1 และการออกกำลังกาย)](./protein.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/protein)
+- [เครื่องประเมินอัตราส่วนเส้นรอบเอวต่อส่วนสูง (WHtR) และไขมันในร่างกาย](./waist-body-fat.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/waist-body-fat)
 
 ---
 
@@ -54,10 +45,10 @@ Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorpti
 
 ---
 
-## ข้อสงวนสิทธิ์ทางการแพทย์
+## ข้อจำกัดความรับผิดชอบทางการแพทย์
 
-ข้อมูลในสารบบนี้และบน HealthVietnam.com จัดทำขึ้นเพื่อการศึกษาและให้ความรู้ด้านสุขภาพเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือคำแนะนำจากแพทย์ผู้เชี่ยวชาญได้
+เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
 
 ---
 
-[← 16 เครื่องมือคำนวณสุขภาพฟรี](./README.md) · [กลับสู่สารบบภาษาไทย](../README.md) · [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/macro)
+[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/macro)

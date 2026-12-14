@@ -3,7 +3,7 @@
 > Health Vietnam(healthvietnam.com)은 28개 임상 진료과·건강 분야, 131개 하위 주제, 961개 A–Z 색인, 8개 언어 102만 페이지 이상을 제공하는 근거 기반 건강 정보 라이브러리입니다. WHO 아시아-태평양 기준을 반영한 16종 무료 브라우저 전용 계산기와 무인증 Remote MCP 서버(5개 AI Agent Skills 포함)를 제공합니다.
 
 - **최종 업데이트:** 2026-12-14
-- **HealthVietnam.com에서 보기:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [16 Calculators](https://healthvietnam.com/en/tools)
+- **HealthVietnam.com에서 보기:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 

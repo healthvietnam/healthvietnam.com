@@ -7,7 +7,7 @@
 - **Category:** Heart & Metabolism
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,14 +21,6 @@ Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neu
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
 
-
----
-
-## Parent Specialty
-
-- [Heart & Blood Pressure](../categories/tim-mach/README.md) — [https://healthvietnam.com/en/heart-blood-pressure](https://healthvietnam.com/en/heart-blood-pressure)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -41,9 +33,10 @@ VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and cl
 
 ## Related Free Clinical Calculators
 
-- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator →](https://healthvietnam.com/en/tools/hba1c)
-- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lipid)
-- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator →](https://healthvietnam.com/en/tools/homa-ir)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/en/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
@@ -59,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/blood-pressure)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)

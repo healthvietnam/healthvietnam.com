@@ -7,7 +7,7 @@
 - **Category:** Heart & Metabolism
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ Requires an 8–12 hour fasting blood draw. Reference cutoffs vary by assay and 
 - [Matthews et al., Diabetologia 1985 (HOMA-IR)](https://pubmed.ncbi.nlm.nih.gov/3899825/)
 - [Guerrero-Romero et al., JCEM 2010 (TyG Index)](https://pubmed.ncbi.nlm.nih.gov/20484475/)
 
-
----
-
-## Parent Specialty
-
-- [Diabetes & Endocrinology](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/en/diabetes-endocrinology](https://healthvietnam.com/en/diabetes-endocrinology)
-- [Women's Health](../categories/phu-khoa/README.md) — [https://healthvietnam.com/en/womens-health](https://healthvietnam.com/en/womens-health)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,10 @@ Switch to the TyG Index tab, which only needs fasting triglycerides and glucose 
 
 ## Related Free Clinical Calculators
 
-- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator →](https://healthvietnam.com/en/tools/hba1c)
-- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lipid)
-- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator →](https://healthvietnam.com/en/tools/blood-pressure)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/en/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
 
 ---
 
@@ -61,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/homa-ir)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)

@@ -1,6 +1,6 @@
-# Health Vietnam — संपूर्ण स्वास्थ्य निर्देशिका और 16 निःशुल्क क्लिनिकल कैलकुलेटर (हिन्दी)
+# Health Vietnam — संपूर्ण स्वास्थ्य निर्देशिका और 41 निःशुल्क क्लिनिकल कैलकुलेटर (हिन्दी)
 
-> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 16 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
+> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 41 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
 
 - **अंतिम अपडेट:** 2026-12-14
 - **HealthVietnam.com पर खोलें:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [https://healthvietnam.com](https://healthvietnam.com)
@@ -13,7 +13,7 @@
 
 - **होमपेज (EN):** [https://healthvietnam.com/en](https://healthvietnam.com/en)
 - **रोग और क्लिनिकल विशेषज्ञताएं:** [https://healthvietnam.com/en/conditions](https://healthvietnam.com/en/conditions)
-- **16 निःशुल्क स्वास्थ्य कैलकुलेटर:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Hub](./calculators/README.md)
+- **41 निःशुल्क स्वास्थ्य कैलकुलेटर:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Hub](./calculators/README.md)
 - **5 AI Agent Skills और ज़ीरो-ऑथ Remote MCP:** [Setup Guide](./mcp-and-skills.md) · `npx skills add healthvietnam/healthvietnam.com`
 - **अक्सर पूछे जाने वाले प्रश्न (FAQ):** [FAQ](./faq.md)
 - **क्लिनिकल सूत्र और प्रमाण:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
@@ -69,7 +69,7 @@
 
 ---
 
-## 16 निःशुल्क क्लिनिकल कैलकुलेटर (100% ब्राउज़र में सुरक्षित)
+## 41 निःशुल्क क्लिनिकल कैलकुलेटर (100% ब्राउज़र में सुरक्षित)
 
 > 100% आपके ब्राउज़र में गणना — कोई लॉगिन आवश्यक नहीं और कोई व्यक्तिगत स्वास्थ्य डेटा सर्वर पर नहीं भेजा जाता।
 

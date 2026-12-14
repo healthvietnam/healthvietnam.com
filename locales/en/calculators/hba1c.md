@@ -7,7 +7,7 @@
 - **Category:** Heart & Metabolism
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,14 +22,6 @@ HbA1c may be unreliable in anemia, recent transfusion, hemoglobinopathies (e.g. 
 - [ADA ADAG Study (Nathan et al., Diabetes Care 2008)](https://pubmed.ncbi.nlm.nih.gov/18540046/)
 - [CDC A1C Test Reference Ranges](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html)
 
-
----
-
-## Parent Specialty
-
-- [Diabetes & Endocrinology](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/en/diabetes-endocrinology](https://healthvietnam.com/en/diabetes-endocrinology)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -42,9 +34,10 @@ No single test should be used for self-diagnosis; physicians typically confirm w
 
 ## Related Free Clinical Calculators
 
-- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lipid)
-- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator →](https://healthvietnam.com/en/tools/blood-pressure)
-- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator →](https://healthvietnam.com/en/tools/homa-ir)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
@@ -60,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/hba1c)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/hba1c)

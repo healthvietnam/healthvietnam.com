@@ -43,4 +43,4 @@ Best validated for ages 35–65 (cutoff shifts to < 2.0 for age ≥ 65). Does no
 
 ---
 
-[← 16種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/fib4)
+[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/fib4)

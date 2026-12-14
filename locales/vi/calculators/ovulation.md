@@ -7,7 +7,7 @@
 - **Category:** Đời sống, Vận động & Thai sản
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -21,16 +21,6 @@ Không sử dụng công cụ tính lịch làm biện pháp tránh thai duy nh�
 
 - [Wilcox et al., NEJM 1995 (6-Day Fertile Window)](https://pubmed.ncbi.nlm.nih.gov/7477165/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Phụ khoa & sức khỏe phụ nữ](../categories/phu-khoa/README.md) — [https://healthvietnam.com/phu-khoa](https://healthvietnam.com/phu-khoa)
-- [Thai kỳ & sau sinh](../categories/thai-ky-sau-sinh/README.md) — [https://healthvietnam.com/thai-ky-sau-sinh](https://healthvietnam.com/thai-ky-sau-sinh)
-- [Nam khoa & sinh sản](../categories/nam-khoa-sinh-san/README.md) — [https://healthvietnam.com/nam-khoa-sinh-san](https://healthvietnam.com/nam-khoa-sinh-san)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +33,9 @@ Nghiên cứu kinh điển trên NEJM cho thấy tinh trùng có thể sống t�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính lượng Nước mỗi ngày & Chu kỳ Giấc ngủ 90 phút](./sleep.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/sleep)
-- [Tính Calo tiêu hao (MET) & 5 Vùng Nhịp tim đích](./exercise-calories.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/exercise-calories)
-- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/due-date)
+- [Tính lượng Nước mỗi ngày & Chu kỳ Giấc ngủ 90 phút](./sleep.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/sleep)
+- [Tính Calo tiêu hao (MET) & 5 Vùng Nhịp tim đích](./exercise-calories.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/exercise-calories)
+- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/due-date)
 
 ---
 
@@ -61,4 +51,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/ovulation)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/ovulation)

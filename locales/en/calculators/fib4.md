@@ -7,7 +7,7 @@
 - **Category:** Lab Test Interpreters
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ Best validated for ages 35–65 (cutoff shifts to < 2.0 for age ≥ 65). Does no
 - [Sterling et al., Hepatology 2006 (FIB-4)](https://pubmed.ncbi.nlm.nih.gov/16729309/)
 - [EASL–EASD–EASO MASLD Guidelines (2024)](https://pubmed.ncbi.nlm.nih.gov/38851997/)
 
-
----
-
-## Parent Specialty
-
-- [Digestive & Liver Health](../categories/tieu-hoa-gan-mat/README.md) — [https://healthvietnam.com/en/digestive-liver-health](https://healthvietnam.com/en/digestive-liver-health)
-- [Tests & Diagnostics](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/en/tests-diagnostics](https://healthvietnam.com/en/tests-diagnostics)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,9 @@ Enter platelets in 10⁹/L (G/L, e.g. 220). If your report lists 220,000 /µL, d
 
 ## Related Free Clinical Calculators
 
-- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lab-units)
-- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator →](https://healthvietnam.com/en/tools/egfr)
-- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator →](https://healthvietnam.com/en/tools/cbc)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
 
 ---
 
@@ -61,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/fib4)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/fib4)

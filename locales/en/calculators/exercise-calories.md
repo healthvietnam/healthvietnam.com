@@ -7,7 +7,7 @@
 - **Category:** Lifestyle, Fitness & Maternity
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ Values are population estimates. Beta-blockers and cardiac conditions alter hear
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
-
----
-
-## Parent Specialty
-
-- [Fitness & Exercise](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/en/fitness-exercise](https://healthvietnam.com/en/fitness-exercise)
-- [Heart & Blood Pressure](../categories/tim-mach/README.md) — [https://healthvietnam.com/en/heart-blood-pressure](https://healthvietnam.com/en/heart-blood-pressure)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,9 @@ Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower i
 
 ## Related Free Clinical Calculators
 
-- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator →](https://healthvietnam.com/en/tools/sleep)
-- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator →](https://healthvietnam.com/en/tools/due-date)
-- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator →](https://healthvietnam.com/en/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
 
 ---
 
@@ -61,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/exercise-calories)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)

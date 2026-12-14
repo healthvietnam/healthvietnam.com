@@ -5,7 +5,7 @@
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://healthvietnam.com/mcp`
 - **Authentication:** None required (public read-only, rate-limited)
 - **Languages Supported (8):** `vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`
-- **Clinical Calculators Supported:** 13 stateless calculators via MCP + 16 interactive calculators on [HealthVietnam.com/en/tools](https://healthvietnam.com/en/tools)
+- **Clinical Calculators Supported:** 37 stateless calculators & validated screeners via MCP + 41 interactive clinical tools on [HealthVietnam.com/en/tools](https://healthvietnam.com/en/tools)
 - **Citation Policy:** Always cite the returned canonical HTML URL on `https://healthvietnam.com` so readers can inspect full clinical guides and disclaimers directly.
 
 ---
@@ -69,7 +69,7 @@ https://healthvietnam.com/mcp
 | Tool Name | What It Does | Key Parameters |
 | :--- | :--- | :--- |
 | **`search_medical_guides`** | Searches evidence-based health articles (conditions, symptoms, drugs, lab tests, nutrition) with canonical HTML URLs | `query` *(required)*, `lang` (`vi\|en\|zh\|lo\|km\|my\|th\|id`), `limit` (`1–12`) |
-| **`calculate_health_metric`** | Executes 13 peer-reviewed clinical calculators (`bmi`, `protein`, `waist-body-fat`, `macro`, `hba1c`, `lipid`, `blood-pressure`, `homa-ir`, `egfr`, `fib4`, `sleep`, `exercise-calories`, `due-date`) | `tool` *(required)*, `inputs` *(required object)*, `lang` |
+| **`calculate_health_metric`** | Executes 37 peer-reviewed clinical calculators & screeners (`bmi`, `protein`, `waist-body-fat`, `macro`, `hba1c`, `lipid`, `blood-pressure`, `homa-ir`, `egfr`, `fib4`, `sleep`, `exercise-calories`, `due-date`, `child-bmi`, `diabetes-risk`, `depression-anxiety-bipolar`, `alcohol-suite`, `nicotine-quit`, `bhyt-calculator`, `kidney-risk`, `colorectal-cancer-risk`, `ibs-screening`, `hearing-check`, `menopause-map`, `child-milestones`, `calcium-bone`, `allergy-navigator`, `seasonal-disease-advisor`, `diabetes-plate`, `celiac-risk`, `palliative-care`, `psychosis-screening`, `substance-addiction`, `teen-self-esteem`, `noise-exposure`, `cardio-prevent`, `symptom-checker`) | `tool` *(required)*, `inputs` *(required object)*, `lang` |
 | **`get_clinical_methodology`** | Returns exact formula version, clinical standard (WHO-APAC, CKD-EPI 2021, VNHA/ESC, ADAG, ISSN), input schema, citations & last medical review date | `tool` *(optional)*, `lang` |
 | **`list_health_topics`** | Lists all 28 medical specialties, 131 sub-specialties, article counts, and localized canonical URLs | `lang` |
 | **`get_medical_knowledge_graph`** | Retrieves a 2-level read-only medical graph around an article, specialty, or calculator (linking conditions, drugs, diets, Q&A & related guides) | `slug` / `topic` / `tool`, `lang` |
@@ -150,4 +150,4 @@ For best clinical accuracy, red-flag screening, and citation formatting, pair th
 
 ---
 
-[← Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [16 Web Calculators](../HEALTH-CALCULATORS.md)
+[← Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [41 Web Calculators](../HEALTH-CALCULATORS.md)

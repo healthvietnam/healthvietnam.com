@@ -42,4 +42,4 @@ Do not rely on calendar calculations as a standalone contraception method, as ov
 
 ---
 
-[← 16 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/ovulation)
+[← 41 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/ovulation)

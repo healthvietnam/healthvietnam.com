@@ -43,4 +43,4 @@ Alle Inhalte dieses Verzeichnisses und auf HealthVietnam.com dienen ausschließl
 
 ---
 
-[← 16 Kostenlose Klinische Rechner](./README.md) · [Zurück zum deutschen Verzeichnis](../README.md) · [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/homa-ir)
+[← 41 Kostenlose Klinische Rechner](./README.md) · [Zurück zum deutschen Verzeichnis](../README.md) · [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/homa-ir)

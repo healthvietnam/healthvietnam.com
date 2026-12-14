@@ -42,4 +42,4 @@ Individuals with chronic kidney disease (CKD) should consult a physician before 
 
 ---
 
-[← 16 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/protein)
+[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/protein)

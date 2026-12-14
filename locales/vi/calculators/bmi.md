@@ -7,7 +7,7 @@
 - **Category:** Thể trạng & Dinh dưỡng
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,15 +22,6 @@ Chỉ áp dụng cho người trưởng thành ≥ 18 tuổi. Không dùng cho t
 - [WHO WPRO Asia-Pacific BMI Perspective (2000)](https://iris.who.int/handle/10665/206936)
 - [Mifflin et al., Am J Clin Nutr 1990](https://pubmed.ncbi.nlm.nih.gov/2305711/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Dinh dưỡng & Chế độ ăn](../categories/dinh-duong/README.md) — [https://healthvietnam.com/dinh-duong](https://healthvietnam.com/dinh-duong)
-- [Tiểu đường & nội tiết](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/tieu-duong-noi-tiet](https://healthvietnam.com/tieu-duong-noi-tiet)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +34,9 @@ Người châu Á thường tích tụ nhiều mỡ nội tạng hơn ở cùng 
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/protein)
-- [Tính Vòng eo / Chiều cao (WHtR) & Mỡ cơ thể](./waist-body-fat.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/waist-body-fat)
-- [Tính Macro (Đạm / Tinh bột / Chất béo) & Chất xơ](./macro.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/macro)
+- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/protein)
+- [Tính Vòng eo / Chiều cao (WHtR) & Mỡ cơ thể](./waist-body-fat.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/waist-body-fat)
+- [Tính Macro (Đạm / Tinh bột / Chất béo) & Chất xơ](./macro.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/macro)
 
 ---
 
@@ -61,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/bmi)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/bmi)

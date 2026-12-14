@@ -7,7 +7,7 @@
 - **Category:** Đọc phiếu Xét nghiệm
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -21,15 +21,6 @@ Khoảng tham chiếu thay đổi theo từng máy xét nghiệm, tuổi, giới
 
 - [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Xét nghiệm & chẩn đoán](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/xet-nghiem-chan-doan](https://healthvietnam.com/xet-nghiem-chan-doan)
-- [Sống khỏe tổng quát](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/suc-khoe-chung](https://healthvietnam.com/suc-khoe-chung)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -42,9 +33,9 @@ Mỗi bệnh viện dùng hóa chất và máy phân tích khác nhau nên ngư�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Đổi đơn vị Xét nghiệm (mmol/L ↔ mg/dL, µmol/L)](./lab-units.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lab-units)
-- [Ước tính Chức năng Thận eGFR (CKD-EPI 2021)](./egfr.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/egfr)
-- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/fib4)
+- [Đổi đơn vị Xét nghiệm (mmol/L ↔ mg/dL, µmol/L)](./lab-units.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lab-units)
+- [Ước tính Chức năng Thận eGFR (CKD-EPI 2021)](./egfr.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/egfr)
+- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/fib4)
 
 ---
 
@@ -60,4 +51,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/cbc)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/cbc)

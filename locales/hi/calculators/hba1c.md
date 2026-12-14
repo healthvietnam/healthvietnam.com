@@ -43,4 +43,4 @@ HbA1c may be unreliable in anemia, recent transfusion, hemoglobinopathies (e.g. 
 
 ---
 
-[← 16 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/hba1c)
+[← 41 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/hba1c)

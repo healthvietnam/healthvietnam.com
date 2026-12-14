@@ -7,7 +7,7 @@
 - **Category:** Lifestyle, Fitness & Maternity
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,15 +21,6 @@ Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the 
 
 - [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
 
-
----
-
-## Parent Specialty
-
-- [Pregnancy & Postpartum](../categories/thai-ky-sau-sinh/README.md) — [https://healthvietnam.com/en/pregnancy-postpartum](https://healthvietnam.com/en/pregnancy-postpartum)
-- [Women's Health](../categories/phu-khoa/README.md) — [https://healthvietnam.com/en/womens-health](https://healthvietnam.com/en/womens-health)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -42,9 +33,9 @@ Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while
 
 ## Related Free Clinical Calculators
 
-- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator →](https://healthvietnam.com/en/tools/sleep)
-- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator →](https://healthvietnam.com/en/tools/exercise-calories)
-- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator →](https://healthvietnam.com/en/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
 
 ---
 
@@ -60,4 +51,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/due-date)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/due-date)

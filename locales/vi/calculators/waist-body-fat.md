@@ -7,7 +7,7 @@
 - **Category:** Thể trạng & Dinh dưỡng
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,16 +22,6 @@ Không áp dụng cho phụ nữ mang thai hoặc người có cổ trướng. �
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Dinh dưỡng & Chế độ ăn](../categories/dinh-duong/README.md) — [https://healthvietnam.com/dinh-duong](https://healthvietnam.com/dinh-duong)
-- [Tiểu đường & nội tiết](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/tieu-duong-noi-tiet](https://healthvietnam.com/tieu-duong-noi-tiet)
-- [Tim mạch & huyết áp](../categories/tim-mach/README.md) — [https://healthvietnam.com/tim-mach](https://healthvietnam.com/tim-mach)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -44,9 +34,9 @@ Theo WHO Châu Á, vòng eo nên dưới 90 cm ở nam và dưới 80 cm ở n�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính BMI, BMR & TDEE (WHO Châu Á)](./bmi.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/bmi)
-- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/protein)
-- [Tính Macro (Đạm / Tinh bột / Chất béo) & Chất xơ](./macro.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/macro)
+- [Tính BMI, BMR & TDEE (WHO Châu Á)](./bmi.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/bmi)
+- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/protein)
+- [Tính Macro (Đạm / Tinh bột / Chất béo) & Chất xơ](./macro.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/macro)
 
 ---
 
@@ -62,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/waist-body-fat)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/waist-body-fat)

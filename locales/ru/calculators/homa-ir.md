@@ -43,4 +43,4 @@ Requires an 8–12 hour fasting blood draw. Reference cutoffs vary by assay and 
 
 ---
 
-[← 16 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/homa-ir)
+[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/homa-ir)

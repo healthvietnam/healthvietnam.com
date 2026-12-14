@@ -42,4 +42,4 @@ Conversion factors depend on molar mass and differ by analyte; always select the
 
 ---
 
-[← 16種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/lab-units)
+[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/lab-units)

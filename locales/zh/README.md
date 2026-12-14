@@ -1,6 +1,6 @@
 # Health Vietnam 循证医学与健康全目录（简体中文）
 
-> Health Vietnam（healthvietnam.com）是一个覆盖 8 种语言的循证医学与健康知识库，包含 28 大临床与健康专科、131 个细分专题、960+ A–Z 健康词条以及 16 款免费隐私保护的临床计算器（采用 WHO 亚太标准与国际临床指南）。
+> Health Vietnam（healthvietnam.com）是一个覆盖 8 种语言的循证医学与健康知识库，包含 28 大临床与健康专科、131 个细分专题、960+ A–Z 健康词条以及 41 款免费隐私保护的临床计算器（采用 WHO 亚太标准与国际临床指南）。
 
 - **最后更新:** 2026-12-14
 - **前往 HealthVietnam.com 浏览完整内容:** [https://healthvietnam.com/zh](https://healthvietnam.com/zh)
@@ -12,7 +12,7 @@
 
 - **首页:** [https://healthvietnam.com/zh](https://healthvietnam.com/zh)
 - **疾病与临床专科总览:** [https://healthvietnam.com/zh/conditions](https://healthvietnam.com/zh/conditions)
-- **16 款免费临床健康计算器:** [https://healthvietnam.com/zh/tools](https://healthvietnam.com/zh/tools) · [Local Index](./calculators/README.md)
+- **41 款免费临床健康计算器:** [https://healthvietnam.com/zh/tools](https://healthvietnam.com/zh/tools) · [Local Index](./calculators/README.md)
 - **最新健康文章:** [https://healthvietnam.com/zh/articles](https://healthvietnam.com/zh/articles)
 - **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
 - **编辑与审核流程:** [https://healthvietnam.com/zh/pages/about](https://healthvietnam.com/zh/pages/about) · **医学专家顾问委员会:** [https://healthvietnam.com/zh/pages/medical-expert-board](https://healthvietnam.com/zh/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 款免费临床健康计算器（100% 浏览器本地隐私计算）
+## 41 款免费临床健康计算器（100% 浏览器本地隐私计算）
 
 > 100% 浏览器本地运行 — 无需登录，您的个人健康数据不会上传至任何服务器。
 

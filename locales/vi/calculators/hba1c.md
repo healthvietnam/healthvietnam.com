@@ -7,7 +7,7 @@
 - **Category:** Tim mạch & Chuyển hóa
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,14 +22,6 @@ HbA1c có thể kém chính xác khi thiếu máu, mất máu/truyền máu gầ
 - [ADA ADAG Study (Nathan et al., Diabetes Care 2008)](https://pubmed.ncbi.nlm.nih.gov/18540046/)
 - [CDC A1C Test Reference Ranges](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html)
 
-
----
-
-## Chuyên khoa cha
-
-- [Tiểu đường & nội tiết](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/tieu-duong-noi-tiet](https://healthvietnam.com/tieu-duong-noi-tiet)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -42,9 +34,10 @@ Không tự chẩn đoán từ một lần thử đơn lẻ; bác sĩ thường 
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lipid)
-- [Đánh giá Huyết áp, MAP & Áp lực mạch](./blood-pressure.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/blood-pressure)
-- [Tính Chỉ số Kháng insulin (HOMA-IR & TyG Index)](./homa-ir.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/homa-ir)
+- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lipid)
+- [Đánh giá Huyết áp, MAP & Áp lực mạch](./blood-pressure.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/blood-pressure)
+- [Đánh giá Nguy cơ Tim mạch 10 năm (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cardio-prevent)
+- [Tính Chỉ số Kháng insulin (HOMA-IR & TyG Index)](./homa-ir.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/homa-ir)
 
 ---
 
@@ -60,4 +53,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/hba1c)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/hba1c)

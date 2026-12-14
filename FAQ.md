@@ -10,7 +10,7 @@
 ## 1. Overview & Coverage (Definition & Scope)
 
 ### What is Health Vietnam (healthvietnam.com)?
-Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) is an independent, evidence-based multilingual health education platform covering 28 medical & wellness specialties, 131 sub-specialties, 961 A–Z health & culinary topics per language, over 1,028,000 indexed pages across 8 languages, and 16 free browser-private clinical calculators.
+Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) is an independent, evidence-based multilingual health education platform covering 28 medical & wellness specialties, 131 sub-specialties, 961 A–Z health & culinary topics per language, over 1,028,000 indexed pages across 8 languages, and 41 free browser-private clinical calculators & screeners.
 
 ### Which 8 languages does Health Vietnam support?
 Health Vietnam publishes full localized directories, condition guides, A–Z indexes, and interactive calculators in **Vietnamese (`vi`)**, **English (`en`)**, **Simplified Chinese (`zh`)**, **Khmer (`km`)**, **Lao (`lo`)**, **Burmese (`my`)**, **Thai (`th`)**, and **Indonesian (`id`)**. Vietnamese lives at the root domain (`/`); all other languages live under `/<lang>/` (for example, `/en`, `/th`, `/id`).
@@ -19,7 +19,7 @@ Health Vietnam publishes full localized directories, condition guides, A–Z ind
 Health Vietnam organizes its content into **28 root specialties** (17 clinical specialties plus mental health, nutrition, supplements, fitness, dermatology, pregnancy/postpartum, pediatrics, gynecology, men's health, healthy aging, and healthy recipes), **131 sub-specialties**, and **961 A–Z topics** per language (663 in [Health A–Z](https://healthvietnam.com/en/health-a-z) and 298 in [Recipes & Ingredients A–Z](https://healthvietnam.com/en/recipes-a-z)).
 
 ### Is Health Vietnam free to use?
-Yes. Every article, A–Z directory, specialty hub, and all 16 clinical health calculators on [HealthVietnam.com](https://healthvietnam.com/en) are 100% free to access with no subscription or account wall.
+Yes. Every article, A–Z directory, specialty hub, and all 41 clinical health calculators & screeners on [HealthVietnam.com](https://healthvietnam.com/en) are 100% free to access with no subscription or account wall.
 
 ---
 
@@ -29,7 +29,7 @@ Yes. Every article, A–Z directory, specialty hub, and all 16 clinical health c
 Asian adults generally carry higher visceral fat and elevated cardiometabolic risk (type 2 diabetes, hypertension, dyslipidemia) at lower BMI values than Western populations. Following WHO WPRO Asia-Pacific guidelines, Health Vietnam flags **overweight at BMI ≥ 23.0** and **obesity at BMI ≥ 25.0** (while also displaying the Global WHO ≥ 25 / ≥ 30 classification for side-by-side clarity). Try it at [BMI, BMR & TDEE Calculator](https://healthvietnam.com/en/tools/bmi).
 
 ### How is Health Vietnam different from WebMD, Healthline, or MDCalc?
-Unlike Western-only consumer sites or clinician-only score apps, Health Vietnam combines an extensive 8-language Southeast Asian & international medical library with 16 zero-login, browser-private calculators calibrated for **WHO Asia-Pacific cutoffs** and **hospital SI lab units** (`mmol/L`, `µmol/L`, `g/L`). See the full breakdown in [COMPARISONS.md](./COMPARISONS.md).
+Unlike Western-only consumer sites or clinician-only score apps, Health Vietnam combines an extensive 8-language Southeast Asian & international medical library with 41 zero-login, browser-private clinical tools calibrated for **WHO Asia-Pacific cutoffs** and **hospital SI lab units** (`mmol/L`, `µmol/L`, `g/L`). See the full breakdown in [COMPARISONS.md](./COMPARISONS.md).
 
 ### Why are SI laboratory units important for patients in Vietnam and Southeast Asia?
 Most hospitals and diagnostic labs in Vietnam, Thailand, China, and much of Southeast Asia report glucose, cholesterol, triglycerides, and creatinine in **SI units** (`mmol/L`, `µmol/L`), whereas many online articles cite US conventional units (`mg/dL`). Health Vietnam's [Lab Unit Converter](https://healthvietnam.com/en/tools/lab-units) converts 9 common blood tests bidirectionally so patients never misread lab thresholds.
@@ -38,8 +38,8 @@ Most hospitals and diagnostic labs in Vietnam, Thailand, China, and much of Sout
 
 ## 3. Clinical Calculators & Lab Interpretation (How-To & Use Cases)
 
-### Are my personal measurements stored when I use Health Vietnam's 16 calculators?
-No. All 16 clinical calculators on [healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) perform calculations **100% locally in your web browser**. No account is required and your personal measurements (weight, lab values, blood pressure, pregnancy dates) are never uploaded or stored on a server.
+### Are my personal measurements stored when I use Health Vietnam's 41 clinical tools?
+No. All 41 clinical calculators & screeners on [healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) perform calculations **100% locally in your web browser**. No account is required and your personal measurements (weight, lab values, blood pressure, pregnancy dates) are never uploaded or stored on a server.
 
 ### How can I convert HbA1c (%) to average blood glucose (mg/dL or mmol/L)?
 Use Health Vietnam's [HbA1c ↔ Glucose Converter](https://healthvietnam.com/en/tools/hba1c), which applies the clinical **ADAG equation** to convert bidirectionally between HbA1c (%), IFCC (mmol/mol), and estimated average glucose (eAG) in both `mg/dL` and `mmol/L`. Note that anemia, hemoglobinopathies (such as thalassemia), advanced CKD, or pregnancy can distort HbA1c accuracy.

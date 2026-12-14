@@ -7,7 +7,7 @@
 - **Category:** Lifestyle, Fitness & Maternity
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ People with heart failure, advanced kidney disease, or physician-ordered fluid r
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
-
----
-
-## Parent Specialty
-
-- [Mental Health & Sleep](../categories/tam-ly-giac-ngu/README.md) — [https://healthvietnam.com/en/mental-health-sleep](https://healthvietnam.com/en/mental-health-sleep)
-- [General Wellness](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/en/general-wellness](https://healthvietnam.com/en/general-wellness)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,9 @@ Healthy adults typically take about 10–20 minutes (average 15 minutes) to fall
 
 ## Related Free Clinical Calculators
 
-- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator →](https://healthvietnam.com/en/tools/exercise-calories)
-- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator →](https://healthvietnam.com/en/tools/due-date)
-- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator →](https://healthvietnam.com/en/tools/ovulation)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
 
 ---
 
@@ -61,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/sleep)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/sleep)

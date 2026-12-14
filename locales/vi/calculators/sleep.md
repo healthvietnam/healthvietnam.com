@@ -7,7 +7,7 @@
 - **Category:** Đời sống, Vận động & Thai sản
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,15 +22,6 @@ Người suy tim, bệnh thận mạn giai đoạn nặng hoặc có chỉ đị
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Sức khỏe tinh thần & giấc ngủ](../categories/tam-ly-giac-ngu/README.md) — [https://healthvietnam.com/tam-ly-giac-ngu](https://healthvietnam.com/tam-ly-giac-ngu)
-- [Sống khỏe tổng quát](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/suc-khoe-chung](https://healthvietnam.com/suc-khoe-chung)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +34,9 @@ Người trưởng thành khỏe mạnh trung bình cần khoảng 10–20 phút
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính Calo tiêu hao (MET) & 5 Vùng Nhịp tim đích](./exercise-calories.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/exercise-calories)
-- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/due-date)
-- [Tính Ngày rụng trứng & Cửa sổ thụ thai](./ovulation.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/ovulation)
+- [Tính Calo tiêu hao (MET) & 5 Vùng Nhịp tim đích](./exercise-calories.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/exercise-calories)
+- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/due-date)
+- [Tính Ngày rụng trứng & Cửa sổ thụ thai](./ovulation.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/ovulation)
 
 ---
 
@@ -61,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/sleep)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/sleep)

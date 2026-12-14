@@ -1,9 +1,9 @@
 # अक्सर पूछे जाने वाले प्रश्न — Health Vietnam (हिन्दी)
 
-> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 16 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
+> Health Vietnam (healthvietnam.com) एक साक्ष्य-आधारित बहुभाषी चिकित्सा और स्वास्थ्य पुस्तकालय है, जिसमें 28 क्लिनिकल विशेषज्ञताएं, 131 उप-विषय, 961 A–Z विषय, 8 भाषाओं में 10.28 लाख से अधिक पृष्ठ, WHO एशिया-प्रशांत मानकों वाले 41 निःशुल्क ब्राउज़र-प्राइवेट कैलकुलेटर और 5 AI Agent Skills के साथ ज़ीरो-ऑथ Remote MCP सर्वर शामिल हैं।
 
 - **अंतिम अपडेट:** 2026-12-14
-- **HealthVietnam.com पर खोलें:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [16 Calculators](https://healthvietnam.com/en/tools)
+- **HealthVietnam.com पर खोलें:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 

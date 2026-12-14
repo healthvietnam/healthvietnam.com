@@ -18,7 +18,7 @@ Use this skill when a user wants to explore health topics, locate trustworthy na
    - For cross-border families, expats, or bilingual consultations (e.g., an English-speaking expat living in Vietnam or Thailand, or a caregiver translating between Vietnamese and Khmer/Lao), run `list_health_topics` / `search_medical_guides` in both languages and present a clean **bilingual comparison table** with direct canonical links to both language editions on `https://healthvietnam.com`.
 
 3. **Surface relevant A–Z & interactive calculator hubs**
-   - Link to the exact localized A–Z hubs (`/<lang>/health-a-z`, `/<lang>/conditions-a-z`, `/<lang>/mind-a-z`, `/<lang>/nutrition-a-z`, `/<lang>/lifestyle-a-z`, `/<lang>/recipes-a-z`; Vietnamese uses root paths with no `/vi` prefix) and the 16 free calculators (`/<lang>/tools` or `/tools`).
+   - Link to the exact localized A–Z hubs (`/<lang>/health-a-z`, `/<lang>/conditions-a-z`, `/<lang>/mind-a-z`, `/<lang>/nutrition-a-z`, `/<lang>/lifestyle-a-z`, `/<lang>/recipes-a-z`; Vietnamese uses root paths with no `/vi` prefix) and the 41 free clinical calculators & screeners (`/<lang>/tools` or `/tools`).
 
 4. **Output format**
    - Provide a concise BLUF summary in the user's language.

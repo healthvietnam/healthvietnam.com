@@ -7,7 +7,7 @@
 - **Category:** Body & Nutrition
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,16 +22,6 @@ Not applicable during pregnancy. US Navy body fat % is an anthropometric estimat
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
 
-
----
-
-## Parent Specialty
-
-- [Nutrition & Diets](../categories/dinh-duong/README.md) — [https://healthvietnam.com/en/nutrition-diets](https://healthvietnam.com/en/nutrition-diets)
-- [Diabetes & Endocrinology](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/en/diabetes-endocrinology](https://healthvietnam.com/en/diabetes-endocrinology)
-- [Heart & Blood Pressure](../categories/tim-mach/README.md) — [https://healthvietnam.com/en/heart-blood-pressure](https://healthvietnam.com/en/heart-blood-pressure)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -44,9 +34,9 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ## Related Free Clinical Calculators
 
-- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator →](https://healthvietnam.com/en/tools/bmi)
-- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator →](https://healthvietnam.com/en/tools/protein)
-- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator →](https://healthvietnam.com/en/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
 
 ---
 
@@ -62,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/waist-body-fat)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)

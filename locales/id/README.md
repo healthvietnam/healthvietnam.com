@@ -1,6 +1,6 @@
 # Direktori Kesehatan & Medis Health Vietnam (Bahasa Indonesia)
 
-> Health Vietnam (healthvietnam.com) adalah perpustakaan informasi kesehatan berbasis bukti dalam 8 bahasa yang mencakup 28 spesialisasi klinis & gaya hidup, 131 sub-kategori, 960+ topik A–Z, serta 16 kalkulator medis gratis berbasis standar WHO Asia-Pasifik.
+> Health Vietnam (healthvietnam.com) adalah perpustakaan informasi kesehatan berbasis bukti dalam 8 bahasa yang mencakup 28 spesialisasi klinis & gaya hidup, 131 sub-kategori, 960+ topik A–Z, serta 41 kalkulator medis gratis berbasis standar WHO Asia-Pasifik.
 
 - **Terakhir diperbarui:** 2026-12-14
 - **Buka langsung di HealthVietnam.com:** [https://healthvietnam.com/id](https://healthvietnam.com/id)
@@ -12,7 +12,7 @@
 
 - **Beranda:** [https://healthvietnam.com/id](https://healthvietnam.com/id)
 - **Penyakit & Spesialisasi Klinis:** [https://healthvietnam.com/id/conditions](https://healthvietnam.com/id/conditions)
-- **16 Kalkulator Kesehatan Gratis:** [https://healthvietnam.com/id/tools](https://healthvietnam.com/id/tools) · [Local Index](./calculators/README.md)
+- **41 Kalkulator Kesehatan Gratis:** [https://healthvietnam.com/id/tools](https://healthvietnam.com/id/tools) · [Local Index](./calculators/README.md)
 - **Artikel Terbaru:** [https://healthvietnam.com/id/articles](https://healthvietnam.com/id/articles)
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 - **Proses Editorial:** [https://healthvietnam.com/id/pages/about](https://healthvietnam.com/id/pages/about) · **Dewan Peninjau Medis:** [https://healthvietnam.com/id/pages/medical-expert-board](https://healthvietnam.com/id/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 Kalkulator Kesehatan Klinis Gratis (100% Privat di Browser)
+## 41 Kalkulator Kesehatan Klinis Gratis (100% Privat di Browser)
 
 > 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
 

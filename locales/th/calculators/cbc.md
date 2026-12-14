@@ -2,33 +2,24 @@
 
 > ตรวจดูค่าการตรวจความสมบูรณ์ของเม็ดเลือด (CBC) แต่ละรายการ (โดยยึดช่วงค่าอ้างอิงของห้องปฏิบัติการที่คุณตรวจเป็นหลัก) และคำนวณจำนวนนิวโทรฟิลสัมบูรณ์ (ANC)
 
-- **คำนวณออนไลน์:** [**https://healthvietnam.com/th/tools/cbc**](https://healthvietnam.com/th/tools/cbc)
-- **ตรวจสอบทางการแพทย์ล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** แปลผลตรวจทางห้องปฏิบัติการ
-- **สูตรคำนวณและหลักฐานทางคลินิก:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/cbc**](https://healthvietnam.com/th/tools/cbc)
+- **ตรวจสอบล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
+- **Category:** อ่านผลตรวจทางห้องปฏิบัติการ
+- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
 
-> **Privacy & Speed:** คำนวณบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบ และไม่ส่งข้อมูลสุขภาพส่วนบุคคลไปยังเซิร์ฟเวอร์
+> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัดทางการแพทย์
+## ขอบเขตการใช้งานและข้อจำกัด
 
 ช่วงค่าอ้างอิงแตกต่างกันตามห้องปฏิบัติการ อายุ เพศ และการตั้งครรภ์ ควรยึดช่วงค่าในใบผลตรวจของคุณเป็นหลัก และให้แพทย์ประเมินผลทั้งชุดร่วมกัน
 
 ---
 
-## เอกสารอ้างอิงและแนวทางเวชปฏิบัติ
+## เอกสารอ้างอิงทางคลินิก
 
 - [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
-
-
----
-
-## หมวดหมู่หลัก
-
-- [การตรวจและการวินิจฉัย](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/th/tests-diagnostics](https://healthvietnam.com/th/tests-diagnostics)
-- [สุขภาพทั่วไป](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/th/general-wellness](https://healthvietnam.com/th/general-wellness)
-
 
 ---
 
@@ -40,11 +31,11 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ---
 
-## เครื่องมือคำนวณสุขภาพที่เกี่ยวข้อง
+## เครื่องมือที่เกี่ยวข้อง
 
-- [เครื่องแปลงหน่วยผลตรวจทางห้องปฏิบัติการ (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/lab-units)
-- [เครื่องคำนวณการทำงานของไต eGFR (CKD-EPI 2021)](./egfr.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/egfr)
-- [เครื่องคำนวณดัชนีพังผืดในตับ FIB-4 และอัตราส่วน AST/ALT](./fib4.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/fib4)
+- [เครื่องแปลงหน่วยผลตรวจทางห้องปฏิบัติการ (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/lab-units)
+- [เครื่องคำนวณการทำงานของไต eGFR (CKD-EPI 2021)](./egfr.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/egfr)
+- [เครื่องคำนวณดัชนีพังผืดในตับ FIB-4 และอัตราส่วน AST/ALT](./fib4.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/fib4)
 
 ---
 
@@ -54,10 +45,10 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ---
 
-## ข้อสงวนสิทธิ์ทางการแพทย์
+## ข้อจำกัดความรับผิดชอบทางการแพทย์
 
-ข้อมูลในสารบบนี้และบน HealthVietnam.com จัดทำขึ้นเพื่อการศึกษาและให้ความรู้ด้านสุขภาพเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือคำแนะนำจากแพทย์ผู้เชี่ยวชาญได้
+เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
 
 ---
 
-[← 16 เครื่องมือคำนวณสุขภาพฟรี](./README.md) · [กลับสู่สารบบภาษาไทย](../README.md) · [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/cbc)
+[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/cbc)

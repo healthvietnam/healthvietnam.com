@@ -2,33 +2,24 @@
 
 > Periksa penanda darah lengkap (CBC) dengan memprioritaskan rentang rujukan lab Anda dan hitung Absolute Neutrophil Count (ANC).
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/cbc**](https://healthvietnam.com/id/tools/cbc)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/cbc**](https://healthvietnam.com/id/tools/cbc)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Interpretasi Hasil Lab
+- **Category:** Analisis Hasil Lab
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Rentang referensi berbeda menurut laboratorium, usia, jenis kelamin, dan kehamilan. Selalu utamakan rentang pada lembar hasil lab Anda dan diskusikan keseluruhan panel dengan dokter.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
-
-
----
-
-## Spesialisasi Induk
-
-- [Tes & Diagnostik Medis](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/id/tests-diagnostics](https://healthvietnam.com/id/tests-diagnostics)
-- [Kebugaran & Kesehatan Umum](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/id/general-wellness](https://healthvietnam.com/id/general-wellness)
-
 
 ---
 
@@ -40,11 +31,11 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Konverter Satuan Lab Medis (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/lab-units)
-- [Kalkulator Fungsi Ginjal eGFR (CKD-EPI 2021)](./egfr.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/egfr)
-- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/fib4)
+- [Konverter Satuan Lab Medis (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/lab-units)
+- [Kalkulator Fungsi Ginjal eGFR (CKD-EPI 2021)](./egfr.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/egfr)
+- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/fib4)
 
 ---
 
@@ -56,8 +47,8 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/cbc)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/cbc)

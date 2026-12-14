@@ -2,33 +2,24 @@
 
 > Bagi target kalori harian Anda ke dalam gram protein, karbohidrat, lemak sehat, dan serat sesuai tujuan diet.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/macro**](https://healthvietnam.com/id/tools/macro)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/macro**](https://healthvietnam.com/id/tools/macro)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
 - **Category:** Tubuh & Nutrisi
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Panduan umum untuk orang dewasa sehat; konsultasikan dengan ahli gizi terdaftar untuk terapi nutrisi medis.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
-
-
----
-
-## Spesialisasi Induk
-
-- [Nutrisi & Diet](../categories/dinh-duong/README.md) — [https://healthvietnam.com/id/nutrition-diets](https://healthvietnam.com/id/nutrition-diets)
-- [Kebugaran & Olahraga](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/id/fitness-exercise](https://healthvietnam.com/id/fitness-exercise)
-
 
 ---
 
@@ -40,11 +31,11 @@ Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorpti
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](./bmi.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/bmi)
-- [Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)](./protein.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/protein)
-- [Kalkulator Rasio Lingkar Pinggang-Tinggi (WHtR) & Lemak Tubuh](./waist-body-fat.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/waist-body-fat)
+- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](./bmi.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bmi)
+- [Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)](./protein.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/protein)
+- [Kalkulator Rasio Lingkar Pinggang-Tinggi (WHtR) & Lemak Tubuh](./waist-body-fat.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/waist-body-fat)
 
 ---
 
@@ -56,8 +47,8 @@ Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorpti
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/macro)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/macro)

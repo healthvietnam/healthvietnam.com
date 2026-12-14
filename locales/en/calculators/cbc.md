@@ -7,7 +7,7 @@
 - **Category:** Lab Test Interpreters
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,15 +21,6 @@ Reference ranges vary by laboratory, age, sex, and pregnancy. Always prioritize 
 
 - [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
 
-
----
-
-## Parent Specialty
-
-- [Tests & Diagnostics](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/en/tests-diagnostics](https://healthvietnam.com/en/tests-diagnostics)
-- [General Wellness](../categories/suc-khoe-chung/README.md) — [https://healthvietnam.com/en/general-wellness](https://healthvietnam.com/en/general-wellness)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -42,9 +33,9 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ## Related Free Clinical Calculators
 
-- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lab-units)
-- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator →](https://healthvietnam.com/en/tools/egfr)
-- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator →](https://healthvietnam.com/en/tools/fib4)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
 
 ---
 
@@ -60,4 +51,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/cbc)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cbc)

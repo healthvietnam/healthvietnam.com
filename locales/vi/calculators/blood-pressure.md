@@ -7,7 +7,7 @@
 - **Category:** Tim mạch & Chuyển hóa
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -21,14 +21,6 @@ Chỉ dùng cho người trưởng thành. Nếu huyết áp ≥ 180/120 mmHg k�
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Tim mạch & huyết áp](../categories/tim-mach/README.md) — [https://healthvietnam.com/tim-mach](https://healthvietnam.com/tim-mach)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -41,9 +33,10 @@ Bộ Y tế VN, VNHA và ESC châu Âu chọn mốc ≥ 140/90 mmHg để chẩn
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Quy đổi HbA1c ↔ Đường huyết trung bình (eAG)](./hba1c.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/hba1c)
-- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lipid)
-- [Tính Chỉ số Kháng insulin (HOMA-IR & TyG Index)](./homa-ir.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/homa-ir)
+- [Quy đổi HbA1c ↔ Đường huyết trung bình (eAG)](./hba1c.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/hba1c)
+- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lipid)
+- [Đánh giá Nguy cơ Tim mạch 10 năm (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cardio-prevent)
+- [Tính Chỉ số Kháng insulin (HOMA-IR & TyG Index)](./homa-ir.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/homa-ir)
 
 ---
 
@@ -59,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/blood-pressure)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/blood-pressure)

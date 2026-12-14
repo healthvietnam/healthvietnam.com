@@ -1,7 +1,7 @@
 {
   "name": "health-vietnam",
-  "version": "1.0.0",
-  "description": "Evidence-based multilingual health Q&A, clinical lab interpretation, WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia health navigation skills connected to Health Vietnam's zero-auth Remote MCP server.",
+  "version": "1.1.0",
+  "description": "Evidence-based multilingual health Q&A, 41 clinical calculators & screeners (37 stateless MCP APIs), lab interpretation, WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia health navigation skills connected to Health Vietnam's zero-auth Remote MCP server.",
   "author": {
     "name": "Health Vietnam",
     "email": "editorial@healthvietnam.com",

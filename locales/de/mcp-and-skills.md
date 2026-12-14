@@ -1,6 +1,6 @@
 # 5 Agent Skills & Zero-Auth Remote MCP — Health Vietnam (Deutsch)
 
-> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 16 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
+> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 41 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
 
 - **Remote MCP Endpoint (Zero-Auth Streamable HTTP):** `https://healthvietnam.com/mcp`
 - **Full Technical Reference (EN):** [`mcp/README.md`](../../mcp/README.md) · [`skills/README.md`](../../skills/README.md)

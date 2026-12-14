@@ -43,4 +43,4 @@ As informações neste diretório e no HealthVietnam.com têm finalidade estrita
 
 ---
 
-[← 16 Calculadoras Clínicas Gratuitas](./README.md) · [Voltar ao Diretório em Português](../README.md) · [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/sleep)
+[← 41 Calculadoras Clínicas Gratuitas](./README.md) · [Voltar ao Diretório em Português](../README.md) · [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/sleep)

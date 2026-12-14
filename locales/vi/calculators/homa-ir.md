@@ -7,7 +7,7 @@
 - **Category:** Tim mạch & Chuyển hóa
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,15 +22,6 @@ Bắt buộc lấy máu lúc đói (nhịn ăn 8–12 giờ). Không có một �
 - [Matthews et al., Diabetologia 1985 (HOMA-IR)](https://pubmed.ncbi.nlm.nih.gov/3899825/)
 - [Guerrero-Romero et al., JCEM 2010 (TyG Index)](https://pubmed.ncbi.nlm.nih.gov/20484475/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Tiểu đường & nội tiết](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/tieu-duong-noi-tiet](https://healthvietnam.com/tieu-duong-noi-tiet)
-- [Phụ khoa & sức khỏe phụ nữ](../categories/phu-khoa/README.md) — [https://healthvietnam.com/phu-khoa](https://healthvietnam.com/phu-khoa)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +34,10 @@ Bạn có thể chuyển sang tab TyG Index — chỉ cần Đường huyết đ
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Quy đổi HbA1c ↔ Đường huyết trung bình (eAG)](./hba1c.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/hba1c)
-- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lipid)
-- [Đánh giá Huyết áp, MAP & Áp lực mạch](./blood-pressure.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/blood-pressure)
+- [Quy đổi HbA1c ↔ Đường huyết trung bình (eAG)](./hba1c.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/hba1c)
+- [Đọc chỉ số Mỡ máu (Lipid Panel: Non-HDL & LDL)](./lipid.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lipid)
+- [Đánh giá Huyết áp, MAP & Áp lực mạch](./blood-pressure.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/blood-pressure)
+- [Đánh giá Nguy cơ Tim mạch 10 năm (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cardio-prevent)
 
 ---
 
@@ -61,4 +53,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/homa-ir)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/homa-ir)

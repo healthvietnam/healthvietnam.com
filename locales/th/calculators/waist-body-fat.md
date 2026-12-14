@@ -2,35 +2,25 @@
 
 > ประเมินไขมันสะสมบริเวณหน้าท้องด้วยอัตราส่วนเส้นรอบเอวต่อส่วนสูง (WHtR) เกณฑ์เส้นรอบเอวของ WHO สำหรับชาวเอเชีย และการประมาณเปอร์เซ็นต์ไขมันในร่างกายด้วยสูตร US Navy
 
-- **คำนวณออนไลน์:** [**https://healthvietnam.com/th/tools/waist-body-fat**](https://healthvietnam.com/th/tools/waist-body-fat)
-- **ตรวจสอบทางการแพทย์ล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
+- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/waist-body-fat**](https://healthvietnam.com/th/tools/waist-body-fat)
+- **ตรวจสอบล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
 - **Category:** รูปร่างและโภชนาการ
-- **สูตรคำนวณและหลักฐานทางคลินิก:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
 
-> **Privacy & Speed:** คำนวณบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบ และไม่ส่งข้อมูลสุขภาพส่วนบุคคลไปยังเซิร์ฟเวอร์
+> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัดทางการแพทย์
+## ขอบเขตการใช้งานและข้อจำกัด
 
 ไม่ใช้ในระหว่างตั้งครรภ์ เปอร์เซ็นต์ไขมันในร่างกายตามสูตร US Navy เป็นค่าประมาณจากการวัดสัดส่วนร่างกาย (คลาดเคลื่อน ±3–4% เมื่อเทียบกับ DEXA)
 
 ---
 
-## เอกสารอ้างอิงและแนวทางเวชปฏิบัติ
+## เอกสารอ้างอิงทางคลินิก
 
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
-
-
----
-
-## หมวดหมู่หลัก
-
-- [โภชนาการและการควบคุมอาหาร](../categories/dinh-duong/README.md) — [https://healthvietnam.com/th/nutrition-diets](https://healthvietnam.com/th/nutrition-diets)
-- [โรคเบาหวานและต่อมไร้ท่อ](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/th/diabetes-endocrinology](https://healthvietnam.com/th/diabetes-endocrinology)
-- [หัวใจและความดันโลหิต](../categories/tim-mach/README.md) — [https://healthvietnam.com/th/heart-blood-pressure](https://healthvietnam.com/th/heart-blood-pressure)
-
 
 ---
 
@@ -42,11 +32,11 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ---
 
-## เครื่องมือคำนวณสุขภาพที่เกี่ยวข้อง
+## เครื่องมือที่เกี่ยวข้อง
 
-- [เครื่องคำนวณ BMI, BMR และ TDEE (เกณฑ์ WHO เอเชีย-แปซิฟิก)](./bmi.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/bmi)
-- [เครื่องคำนวณความต้องการโปรตีนและการรักษามวลกล้ามเนื้อ (GLP-1 และการออกกำลังกาย)](./protein.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/protein)
-- [เครื่องคำนวณสารอาหารหลักและใยอาหารต่อวัน](./macro.md) — [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/macro)
+- [เครื่องคำนวณ BMI, BMR และ TDEE (เกณฑ์ WHO เอเชีย-แปซิฟิก)](./bmi.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/bmi)
+- [เครื่องคำนวณความต้องการโปรตีนและการรักษามวลกล้ามเนื้อ (GLP-1 และการออกกำลังกาย)](./protein.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/protein)
+- [เครื่องคำนวณสารอาหารหลักและใยอาหารต่อวัน](./macro.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/macro)
 
 ---
 
@@ -56,10 +46,10 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ---
 
-## ข้อสงวนสิทธิ์ทางการแพทย์
+## ข้อจำกัดความรับผิดชอบทางการแพทย์
 
-ข้อมูลในสารบบนี้และบน HealthVietnam.com จัดทำขึ้นเพื่อการศึกษาและให้ความรู้ด้านสุขภาพเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือคำแนะนำจากแพทย์ผู้เชี่ยวชาญได้
+เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
 
 ---
 
-[← 16 เครื่องมือคำนวณสุขภาพฟรี](./README.md) · [กลับสู่สารบบภาษาไทย](../README.md) · [เปิดเครื่องมือคำนวณฟรี →](https://healthvietnam.com/th/tools/waist-body-fat)
+[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/waist-body-fat)

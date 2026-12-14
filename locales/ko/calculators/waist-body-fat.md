@@ -43,4 +43,4 @@ Not applicable during pregnancy. US Navy body fat % is an anthropometric estimat
 
 ---
 
-[← 무료 임상 건강 계산기 16종](./README.md) · [한국어 디렉토리로 돌아가기](../README.md) · [무료 계산기 열기 →](https://healthvietnam.com/en/tools/waist-body-fat)
+[← 무료 임상 건강 계산기 41종](./README.md) · [한국어 디렉토리로 돌아가기](../README.md) · [무료 계산기 열기 →](https://healthvietnam.com/en/tools/waist-body-fat)

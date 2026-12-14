@@ -1,6 +1,6 @@
 # Danh bạ Sức khỏe & Y khoa Health Vietnam (Tiếng Việt)
 
-> Health Vietnam (healthvietnam.com) là thư viện kiến thức sức khỏe, bệnh lý, xét nghiệm, dinh dưỡng và 16 công cụ tính chỉ số lâm sàng miễn phí dựa trên bằng chứng khoa học. Toàn bộ nội dung tiếng Việt được chuẩn hóa theo ngữ cảnh lâm sàng Việt Nam và ngưỡng WHO Châu Á – Thái Bình Dương.
+> Health Vietnam (healthvietnam.com) là thư viện kiến thức sức khỏe, bệnh lý, xét nghiệm, dinh dưỡng và 41 công cụ tính chỉ số lâm sàng miễn phí dựa trên bằng chứng khoa học. Toàn bộ nội dung tiếng Việt được chuẩn hóa theo ngữ cảnh lâm sàng Việt Nam và ngưỡng WHO Châu Á – Thái Bình Dương.
 
 - **Cập nhật lần cuối:** 2026-12-14
 - **Tra cứu trực tiếp trên HealthVietnam.com:** [https://healthvietnam.com/](https://healthvietnam.com/)
@@ -12,7 +12,7 @@
 
 - **Trang chủ:** [https://healthvietnam.com/](https://healthvietnam.com/)
 - **Bệnh & Chuyên khoa:** [https://healthvietnam.com/benh-chuyen-khoa](https://healthvietnam.com/benh-chuyen-khoa)
-- **16 Công cụ Sức khỏe Miễn phí:** [https://healthvietnam.com/tools](https://healthvietnam.com/tools) · [Local Index](./calculators/README.md)
+- **41 Công cụ Sức khỏe Miễn phí:** [https://healthvietnam.com/tools](https://healthvietnam.com/tools) · [Local Index](./calculators/README.md)
 - **Bài viết mới nhất:** [https://healthvietnam.com/articles](https://healthvietnam.com/articles)
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 - **Quy trình biên tập:** [https://healthvietnam.com/pages/about](https://healthvietnam.com/pages/about) · **Hội đồng chuyên môn y khoa:** [https://healthvietnam.com/pages/medical-expert-board](https://healthvietnam.com/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 Công cụ Tính Chỉ số Sức khỏe Miễn phí (Bảo mật 100% trên trình duyệt)
+## 41 Công cụ Tính Chỉ số Sức khỏe Miễn phí (Bảo mật 100% trên trình duyệt)
 
 > 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
 

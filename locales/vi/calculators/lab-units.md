@@ -7,7 +7,7 @@
 - **Category:** Đọc phiếu Xét nghiệm
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -21,14 +21,6 @@ Mỗi chất có khối lượng phân tử riêng nên hệ số quy đổi kh�
 
 - [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
 
-
----
-
-## Chuyên khoa cha
-
-- [Xét nghiệm & chẩn đoán](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/xet-nghiem-chan-doan](https://healthvietnam.com/xet-nghiem-chan-doan)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -41,9 +33,9 @@ Việt Nam và châu Âu áp dụng hệ đo lường quốc tế SI (mmol/L, µ
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Ước tính Chức năng Thận eGFR (CKD-EPI 2021)](./egfr.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/egfr)
-- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/fib4)
-- [Đọc chỉ số Công thức máu cơ bản (CBC & ANC)](./cbc.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/cbc)
+- [Ước tính Chức năng Thận eGFR (CKD-EPI 2021)](./egfr.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/egfr)
+- [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/fib4)
+- [Đọc chỉ số Công thức máu cơ bản (CBC & ANC)](./cbc.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cbc)
 
 ---
 
@@ -59,4 +51,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/lab-units)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/lab-units)

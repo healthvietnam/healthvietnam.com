@@ -2,35 +2,25 @@
 
 > Evaluasi lemak perut dengan Rasio Lingkar Pinggang-Tinggi (WHtR), batas pinggang WHO Asia, dan estimasi lemak tubuh US Navy.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/waist-body-fat**](https://healthvietnam.com/id/tools/waist-body-fat)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/waist-body-fat**](https://healthvietnam.com/id/tools/waist-body-fat)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
 - **Category:** Tubuh & Nutrisi
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Tidak berlaku selama kehamilan. Persentase lemak tubuh US Navy adalah estimasi antropometri (±3–4% dibanding DEXA).
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
-
-
----
-
-## Spesialisasi Induk
-
-- [Nutrisi & Diet](../categories/dinh-duong/README.md) — [https://healthvietnam.com/id/nutrition-diets](https://healthvietnam.com/id/nutrition-diets)
-- [Diabetes & Endokrinologi](../categories/tieu-duong-noi-tiet/README.md) — [https://healthvietnam.com/id/diabetes-endocrinology](https://healthvietnam.com/id/diabetes-endocrinology)
-- [Jantung & Tekanan Darah](../categories/tim-mach/README.md) — [https://healthvietnam.com/id/heart-blood-pressure](https://healthvietnam.com/id/heart-blood-pressure)
-
 
 ---
 
@@ -42,11 +32,11 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](./bmi.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/bmi)
-- [Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)](./protein.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/protein)
-- [Kalkulator Makronutrisi & Serat Harian](./macro.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/macro)
+- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](./bmi.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bmi)
+- [Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)](./protein.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/protein)
+- [Kalkulator Makronutrisi & Serat Harian](./macro.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/macro)
 
 ---
 
@@ -58,8 +48,8 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/waist-body-fat)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/waist-body-fat)

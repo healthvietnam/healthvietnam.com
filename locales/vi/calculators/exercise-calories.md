@@ -7,7 +7,7 @@
 - **Category:** Đời sống, Vận động & Thai sản
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -22,15 +22,6 @@ Kết quả là ước tính trung bình. Người đang dùng thuốc chẹn be
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
-
----
-
-## Chuyên khoa cha
-
-- [Thể chất & vận động](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/the-thao-van-dong](https://healthvietnam.com/the-thao-van-dong)
-- [Tim mạch & huyết áp](../categories/tim-mach/README.md) — [https://healthvietnam.com/tim-mach](https://healthvietnam.com/tim-mach)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -43,9 +34,9 @@ Zone 2 (60–70% nhịp tim tối đa/dự trữ) là vùng hiếu khí bền v�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính lượng Nước mỗi ngày & Chu kỳ Giấc ngủ 90 phút](./sleep.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/sleep)
-- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/due-date)
-- [Tính Ngày rụng trứng & Cửa sổ thụ thai](./ovulation.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/ovulation)
+- [Tính lượng Nước mỗi ngày & Chu kỳ Giấc ngủ 90 phút](./sleep.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/sleep)
+- [Tính Ngày dự sinh & Tuổi thai](./due-date.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/due-date)
+- [Tính Ngày rụng trứng & Cửa sổ thụ thai](./ovulation.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/ovulation)
 
 ---
 
@@ -61,4 +52,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/exercise-calories)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/exercise-calories)

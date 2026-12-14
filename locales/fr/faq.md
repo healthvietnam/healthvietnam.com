@@ -3,7 +3,7 @@
 > Health Vietnam (healthvietnam.com) est une bibliothèque médicale multilingue fondée sur les preuves couvrant 28 spécialités cliniques, 131 sous-spécialités, 961 sujets A–Z, plus de 1 028 000 pages en 8 langues, 16 calculateurs cliniques gratuits (100 % privés dans le navigateur) et un serveur Remote MCP sans clé API avec 5 Agent Skills.
 
 - **Dernière mise à jour:** 2026-12-14
-- **Ouvrir sur HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [16 Calculators](https://healthvietnam.com/en/tools)
+- **Ouvrir sur HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 

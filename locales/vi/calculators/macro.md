@@ -7,7 +7,7 @@
 - **Category:** Thể trạng & Dinh dưỡng
 - **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, không gửi chỉ số cá nhân lên máy chủ.
+> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
 
 ---
 
@@ -21,15 +21,6 @@ Mang tính định hướng cho người trưởng thành khỏe mạnh; ngườ
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
 
-
----
-
-## Chuyên khoa cha
-
-- [Dinh dưỡng & Chế độ ăn](../categories/dinh-duong/README.md) — [https://healthvietnam.com/dinh-duong](https://healthvietnam.com/dinh-duong)
-- [Thể chất & vận động](../categories/the-thao-van-dong/README.md) — [https://healthvietnam.com/the-thao-van-dong](https://healthvietnam.com/the-thao-van-dong)
-
-
 ---
 
 ## Câu hỏi thường gặp
@@ -42,9 +33,9 @@ Chất béo lành mạnh (tối thiểu 20% tổng calo) cần thiết để h�
 
 ## Công cụ tính chỉ số sức khỏe liên quan
 
-- [Tính BMI, BMR & TDEE (WHO Châu Á)](./bmi.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/bmi)
-- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/protein)
-- [Tính Vòng eo / Chiều cao (WHtR) & Mỡ cơ thể](./waist-body-fat.md) — [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/waist-body-fat)
+- [Tính BMI, BMR & TDEE (WHO Châu Á)](./bmi.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/bmi)
+- [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/protein)
+- [Tính Vòng eo / Chiều cao (WHtR) & Mỡ cơ thể](./waist-body-fat.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/waist-body-fat)
 
 ---
 
@@ -60,4 +51,4 @@ Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ m�
 
 ---
 
-[← 16 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ tính miễn phí →](https://healthvietnam.com/tools/macro)
+[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/macro)

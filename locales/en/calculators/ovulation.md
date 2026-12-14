@@ -7,7 +7,7 @@
 - **Category:** Lifestyle, Fitness & Maternity
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -21,16 +21,6 @@ Do not rely on calendar calculations as a standalone contraception method, as ov
 
 - [Wilcox et al., NEJM 1995 (6-Day Fertile Window)](https://pubmed.ncbi.nlm.nih.gov/7477165/)
 
-
----
-
-## Parent Specialty
-
-- [Women's Health](../categories/phu-khoa/README.md) — [https://healthvietnam.com/en/womens-health](https://healthvietnam.com/en/womens-health)
-- [Pregnancy & Postpartum](../categories/thai-ky-sau-sinh/README.md) — [https://healthvietnam.com/en/pregnancy-postpartum](https://healthvietnam.com/en/pregnancy-postpartum)
-- [Men's & Reproductive Health](../categories/nam-khoa-sinh-san/README.md) — [https://healthvietnam.com/en/mens-reproductive-health](https://healthvietnam.com/en/mens-reproductive-health)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +33,9 @@ Sperm can survive up to 5 days inside the reproductive tract, making the 5 days 
 
 ## Related Free Clinical Calculators
 
-- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator →](https://healthvietnam.com/en/tools/sleep)
-- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator →](https://healthvietnam.com/en/tools/exercise-calories)
-- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator →](https://healthvietnam.com/en/tools/due-date)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
 
 ---
 
@@ -61,4 +51,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/ovulation)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/ovulation)

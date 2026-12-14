@@ -1,6 +1,6 @@
 # Health Vietnam — Complete Health & Medical Directory (English)
 
-> Health Vietnam (healthvietnam.com) is an evidence-based multilingual health library covering 28 clinical & wellness specialties, 131 sub-specialties, 960+ A–Z topics, and 16 free browser-private clinical calculators adapted to WHO Asia-Pacific and international clinical standards.
+> Health Vietnam (healthvietnam.com) is an evidence-based multilingual health library covering 28 clinical & wellness specialties, 131 sub-specialties, 960+ A–Z topics, and 41 free browser-private clinical calculators adapted to WHO Asia-Pacific and international clinical standards.
 
 - **Last updated:** 2026-12-14
 - **Browse live on HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en)
@@ -12,7 +12,7 @@
 
 - **Home:** [https://healthvietnam.com/en](https://healthvietnam.com/en)
 - **Conditions & Clinical Specialties:** [https://healthvietnam.com/en/conditions](https://healthvietnam.com/en/conditions)
-- **16 Free Health Calculators:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Index](./calculators/README.md)
+- **41 Free Health Calculators:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) · [Local Index](./calculators/README.md)
 - **Latest Health Articles:** [https://healthvietnam.com/en/articles](https://healthvietnam.com/en/articles)
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 - **Editorial Standards:** [https://healthvietnam.com/en/pages/about](https://healthvietnam.com/en/pages/about) · **Medical Review Board:** [https://healthvietnam.com/en/pages/medical-expert-board](https://healthvietnam.com/en/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 Free Clinical Health Calculators (100% Browser-Private)
+## 41 Free Clinical Health Calculators (100% Browser-Private)
 
 > 100% browser-private — no account required and personal measurements are never sent to a server.
 

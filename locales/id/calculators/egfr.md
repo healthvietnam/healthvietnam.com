@@ -2,34 +2,25 @@
 
 > Perkirakan laju filtrasi glomerulus (eGFR) dengan rumus kreatinin CKD-EPI 2021 bebas ras beserta stadium KDIGO G1–G5.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/egfr**](https://healthvietnam.com/id/tools/egfr)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/egfr**](https://healthvietnam.com/id/tools/egfr)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Interpretasi Hasil Lab
+- **Category:** Analisis Hasil Lab
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Untuk dewasa ≥ 18 tahun dengan kreatinin stabil. Kurang akurat pada gagal ginjal akut, kehamilan, atau massa otot ekstrem. Diagnosis PGK memerlukan persistensi ≥ 3 bulan dan/atau albuminuria.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [Inker et al., NEJM 2021 (CKD-EPI 2021)](https://pubmed.ncbi.nlm.nih.gov/34554658/)
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
-
-
----
-
-## Spesialisasi Induk
-
-- [Kesehatan Ginjal & Saluran Kemih](../categories/than-tiet-nieu/README.md) — [https://healthvietnam.com/id/kidney-urinary-health](https://healthvietnam.com/id/kidney-urinary-health)
-- [Tes & Diagnostik Medis](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/id/tests-diagnostics](https://healthvietnam.com/id/tests-diagnostics)
-
 
 ---
 
@@ -41,11 +32,11 @@ Not from a single test. KDIGO criteria require reduced eGFR or kidney damage mar
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Konverter Satuan Lab Medis (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/lab-units)
-- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/fib4)
-- [Interpretasi Darah Lengkap (CBC) Dasar & Kalkulator ANC](./cbc.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/cbc)
+- [Konverter Satuan Lab Medis (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/lab-units)
+- [Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT](./fib4.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/fib4)
+- [Interpretasi Darah Lengkap (CBC) Dasar & Kalkulator ANC](./cbc.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/cbc)
 
 ---
 
@@ -57,8 +48,8 @@ Not from a single test. KDIGO criteria require reduced eGFR or kidney damage mar
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/egfr)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/egfr)

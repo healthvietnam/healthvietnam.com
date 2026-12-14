@@ -7,7 +7,7 @@
 - **Category:** Lab Test Interpreters
 - **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
 
-> **Privacy & Speed:** 100% browser-private — no account required and personal measurements are never sent to a server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
@@ -22,15 +22,6 @@ For adults ≥ 18 with stable creatinine. Less accurate in acute kidney injury, 
 - [Inker et al., NEJM 2021 (CKD-EPI 2021)](https://pubmed.ncbi.nlm.nih.gov/34554658/)
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 
-
----
-
-## Parent Specialty
-
-- [Kidney & Urinary Health](../categories/than-tiet-nieu/README.md) — [https://healthvietnam.com/en/kidney-urinary-health](https://healthvietnam.com/en/kidney-urinary-health)
-- [Tests & Diagnostics](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/en/tests-diagnostics](https://healthvietnam.com/en/tests-diagnostics)
-
-
 ---
 
 ## Frequently Asked Questions
@@ -43,9 +34,9 @@ Not from a single test. KDIGO criteria require reduced eGFR or kidney damage mar
 
 ## Related Free Clinical Calculators
 
-- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator →](https://healthvietnam.com/en/tools/lab-units)
-- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator →](https://healthvietnam.com/en/tools/fib4)
-- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator →](https://healthvietnam.com/en/tools/cbc)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
 
 ---
 
@@ -61,4 +52,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[← 16 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator →](https://healthvietnam.com/en/tools/egfr)
+[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/egfr)

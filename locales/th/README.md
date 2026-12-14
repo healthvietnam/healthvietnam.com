@@ -12,7 +12,7 @@
 
 - **หน้าแรก:** [https://healthvietnam.com/th](https://healthvietnam.com/th)
 - **รวมโรคและสาขาการแพทย์:** [https://healthvietnam.com/th/conditions](https://healthvietnam.com/th/conditions)
-- **16 เครื่องมือคำนวณสุขภาพฟรี:** [https://healthvietnam.com/th/tools](https://healthvietnam.com/th/tools) · [Local Index](./calculators/README.md)
+- **41 เครื่องมือคำนวณสุขภาพฟรี:** [https://healthvietnam.com/th/tools](https://healthvietnam.com/th/tools) · [Local Index](./calculators/README.md)
 - **บทความสุขภาพล่าสุด:** [https://healthvietnam.com/th/articles](https://healthvietnam.com/th/articles)
 - **สูตรคำนวณและหลักฐานทางคลินิก:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
 - **มาตรฐานกองบรรณาธิการ:** [https://healthvietnam.com/th/pages/about](https://healthvietnam.com/th/pages/about) · **คณะกรรมการผู้เชี่ยวชาญทางการแพทย์:** [https://healthvietnam.com/th/pages/medical-expert-board](https://healthvietnam.com/th/pages/medical-expert-board)
@@ -67,7 +67,7 @@
 
 ---
 
-## 16 เครื่องมือคำนวณสุขภาพทางคลินิกฟรี (คำนวณบนเบราว์เซอร์ 100% เป็นส่วนตัว)
+## 41 เครื่องมือคำนวณสุขภาพทางคลินิกฟรี (คำนวณบนเบราว์เซอร์ 100% เป็นส่วนตัว)
 
 > คำนวณบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบ และไม่ส่งข้อมูลสุขภาพส่วนบุคคลไปยังเซิร์ฟเวอร์
 

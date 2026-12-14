@@ -2,34 +2,25 @@
 
 > Analisis Kolesterol Total, HDL, Trigliserida, Non-HDL, rasio TC/HDL, dan LDL Friedewald dalam satuan mmol/L atau mg/dL.
 
-- **Hitung Online:** [**https://healthvietnam.com/id/tools/lipid**](https://healthvietnam.com/id/tools/lipid)
+- **Gunakan Online:** [**https://healthvietnam.com/id/tools/lipid**](https://healthvietnam.com/id/tools/lipid)
 - **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
 - **Category:** Jantung & Metabolisme
 - **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
 
-> **Privacy & Speed:** 100% diproses di browser — tanpa login dan data pengukuran pribadi tidak pernah dikirim ke server.
+> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
 
 ---
 
-## Ruang Lingkup & Batasan Medis
+## Cakupan & Batasan Klinis
 
 Rumus LDL Friedewald tidak valid bila trigliserida ≥ 400 mg/dL (4,52 mmol/L). Target LDL jauh lebih ketat bagi penderita penyakit kardiovaskular atau diabetes.
 
 ---
 
-## Referensi Pedoman Klinis
+## Referensi Klinis Utama
 
 - [CDC Cholesterol Reference Ranges](https://www.cdc.gov/cholesterol/about/index.html)
 - [Cleveland Clinic — Non-HDL Cholesterol](https://my.clevelandclinic.org/health/articles/non-hdl-cholesterol)
-
-
----
-
-## Spesialisasi Induk
-
-- [Jantung & Tekanan Darah](../categories/tim-mach/README.md) — [https://healthvietnam.com/id/heart-blood-pressure](https://healthvietnam.com/id/heart-blood-pressure)
-- [Tes & Diagnostik Medis](../categories/xet-nghiem-chan-doan/README.md) — [https://healthvietnam.com/id/tests-diagnostics](https://healthvietnam.com/id/tests-diagnostics)
-
 
 ---
 
@@ -41,11 +32,12 @@ Non-HDL = Total Cholesterol − HDL-C, capturing all atherogenic lipoprotein par
 
 ---
 
-## Kalkulator Kesehatan Terkait
+## Alat Klinis Terkait
 
-- [Konverter HbA1c ↔ Glukosa Darah Rata-Rata (eAG)](./hba1c.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/hba1c)
-- [Kalkulator Kategori Tekanan Darah, MAP & Tekanan Nadi](./blood-pressure.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/blood-pressure)
-- [Kalkulator Resistensi Insulin (HOMA-IR & Indeks TyG)](./homa-ir.md) — [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/homa-ir)
+- [Konverter HbA1c ↔ Glukosa Darah Rata-Rata (eAG)](./hba1c.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/hba1c)
+- [Kalkulator Kategori Tekanan Darah, MAP & Tekanan Nadi](./blood-pressure.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/blood-pressure)
+- [Kalkulator Risiko Kardiovaskular 10 Tahun (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/cardio-prevent)
+- [Kalkulator Resistensi Insulin (HOMA-IR & Indeks TyG)](./homa-ir.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/homa-ir)
 
 ---
 
@@ -57,8 +49,8 @@ Non-HDL = Total Cholesterol − HDL-C, capturing all atherogenic lipoprotein par
 
 ## Penafian Medis
 
-Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
 
 ---
 
-[← 16 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka kalkulator gratis →](https://healthvietnam.com/id/tools/lipid)
+[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/lipid)

@@ -1,8 +1,15 @@
 # Health Vietnam — Open Multilingual Health Directory, 5 Clinical Agent Skills & Zero-Auth Health MCP
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181432.svg)](https://doi.org/10.5281/zenodo.25181432)
+[![Skills.sh](https://img.shields.io/badge/skills.sh-5%20Agent%20Skills-0f766e)](https://www.skills.sh/healthvietnam/healthvietnam.com)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-emerald.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Remote MCP](https://img.shields.io/badge/MCP-Zero--Auth%20Streamable%20HTTP-047857)](https://healthvietnam.com/mcp)
+
 > **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) combines an open 8-language evidence-based health reference directory (28 clinical specialties, 131 sub-specialties, 961 A–Z topics, >1,028,000 pages) with 5 installable AI Agent Skills (`SKILL.md`), a zero-auth Remote Health MCP server (`https://healthvietnam.com/mcp`), and 16 free browser-private clinical calculators calibrated for WHO Asia-Pacific and international medical guidelines.**
 
 - **Official Website:** [https://healthvietnam.com](https://healthvietnam.com) *(Vietnamese)* · [https://healthvietnam.com/en](https://healthvietnam.com/en) *(English)*
+- **Archival CERN DOI (Zenodo Dataset):** [https://doi.org/10.5281/zenodo.25181432](https://doi.org/10.5281/zenodo.25181432) · [Zenodo Record](https://zenodo.org/records/25181432)
+- **Public Mirrors & Indexes:** [Vercel Skills.sh](https://www.skills.sh/healthvietnam/healthvietnam.com) · [Public Google Doc Guide](https://docs.google.com/document/d/e/2PACX-1vQ6sOU6cqqDWc-_QIw6gUMrlHq6Pc_UnftdP8bD7oYErHxOeHSFaORczqfe-FJFDGg4v1YuNoU2K_IT/pub) · [Public Google Sheet Directory](https://docs.google.com/spreadsheets/d/e/2PACX-1vSpJ67IeEWVDM08x79yseaA6a_kj3E3A-H_evk_8IvoMktK2pc990NVfRKDgsY7q92Qr7hqGpiDlC2T/pubhtml) · [Dev.to](https://dev.to/healthvietnam) · [Hashnode](https://healthvietnam.hashnode.dev)
 - **Last Updated:** 2026-12-14
 - **Languages Covered (15):** 8 live site editions (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) + 7 global reference gateways (`ru` Русский, `pt` Português, `fr` Français, `de` Deutsch, `ja` 日本語, `ko` 한국어, `hi` हिन्दी)
 - **What's Inside:**

@@ -1,13 +1,58 @@
-# Health Vietnam — Open Multilingual Health & Clinical Directory (8 Languages)
+# Health Vietnam — Open Multilingual Health Directory, 5 Clinical Agent Skills & Zero-Auth Health MCP
 
-> **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) is an evidence-based multilingual health reference library covering 28 clinical & wellness specialties, 131 sub-specialties, 960+ A–Z health topics, over 1,028,000 indexed pages across 8 Asian & international languages, and 16 free browser-private clinical health calculators calibrated for WHO Asia-Pacific and international medical guidelines.**
+> **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) combines an open 8-language evidence-based health reference directory (28 clinical specialties, 131 sub-specialties, 961 A–Z topics, >1,028,000 pages) with 5 installable AI Agent Skills (`SKILL.md`), a zero-auth Remote Health MCP server (`https://healthvietnam.com/mcp`), and 16 free browser-private clinical calculators calibrated for WHO Asia-Pacific and international medical guidelines.**
 
 - **Official Website:** [https://healthvietnam.com](https://healthvietnam.com) *(Vietnamese)* · [https://healthvietnam.com/en](https://healthvietnam.com/en) *(English)*
 - **Last Updated:** 2026-12-14
 - **Languages Supported (8):** Vietnamese (`vi`), English (`en`), Simplified Chinese (`zh`), Khmer (`km`), Lao (`lo`), Burmese (`my`), Thai (`th`), Indonesian (`id`)
-- **Directory Scope:** 1,477 structured Markdown guides · 1,272 specialty & sub-specialty hubs · 128 localized clinical calculator guides · 48 A–Z topic directories · 7,688 verified localized topic links
+- **What's Inside:**
+  - **5 Installable Agent Skills ([`skills/`](./skills/README.md)):** Medical Q&A, Lab Result Interpreter, WHO Asia-Pacific Nutrition & GLP-1 Planner, Maternal/Sleep/Cardio Wellness, and 8-Language SEA Health Navigator (Claude Code, Cursor, Antigravity, Codex, Windsurf)
+  - **Zero-Auth Remote Health MCP ([`mcp/`](./mcp/README.md)):** Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with 5 clinical & knowledge tools — no API key required
+  - **Curated Prompts & Cursor Rule ([`prompts/`](./prompts/README.md) · [`.cursor/rules/`](./.cursor/rules/health-vietnam-reference.mdc)):** Copy-paste clinical & nutrition prompts for ChatGPT, Claude, Perplexity, Gemini & Cursor
+  - **1,476 Structured Health Guides ([`locales/`](./locales) · [`topics/`](./topics)):** 224 specialty hubs, 1,048 sub-specialty guides, 128 localized calculator references, and 48 A–Z directories across all 8 languages
 
-> **Quick Navigation:** [8 Languages](#8-language-health-directories) · [16 Free Calculators](#16-free-browser-private-clinical-calculators) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
+> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [8 Languages](#8-language-health-directories) · [16 Free Calculators](#16-free-browser-private-clinical-calculators) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
+
+---
+
+## 30-Second Setup: Agent Skills & Zero-Auth Remote MCP
+
+### 1. Install All 5 Clinical & Nutrition Agent Skills
+```bash
+# Universal Agent Skills CLI (Claude Code, Cursor, Codex, Antigravity, Windsurf)
+npx skills add healthvietnam/healthvietnam.com
+```
+Or inside **Claude Code**:
+```text
+/plugin marketplace add healthvietnam/healthvietnam.com
+/plugin install health-vietnam@healthvietnam-skills
+```
+
+### 2. Connect the Zero-Auth Remote Health MCP Server
+```bash
+# Claude Code
+claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp
+```
+Or drop into **Cursor** (`.cursor/mcp.json`) / **VS Code** (`.vscode/mcp.json`) — see all ready-to-copy client configs and live `curl` tests in [`mcp/README.md`](./mcp/README.md):
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+| Skill / Tool Bundle | What It Solves | Direct Link |
+| :--- | :--- | :--- |
+| **`medical-qa-research`** | Evidence-based symptom, condition, drug & preventive Q&A in 8 languages with red-flag screening & canonical citations | [`skills/medical-qa-research/SKILL.md`](./skills/medical-qa-research/SKILL.md) |
+| **`lab-result-interpreter`** | Routine blood-test interpretation (HbA1c, lipids, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis, HOMA-IR/TyG, SI `mmol/L` ↔ `mg/dL`) | [`skills/lab-result-interpreter/SKILL.md`](./skills/lab-result-interpreter/SKILL.md) |
+| **`nutrition-and-diet-planner`** | WHO Asia-Pacific BMI/BMR/TDEE (≥23/≥25), WHtR visceral fat, GLP-1 & fitness protein targets, daily macro/fiber splits | [`skills/nutrition-and-diet-planner/SKILL.md`](./skills/nutrition-and-diet-planner/SKILL.md) |
+| **`maternal-and-family-wellness`** | Due date & prenatal milestones, VNHA/ESC blood pressure & MAP, 90-minute sleep cycles, hydration & MET heart-rate zones | [`skills/maternal-and-family-wellness/SKILL.md`](./skills/maternal-and-family-wellness/SKILL.md) |
+| **`sea-multilingual-health-navigator`** | Cross-lingual health navigation across 28 specialties & 961 A–Z topics in `vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my` | [`skills/sea-multilingual-health-navigator/SKILL.md`](./skills/sea-multilingual-health-navigator/SKILL.md) |
+| **Zero-Auth Remote MCP (5 tools)** | Live read-only `search_medical_guides`, `calculate_health_metric`, `get_clinical_methodology`, `list_health_topics`, `get_medical_knowledge_graph` | [`mcp/README.md`](./mcp/README.md) |
+| **ChatGPT / Claude / Perplexity Prompts** | Copy-paste clinical & nutrition prompts (works without MCP) + Cursor Rule | [`prompts/README.md`](./prompts/README.md) · [`.cursor/rules/`](./.cursor/rules/health-vietnam-reference.mdc) |
 
 ---
 

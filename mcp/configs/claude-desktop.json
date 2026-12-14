@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://healthvietnam.com/mcp"
+      ]
+    }
+  }
+}

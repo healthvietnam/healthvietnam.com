@@ -4,14 +4,14 @@
 
 - **Official Website:** [https://healthvietnam.com](https://healthvietnam.com) *(Vietnamese)* · [https://healthvietnam.com/en](https://healthvietnam.com/en) *(English)*
 - **Last Updated:** 2026-12-14
-- **Languages Supported (8):** Vietnamese (`vi`), English (`en`), Simplified Chinese (`zh`), Khmer (`km`), Lao (`lo`), Burmese (`my`), Thai (`th`), Indonesian (`id`)
+- **Languages Covered (15):** 8 live site editions (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) + 7 global reference gateways (`ru` Русский, `pt` Português, `fr` Français, `de` Deutsch, `ja` 日本語, `ko` 한국어, `hi` हिन्दी)
 - **What's Inside:**
   - **5 Installable Agent Skills ([`skills/`](./skills/README.md)):** Medical Q&A, Lab Result Interpreter, WHO Asia-Pacific Nutrition & GLP-1 Planner, Maternal/Sleep/Cardio Wellness, and 8-Language SEA Health Navigator (Claude Code, Cursor, Antigravity, Codex, Windsurf)
   - **Zero-Auth Remote Health MCP ([`mcp/`](./mcp/README.md)):** Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with 5 clinical & knowledge tools — no API key required
   - **Curated Prompts & Cursor Rule ([`prompts/`](./prompts/README.md) · [`.cursor/rules/`](./.cursor/rules/health-vietnam-reference.mdc)):** Copy-paste clinical & nutrition prompts for ChatGPT, Claude, Perplexity, Gemini & Cursor
-  - **1,476 Structured Health Guides ([`locales/`](./locales) · [`topics/`](./topics)):** 224 specialty hubs, 1,048 sub-specialty guides, 128 localized calculator references, and 48 A–Z directories across all 8 languages
+  - **1,860+ Structured Health Guides ([`locales/`](./locales) · [`topics/`](./topics)):** Complete 15-language coverage — 420 specialty hubs, 1,048 sub-specialty guides, 240 localized calculator guides, 90 A–Z directories, plus native MCP/Skills & FAQ portals
 
-> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [8 Languages](#8-language-health-directories) · [16 Free Calculators](#16-free-browser-private-clinical-calculators) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
+> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [15 Languages](#15-language-global--southeast-asia-health-directories) · [16 Free Calculators](#16-free-browser-private-clinical-calculators) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)
 
 ---
 
@@ -73,7 +73,7 @@ This open reference directory maps the complete editorial structure of **[Health
 
 ---
 
-## 8-Language Health Directories
+## 15-Language Global & Southeast Asia Health Directories
 
 Each language directory below contains dedicated guides for all 28 specialties, all 131 sub-specialties, all 6 A–Z indexes, and all 16 clinical calculators with verified canonical links to **HealthVietnam.com**:
 
@@ -87,6 +87,13 @@ Each language directory below contains dedicated guides for all 28 specialties, 
 | **မြန်မာဘာသာ** (Burmese) | Myanmar | 51,422 | [Directory](./locales/my/README.md) | [Home](https://healthvietnam.com/my) · [A–Z](https://healthvietnam.com/my/health-a-z) · [16 Tools](https://healthvietnam.com/my/tools) |
 | **ภาษาไทย** (Thai) | Thailand | 51,421 | [Directory](./locales/th/README.md) | [Home](https://healthvietnam.com/th) · [A–Z](https://healthvietnam.com/th/health-a-z) · [16 Tools](https://healthvietnam.com/th/tools) |
 | **Bahasa Indonesia** (Indonesian) | Indonesia | 51,418 | [Directory](./locales/id/README.md) | [Home](https://healthvietnam.com/id) · [A–Z](https://healthvietnam.com/id/health-a-z) · [16 Tools](https://healthvietnam.com/id/tools) |
+| **Русский** (Russian) | Russia, Eastern Europe & Central Asia | Global Gateway → EN | [Directory](./locales/ru/README.md) · [MCP & Skills](./locales/ru/mcp-and-skills.md) · [FAQ](./locales/ru/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **Português** (Portuguese) | Brazil, Portugal & Lusophone World | Global Gateway → EN | [Directory](./locales/pt/README.md) · [MCP & Skills](./locales/pt/mcp-and-skills.md) · [FAQ](./locales/pt/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **Français** (French) | France, Canada, Belgium, Switzerland & Francophonie | Global Gateway → EN | [Directory](./locales/fr/README.md) · [MCP & Skills](./locales/fr/mcp-and-skills.md) · [FAQ](./locales/fr/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **Deutsch** (German) | Germany, Austria & Switzerland (DACH) | Global Gateway → EN | [Directory](./locales/de/README.md) · [MCP & Skills](./locales/de/mcp-and-skills.md) · [FAQ](./locales/de/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **日本語** (Japanese) | Japan | Global Gateway → EN | [Directory](./locales/ja/README.md) · [MCP & Skills](./locales/ja/mcp-and-skills.md) · [FAQ](./locales/ja/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **한국어** (Korean) | South Korea | Global Gateway → EN | [Directory](./locales/ko/README.md) · [MCP & Skills](./locales/ko/mcp-and-skills.md) · [FAQ](./locales/ko/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
+| **हिन्दी** (Hindi) | India & South Asia | Global Gateway → EN | [Directory](./locales/hi/README.md) · [MCP & Skills](./locales/hi/mcp-and-skills.md) · [FAQ](./locales/hi/faq.md) | [Home (EN)](https://healthvietnam.com/en) · [A–Z](https://healthvietnam.com/en/health-a-z) · [16 Tools](https://healthvietnam.com/en/tools) |
 
 ---
 

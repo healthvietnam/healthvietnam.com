@@ -1,0 +1,309 @@
+﻿Language,Type,Localized Name,English Name,Canonical URL,Last Updated
+ru,Specialty,Сердце и артериальное давление,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+ru,Specialty,Диабет и эндокринология,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+ru,Specialty,"Пищеварение, печень и желчный пузырь",Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+ru,Specialty,Дыхательная система и лёгкие,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+ru,Specialty,Почки и мочевыделительная система,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+ru,Specialty,"Кости, суставы и мышцы","Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+ru,Specialty,Мозг и нервная система,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+ru,Specialty,Психическое здоровье и сон,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+ru,Specialty,Онкология и скрининг рака,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+ru,Specialty,Здоровье глаз и офтальмология,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+ru,Specialty,"ЛОР (ухо, горло, нос)","Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+ru,Specialty,Стоматология и здоровье полости рта,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+ru,Specialty,Дерматология и уход за кожей,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+ru,Specialty,Гинекология и женское здоровье,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+ru,Specialty,Беременность и послеродовой период,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+ru,Specialty,Здоровые рецепты и кулинария,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+ru,Specialty,Мужское здоровье и репродукция,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+ru,Specialty,Педиатрия и здоровье детей,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+ru,Specialty,Клиническое питание и диеты,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+ru,Specialty,Фитнес и физическая активность,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+ru,Specialty,Инфекционные болезни и вакцинация,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+ru,Specialty,Аллергия и иммунология,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+ru,Specialty,Анализы и диагностика,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+ru,Specialty,Первая помощь и хирургия,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+ru,Specialty,Здоровое долголетие и гериатрия,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+ru,Specialty,Общее здоровье и профилактика,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+ru,Specialty,Анатомия и физиология человека,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+ru,Specialty,"Витамины, минералы и добавки",Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+ru,Calculator,"Калькулятор ИМТ, BMR и TDEE (ВОЗ Азия-Тихий океан)","BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+ru,Calculator,Калькулятор суточной нормы белка (GLP-1 и фитнес),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+ru,Calculator,Соотношение талия/рост (WHtR) и процент жира,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+ru,Calculator,Калькулятор БЖУ (макронутриенты) и клетчатки,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+ru,Calculator,Конвертер HbA1c ↔ средняя глюкоза (eAG),HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+ru,Calculator,"Анализ липидограммы (Non-HDL, TC/HDL и LDL)","Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+ru,Calculator,"Оценка давления, САД (MAP) и пульсового давления","Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+ru,Calculator,Индекс инсулинорезистентности (HOMA-IR и TyG),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+ru,Calculator,"Конвертер единиц анализов (СИ ммоль/л, мкмоль/л ↔ мг/дл)","Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+ru,Calculator,Калькулятор СКФ почек eGFR (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+ru,Calculator,Индекс фиброза печени FIB-4 и соотношение АСТ/АЛТ,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+ru,Calculator,Интерпретация общего анализа крови (ОАК) и ANC,Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+ru,Calculator,Норма воды и 90-минутные циклы сна,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+ru,Calculator,Расход калорий (MET 2024) и 5 зон пульса,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+ru,Calculator,Калькулятор ПДР и срока беременности,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+ru,Calculator,Калькулятор овуляции и фертильного окна,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+pt,Specialty,Coração e Pressão Arterial,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+pt,Specialty,Diabetes e Endocrinologia,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+pt,Specialty,"Digestão, Fígado e Vesícula",Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+pt,Specialty,Saúde Respiratória e Pulmões,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+pt,Specialty,Rins e Trato Urinário,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+pt,Specialty,"Ossos, Articulações e Músculos","Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+pt,Specialty,Cérebro e Sistema Nervoso,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+pt,Specialty,Saúde Mental e Sono,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+pt,Specialty,Oncologia e Rastreamento do Câncer,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+pt,Specialty,Saúde Ocular e Oftalmologia,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+pt,Specialty,"Otorrinolaringologia (Ouvido, Nariz e Garganta)","Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+pt,Specialty,Odontologia e Saúde Bucal,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+pt,Specialty,Dermatologia e Cuidados com a Pele,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+pt,Specialty,Ginecologia e Saúde da Mulher,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+pt,Specialty,Gravidez e Pós-Parto,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+pt,Specialty,Receitas Saudáveis e Culinária,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+pt,Specialty,Saúde Masculina e Reprodutiva,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+pt,Specialty,Pediatria e Saúde Infantil,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+pt,Specialty,Nutrição Clínica e Dietas,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+pt,Specialty,Fitness e Exercício Físico,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+pt,Specialty,Doenças Infecciosas e Vacinação,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+pt,Specialty,Alergias e Imunologia,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+pt,Specialty,Exames e Diagnóstico,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+pt,Specialty,Primeiros Socorros e Cirurgia,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+pt,Specialty,Envelhecimento Saudável e Geriatria,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+pt,Specialty,Saúde Geral e Prevenção,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+pt,Specialty,Anatomia e Fisiologia Humana,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+pt,Specialty,"Vitaminas, Minerais e Suplementos",Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+pt,Calculator,"Calculadora de IMC, TMB e TDEE (OMS Ásia-Pacífico e Global)","BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+pt,Calculator,Calculadora de Proteína e Preservação Muscular (GLP-1 e Fitness),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+pt,Calculator,Relação Cintura-Estatura (WHtR) e Gordura Corporal,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+pt,Calculator,Calculadora de Macronutrientes e Fibras,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+pt,Calculator,Conversor HbA1c ↔ Glicemia Média (eAG),HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+pt,Calculator,"Analisador de Perfil Lipídico (Não-HDL, CT/HDL e LDL)","Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+pt,Calculator,"Classificação de Pressão Arterial, PAM e Pressão de Pulso","Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+pt,Calculator,Calculadora de Resistência à Insulina (HOMA-IR e TyG),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+pt,Calculator,"Conversor de Unidades Laboratoriais (SI mmol/L, µmol/L ↔ mg/dL)","Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+pt,Calculator,Calculadora de Função Renal eGFR (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+pt,Calculator,Índice de Fibrose Hepática FIB-4 e Razão AST/ALT,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+pt,Calculator,Interpretação de Hemograma (CBC) e Contagem de Neutrófilos (ANC),Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+pt,Calculator,Hidratação Diária e Ciclos de Sono de 90 Minutos,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+pt,Calculator,Calorias de Exercício (MET 2024) e 5 Zonas Cardíacas,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+pt,Calculator,Data Provável do Parto e Idade Gestacional,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+pt,Calculator,Calculadora de Ovulação e Janela Fértil,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+fr,Specialty,Cœur et Tension Artérielle,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+fr,Specialty,Diabète et Endocrinologie,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+fr,Specialty,"Digestion, Foie et Vésicule Biliaire",Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+fr,Specialty,Santé Respiratoire et Poumons,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+fr,Specialty,Reins et Voies Urinaires,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+fr,Specialty,"Os, Articulations et Muscles","Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+fr,Specialty,Cerveau et Système Nerveux,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+fr,Specialty,Santé Mentale et Sommeil,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+fr,Specialty,Oncologie et Dépistage du Cancer,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+fr,Specialty,Ophtalmologie et Vision,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+fr,Specialty,"ORL (Oreille, Nez, Gorge)","Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+fr,Specialty,Santé Bucco-Dentaire,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+fr,Specialty,Dermatologie et Soins de la Peau,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+fr,Specialty,Gynécologie et Santé Féminine,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+fr,Specialty,Grossesse et Post-Partum,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+fr,Specialty,Recettes Saines et Cuisine,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+fr,Specialty,Santé Masculine et Fertilité,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+fr,Specialty,Pédiatrie et Santé de l'Enfant,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+fr,Specialty,Nutrition Clinique et Régimes,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+fr,Specialty,Fitness et Activité Physique,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+fr,Specialty,Maladies Infectieuses et Vaccination,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+fr,Specialty,Allergies et Immunologie,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+fr,Specialty,Analyses et Imagerie Médicale,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+fr,Specialty,Premiers Secours et Chirurgie,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+fr,Specialty,Bien Vieillir et Gériatrie,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+fr,Specialty,Santé Générale et Prévention,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+fr,Specialty,Anatomie et Physiologie Humaine,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+fr,Specialty,"Vitamines, Minéraux et Compléments",Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+fr,Calculator,"Calculateur IMC, MB et TDEE (OMS Asie-Pacifique & Global)","BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+fr,Calculator,Calculateur de Protéines et Masse Musculaire (GLP-1 & Sport),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+fr,Calculator,Rapport Taille/Taille (WHtR) et Masse Grasse,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+fr,Calculator,Calculateur de Macronutriments et Fibres,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+fr,Calculator,Convertisseur HbA1c ↔ Glycémie Moyenne (eAG),HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+fr,Calculator,"Analyse du Bilan Lipidique (Non-HDL, CT/HDL & LDL)","Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+fr,Calculator,"Tension Artérielle, PAM et Pression Pulsée","Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+fr,Calculator,Résistance à l'Insuline (HOMA-IR & Indice TyG),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+fr,Calculator,"Convertisseur d'Unités Biologiques (SI mmol/L, µmol/L ↔ mg/dL)","Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+fr,Calculator,Calculateur Fonction Rénale DFG / eGFR (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+fr,Calculator,Score de Fibrose Hépatique FIB-4 et Ratio ASAT/ALAT,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+fr,Calculator,Interprétation NFS (CBC) et Polynucléaires Neutrophiles (ANC),Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+fr,Calculator,Hydratation Quotidienne et Cycles de Sommeil (90 min),Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+fr,Calculator,Calories d'Exercice (MET 2024) et 5 Zones Cardiaques,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+fr,Calculator,Date Prévue d'Accouchement et Âge Gestationnel,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+fr,Calculator,Calculateur d'Ovulation et Fenêtre de Fertilité,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+de,Specialty,Herz & Blutdruck,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+de,Specialty,Diabetes & Endokrinologie,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+de,Specialty,"Verdauung, Leber & Galle",Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+de,Specialty,Atemwege & Lunge,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+de,Specialty,Nieren & Harnwege,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+de,Specialty,"Knochen, Gelenke & Muskeln","Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+de,Specialty,Gehirn & Nervensystem,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+de,Specialty,Mentale Gesundheit & Schlaf,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+de,Specialty,Onkologie & Krebsvorsorge,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+de,Specialty,Augenheilkunde & Sehkraft,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+de,Specialty,"HNO (Hals, Nasen, Ohren)","Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+de,Specialty,Zahnmedizin & Mundgesundheit,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+de,Specialty,Dermatologie & Hautpflege,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+de,Specialty,Gynäkologie & Frauengesundheit,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+de,Specialty,Schwangerschaft & Wochenbett,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+de,Specialty,Gesunde Rezepte & Küche,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+de,Specialty,Männergesundheit & Reproduktion,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+de,Specialty,Pädiatrie & Kindergesundheit,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+de,Specialty,Klinische Ernährung & Diäten,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+de,Specialty,Fitness & Bewegung,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+de,Specialty,Infektionskrankheiten & Impfungen,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+de,Specialty,Allergien & Immunsystem,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+de,Specialty,Laborwerte & Diagnostik,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+de,Specialty,Erste Hilfe & Chirurgie,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+de,Specialty,Gesundes Altern & Geriatrie,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+de,Specialty,Allgemeine Gesundheit & Prävention,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+de,Specialty,Anatomie & Physiologie,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+de,Specialty,"Vitamine, Mineralstoffe & Supplemente",Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+de,Calculator,"BMI-, BMR- & TDEE-Rechner (WHO Asien-Pazifik & Global)","BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+de,Calculator,Protein- & Muskelerhalt-Rechner (GLP-1 & Fitness),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+de,Calculator,Taille-zu-Größe-Verhältnis (WHtR) & Körperfett,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+de,Calculator,Makronährstoff- & Ballaststoff-Rechner,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+de,Calculator,HbA1c ↔ Durchschnittlicher Blutzucker (eAG) Umrechner,HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+de,Calculator,"Lipidprofil-Analyse (Non-HDL, TC/HDL & Friedewald-LDL)","Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+de,Calculator,"Blutdruck-Klassifikation, MAP & Pulsdruck","Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+de,Calculator,Insulinresistenz-Rechner (HOMA-IR & TyG-Index),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+de,Calculator,"Laborwert-Einheitenrechner (SI mmol/L, µmol/L ↔ mg/dL)","Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+de,Calculator,Nierenfunktion eGFR-Rechner (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+de,Calculator,Leberfibrose-Index FIB-4 & AST/ALT-Quotient,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+de,Calculator,Kleines Blutbild (CBC) & Neutrophilenzahl (ANC),Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+de,Calculator,Trinkmenge & 90-Minuten-Schlafzyklen,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+de,Calculator,Trainingskalorien (MET 2024) & 5 Herzfrequenzzonen,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+de,Calculator,Geburtstermin- & Schwangerschaftswochen-Rechner,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+de,Calculator,Eisprung- & Fruchtbarkeitsfenster-Rechner,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+ja,Specialty,循環器・血圧,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+ja,Specialty,糖尿病・内分泌,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+ja,Specialty,消化器・肝臓・胆嚢,Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+ja,Specialty,呼吸器・肺の健康,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+ja,Specialty,腎臓・泌尿器,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+ja,Specialty,骨・関節・筋肉（整形外科）,"Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+ja,Specialty,脳・神経内科,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+ja,Specialty,メンタルヘルス・睡眠科学,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+ja,Specialty,腫瘍学・がん検診,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+ja,Specialty,眼科・視力の健康,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+ja,Specialty,耳鼻咽喉科,"Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+ja,Specialty,歯科・口腔衛生,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+ja,Specialty,皮膚科・スキンケア,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+ja,Specialty,婦人科・女性の健康,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+ja,Specialty,妊娠・産後ケア,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+ja,Specialty,ヘルシーレシピ・食材ガイド,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+ja,Specialty,男性医学・生殖医療,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+ja,Specialty,小児科・子どもの健康,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+ja,Specialty,臨床栄養・食事療法,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+ja,Specialty,フィットネス・運動医学,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+ja,Specialty,感染症・予防接種,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+ja,Specialty,アレルギー・免疫,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+ja,Specialty,臨床検査・画像診断,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+ja,Specialty,応急処置・外科,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+ja,Specialty,高齢者医療・健康長寿,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+ja,Specialty,一般健康・予防医学,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+ja,Specialty,人体解剖・生理学,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+ja,Specialty,ビタミン・ミネラル・サプリメント,Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+ja,Calculator,BMI・基礎代謝（BMR）・TDEE計算ツール（WHOアジア太平洋基準）,"BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+ja,Calculator,タンパク質・筋肉維持計算ツール（GLP-1・筋トレ対応）,Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+ja,Calculator,ウエスト身長比（WHtR）・体脂肪率推定ツール,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+ja,Calculator,PFCバランス（マクロ栄養素）・食物繊維計算ツール,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+ja,Calculator,HbA1c ↔ 推定平均血糖値（eAG）換算ツール,HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+ja,Calculator,脂質パネル解析（Non-HDL・TC/HDL比・Friedewald LDL）,"Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+ja,Calculator,血圧分類・平均動脈圧（MAP）・脈圧計算ツール,"Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+ja,Calculator,インスリン抵抗性計算ツール（HOMA-IR・TyG指数）,Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+ja,Calculator,臨床検査単位換算ツール（SI mmol/L・µmol/L ↔ mg/dL）,"Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+ja,Calculator,腎機能 eGFR 計算ツール（CKD-EPI 2021）,Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+ja,Calculator,肝線維化指標 FIB-4・AST/ALT比計算ツール,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+ja,Calculator,血算（CBC）基礎解釈・好中球絶対数（ANC）計算ツール,Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+ja,Calculator,1日水分摂取量・90分睡眠サイクル計算ツール,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+ja,Calculator,運動消費カロリー（MET 2024）・5段階目標心拍数ゾーン,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+ja,Calculator,出産予定日・妊娠週数計算ツール,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+ja,Calculator,排卵日・妊娠しやすい期間（6日間）予測ツール,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+ko,Specialty,심장 및 혈압,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+ko,Specialty,당뇨 및 내분비,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+ko,Specialty,소화기·간·담낭,Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+ko,Specialty,호흡기 및 폐 건강,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+ko,Specialty,신장 및 비뇨기,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+ko,Specialty,뼈·관절·근육 (정형외과),"Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+ko,Specialty,뇌 및 신경과,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+ko,Specialty,정신건강 및 수면 과학,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+ko,Specialty,종양학 및 암 검진,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+ko,Specialty,안과 및 시력 건강,Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+ko,Specialty,이비인후과,"Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+ko,Specialty,치과 및 구강 건강,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+ko,Specialty,피부과 및 스킨케어,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+ko,Specialty,산부인과 및 여성 건강,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+ko,Specialty,임신 및 산후 관리,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+ko,Specialty,건강 레시피 및 식재료,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+ko,Specialty,남성 건강 및 생식의학,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+ko,Specialty,소아과 및 어린이 건강,Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+ko,Specialty,임상 영양 및 식이요법,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+ko,Specialty,피트니스 및 운동 의학,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+ko,Specialty,감염병 및 예방접종,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+ko,Specialty,알레르기 및 면역,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+ko,Specialty,임상검사 및 영상진단,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+ko,Specialty,응급처치 및 외과,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+ko,Specialty,노년의학 및 건강한 노화,Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+ko,Specialty,일반 건강 및 예방의학,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+ko,Specialty,인체 해부학 및 생리학,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+ko,Specialty,비타민·미네랄·영양제,Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+ko,Calculator,BMI·기초대사량(BMR)·TDEE 계산기 (WHO 아시아-태평양 기준),"BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+ko,Calculator,단백질 및 근손실 방지 계산기 (GLP-1·웨이트),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+ko,Calculator,허리-신장 비율(WHtR) 및 체지방률 추정기,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+ko,Calculator,탄단지(매크로) 및 식이섬유 계산기,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+ko,Calculator,당화혈색소(HbA1c) ↔ 평균혈당(eAG) 변환기,HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+ko,Calculator,지질검사 분석기 (Non-HDL·TC/HDL·Friedewald LDL),"Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+ko,Calculator,혈압 분류·평균동맥압(MAP)·맥압 계산기,"Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+ko,Calculator,인슐린 저항성 계산기 (HOMA-IR & TyG 지수),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+ko,Calculator,혈액검사 단위 변환기 (SI mmol/L·µmol/L ↔ mg/dL),"Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+ko,Calculator,신장기능 eGFR 계산기 (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+ko,Calculator,간섬유화 지수 FIB-4 및 AST/ALT 비율 계산기,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+ko,Calculator,일반혈액검사(CBC) 기본 해석 및 호중구(ANC) 계산기,Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+ko,Calculator,일일 수분 섭취량 및 90분 수면 주기 계산기,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+ko,Calculator,운동 소모 칼로리(MET 2024) 및 5단계 심박수 구간,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+ko,Calculator,출산예정일 및 임신 주수 계산기,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+ko,Calculator,배란일 및 가임기(6일) 예측 계산기,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14
+hi,Specialty,हृदय और रक्तचाप,Heart & Blood Pressure,https://healthvietnam.com/en/heart-blood-pressure,2026-12-14
+hi,Specialty,मधुमेह (डायबिटीज) और एंडोक्रिनोलॉजी,Diabetes & Endocrinology,https://healthvietnam.com/en/diabetes-endocrinology,2026-12-14
+hi,Specialty,"पाचन, लिवर और पित्ताशय",Digestive & Liver Health,https://healthvietnam.com/en/digestive-liver-health,2026-12-14
+hi,Specialty,श्वसन और फेफड़ों का स्वास्थ्य,Respiratory Health,https://healthvietnam.com/en/respiratory-health,2026-12-14
+hi,Specialty,किडनी और मूत्र प्रणाली,Kidney & Urinary Health,https://healthvietnam.com/en/kidney-urinary-health,2026-12-14
+hi,Specialty,"हड्डियां, जोड़ और मांसपेशियां","Bones, Joints & Muscles",https://healthvietnam.com/en/bones-joints-muscles,2026-12-14
+hi,Specialty,मस्तिष्क और तंत्रिका तंत्र,Brain & Nervous System,https://healthvietnam.com/en/brain-nervous-system,2026-12-14
+hi,Specialty,मानसिक स्वास्थ्य और नींद विज्ञान,Mental Health & Sleep,https://healthvietnam.com/en/mental-health-sleep,2026-12-14
+hi,Specialty,ऑन्कोलॉजी और कैंसर स्क्रीनिंग,Cancer,https://healthvietnam.com/en/cancer,2026-12-14
+hi,Specialty,नेत्र स्वास्थ्य (ऑप्थल्मोलॉजी),Eye Health,https://healthvietnam.com/en/eye-health,2026-12-14
+hi,Specialty,"ईएनटी (कान, नाक और गला)","Ear, Nose & Throat",https://healthvietnam.com/en/ear-nose-throat,2026-12-14
+hi,Specialty,दंत एवं मुख स्वास्थ्य,Dental Health,https://healthvietnam.com/en/dental-health,2026-12-14
+hi,Specialty,त्वचा रोग (डर्मेटोलॉजी) और स्किनकेयर,Skin & Beauty,https://healthvietnam.com/en/skin-beauty,2026-12-14
+hi,Specialty,स्त्री रोग और महिला स्वास्थ्य,Women's Health,https://healthvietnam.com/en/womens-health,2026-12-14
+hi,Specialty,गर्भावस्था और प्रसवोत्तर देखभाल,Pregnancy & Postpartum,https://healthvietnam.com/en/pregnancy-postpartum,2026-12-14
+hi,Specialty,स्वस्थ व्यंजन और सामग्री,Recipes & Cooking,https://healthvietnam.com/en/recipes-cooking,2026-12-14
+hi,Specialty,पुरुष स्वास्थ्य और प्रजनन,Men's & Reproductive Health,https://healthvietnam.com/en/mens-reproductive-health,2026-12-14
+hi,Specialty,बाल रोग (पीडियाट्रिक्स),Children's Health,https://healthvietnam.com/en/childrens-health,2026-12-14
+hi,Specialty,क्लिनिकल पोषण और आहार,Nutrition & Diets,https://healthvietnam.com/en/nutrition-diets,2026-12-14
+hi,Specialty,फिटनेस और व्यायाम,Fitness & Exercise,https://healthvietnam.com/en/fitness-exercise,2026-12-14
+hi,Specialty,संक्रामक रोग और टीकाकरण,Infectious Diseases & Vaccines,https://healthvietnam.com/en/infectious-diseases-vaccines,2026-12-14
+hi,Specialty,एलर्जी और प्रतिरक्षा तंत्र,Allergies & Immunity,https://healthvietnam.com/en/allergies-immunity,2026-12-14
+hi,Specialty,लैब टेस्ट और निदान,Tests & Diagnostics,https://healthvietnam.com/en/tests-diagnostics,2026-12-14
+hi,Specialty,प्राथमिक चिकित्सा और सर्जरी,First Aid & Surgery,https://healthvietnam.com/en/first-aid-surgery,2026-12-14
+hi,Specialty,वरिष्ठ नागरिक स्वास्थ्य (जेरियाट्रिक्स),Healthy Aging,https://healthvietnam.com/en/healthy-aging,2026-12-14
+hi,Specialty,सामान्य स्वास्थ्य और निवारक देखभाल,General Wellness,https://healthvietnam.com/en/general-wellness,2026-12-14
+hi,Specialty,मानव शरीर रचना और क्रियाविज्ञान,Human Body,https://healthvietnam.com/en/human-body,2026-12-14
+hi,Specialty,"विटामिन, खनिज और सप्लीमेंट्स",Vitamins & Supplements,https://healthvietnam.com/en/vitamins-supplements,2026-12-14
+hi,Calculator,"BMI, BMR और TDEE कैलकुलेटर (WHO एशिया-प्रशांत मानक)","BMI, BMR & TDEE Calculator (WHO Asia-Pacific)",https://healthvietnam.com/en/tools/bmi,2026-12-14
+hi,Calculator,दैनिक प्रोटीन और मांसपेशी संरक्षण कैलकुलेटर (GLP-1 व फिटनेस),Protein & Muscle Retention Calculator (GLP-1 & Fitness),https://healthvietnam.com/en/tools/protein,2026-12-14
+hi,Calculator,कमर-ऊंचाई अनुपात (WHtR) और बॉडी फैट अनुमानक,Waist-to-Height Ratio (WHtR) & Body Fat Estimator,https://healthvietnam.com/en/tools/waist-body-fat,2026-12-14
+hi,Calculator,मैक्रोन्यूट्रिएंट्स और फाइबर कैलकुलेटर,Daily Macro & Fiber Calculator,https://healthvietnam.com/en/tools/macro,2026-12-14
+hi,Calculator,HbA1c ↔ औसत ब्लड शुगर (eAG) कनवर्टर,HbA1c ↔ Average Blood Glucose (eAG) Converter,https://healthvietnam.com/en/tools/hba1c,2026-12-14
+hi,Calculator,"लिपिड प्रोफाइल विश्लेषक (Non-HDL, TC/HDL और LDL)","Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)",https://healthvietnam.com/en/tools/lipid,2026-12-14
+hi,Calculator,"ब्लड प्रेशर श्रेणी, MAP और पल्स प्रेशर कैलकुलेटर","Blood Pressure Category, MAP & Pulse Pressure Calculator",https://healthvietnam.com/en/tools/blood-pressure,2026-12-14
+hi,Calculator,इंसुलिन प्रतिरोध कैलकुलेटर (HOMA-IR और TyG सूचकांक),Insulin Resistance Calculator (HOMA-IR & TyG Index),https://healthvietnam.com/en/tools/homa-ir,2026-12-14
+hi,Calculator,"लैब यूनिट कनवर्टर (SI mmol/L, µmol/L ↔ mg/dL)","Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)",https://healthvietnam.com/en/tools/lab-units,2026-12-14
+hi,Calculator,किडनी फंक्शन eGFR कैलकुलेटर (CKD-EPI 2021),Kidney Function eGFR Calculator (CKD-EPI 2021),https://healthvietnam.com/en/tools/egfr,2026-12-14
+hi,Calculator,लिवर फाइब्रोसिस FIB-4 और AST/ALT अनुपात कैलकुलेटर,FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator,https://healthvietnam.com/en/tools/fib4,2026-12-14
+hi,Calculator,CBC ब्लड रिपोर्ट व्याख्या और ANC कैलकुलेटर,Basic CBC Marker Interpreter & ANC Calculator,https://healthvietnam.com/en/tools/cbc,2026-12-14
+hi,Calculator,दैनिक जल आवश्यकता और 90-मिनट स्लीप साइकिल प्लानर,Daily Hydration & 90-Minute Sleep Cycle Planner,https://healthvietnam.com/en/tools/sleep,2026-12-14
+hi,Calculator,व्यायाम कैलोरी (MET 2024) और 5 हार्ट रेट ज़ोन,Exercise Calories Burned (MET) & Heart Rate Zones,https://healthvietnam.com/en/tools/exercise-calories,2026-12-14
+hi,Calculator,प्रसव की संभावित तिथि (Due Date) और गर्भावस्था सप्ताह,Pregnancy Due Date & Gestational Age Calculator,https://healthvietnam.com/en/tools/due-date,2026-12-14
+hi,Calculator,ओव्यूलेशन और फर्टाइल विंडो (6 दिन) कैलकुलेटर,Ovulation & Fertile Window Calculator,https://healthvietnam.com/en/tools/ovulation,2026-12-14

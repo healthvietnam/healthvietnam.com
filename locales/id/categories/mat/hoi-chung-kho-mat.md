@@ -1,0 +1,51 @@
+# Sindrom Mata Kering — Kesehatan Mata (Bahasa Indonesia)
+
+> Jelajahi panduan medis berbasis bukti mengenai Sindrom Mata Kering dalam rubrik Kesehatan Mata, yang membahas penyebab utama, gejala peringatan dini, serta faktor risiko klinis penting. Setiap artikel menguraikan cara mendiagnosis Sindrom Mata Kering, standar pengobatan terkini, efek samping yang perlu dipantau, serta langkah perawatan harian yang aman di rumah. Disusun sesuai pedoman kedokteran terkini di Health Vietnam, panduan Sindrom Mata Kering ini membantu Anda mengenali tanda bahaya segera dan menyiapkan pertanyaan tepat bagi dokter.
+
+- **Baca selengkapnya di HealthVietnam.com →** [https://healthvietnam.com/id/eye-health/dry-eye-syndrome](https://healthvietnam.com/id/eye-health/dry-eye-syndrome)
+- **Spesialisasi Induk:** [Kesehatan Mata](./README.md) ([https://healthvietnam.com/id/eye-health](https://healthvietnam.com/id/eye-health))
+- **Terakhir diperbarui:** 2026-12-14
+- **Baca dalam bahasa lain:** [Tiếng Việt](../../../vi/categories/mat/hoi-chung-kho-mat.md) · [English](../../../en/categories/mat/hoi-chung-kho-mat.md) · [简体中文](../../../zh/categories/mat/hoi-chung-kho-mat.md) · [ภาษาไทย](../../../th/categories/mat/hoi-chung-kho-mat.md) · **Bahasa Indonesia** · [ພາສາລາວ](../../../lo/categories/mat/hoi-chung-kho-mat.md) · [ភាសាខ្មែរ](../../../km/categories/mat/hoi-chung-kho-mat.md) · [မြန်မာဘာသာ](../../../my/categories/mat/hoi-chung-kho-mat.md)
+
+
+
+---
+
+## Kalkulator Kesehatan Terkait
+
+- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](../../calculators/bmi.md) — Hitung BMI dewasa dengan ambang WHO Asia-Pasifik, laju metabolisme basal (BMR), dan total kebutuhan energi harian (TDEE). ([Buka kalkulator gratis →](https://healthvietnam.com/id/tools/bmi))
+- [Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)](../../calculators/protein.md) — Perkirakan target protein harian dan per makan untuk menjaga massa otot selama terapi GLP-1, penurunan berat badan, atau latihan beban. ([Buka kalkulator gratis →](https://healthvietnam.com/id/tools/protein))
+- [Kalkulator Rasio Lingkar Pinggang-Tinggi (WHtR) & Lemak Tubuh](../../calculators/waist-body-fat.md) — Evaluasi lemak perut dengan Rasio Lingkar Pinggang-Tinggi (WHtR), batas pinggang WHO Asia, dan estimasi lemak tubuh US Navy. ([Buka kalkulator gratis →](https://healthvietnam.com/id/tools/waist-body-fat))
+
+
+---
+
+## Sub-Kategori Lain dalam Spesialisasi Ini
+
+- [Glaukoma](./benh-cuom-nuoc-glaucoma.md) — [https://healthvietnam.com/id/eye-health/glaucoma](https://healthvietnam.com/id/eye-health/glaucoma)
+- [Katarak](./benh-duc-thuy-tinh-the.md) — [https://healthvietnam.com/id/eye-health/cataracts](https://healthvietnam.com/id/eye-health/cataracts)
+- [Masalah Mata & Keamanan Lainnya](./cac-van-de-ve-mat-an-toan-khac.md) — [https://healthvietnam.com/id/eye-health/eye-health-safety](https://healthvietnam.com/id/eye-health/eye-health-safety)
+- [Anatomi Mata](./giai-phau-mat.md) — [https://healthvietnam.com/id/eye-health/eye-anatomy-overview](https://healthvietnam.com/id/eye-health/eye-anatomy-overview)
+- [Pemeriksaan & Prosedur Medis](./kham-thu-thuat-mat.md) — [https://healthvietnam.com/id/eye-health/eye-health-exams](https://healthvietnam.com/id/eye-health/eye-health-exams)
+
+---
+
+## Pertanyaan yang Sering Diajukan
+
+### Panduan apa saja yang tersedia pada topik Sindrom Mata Kering di Health Vietnam?
+
+Jelajahi panduan medis berbasis bukti mengenai Sindrom Mata Kering dalam rubrik Kesehatan Mata, yang membahas penyebab utama, gejala peringatan dini, serta faktor risiko klinis penting. Setiap artikel menguraikan cara mendiagnosis Sindrom Mata Kering, standar pengobatan terkini, efek samping yang perlu dipantau, serta langkah perawatan harian yang aman di rumah. Disusun sesuai pedoman kedokteran terkini di Health Vietnam, panduan Sindrom Mata Kering ini membantu Anda mengenali tanda bahaya segera dan menyiapkan pertanyaan tepat bagi dokter.
+
+### Apakah informasi kesehatan di Health Vietnam dapat dipercaya?
+
+Seluruh panduan di Health Vietnam disusun berbasis bukti ilmiah dengan merujuk pedoman klinis internasional (WHO, AHA/ESC, ADA, KDIGO) serta proses peninjauan editorial medis yang transparan.
+
+---
+
+## Penafian Medis
+
+Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+
+---
+
+[← Kesehatan Mata](./README.md) · [Kembali ke Direktori Bahasa Indonesia](../../README.md) · [Baca selengkapnya di HealthVietnam.com →](https://healthvietnam.com/id/eye-health/dry-eye-syndrome)

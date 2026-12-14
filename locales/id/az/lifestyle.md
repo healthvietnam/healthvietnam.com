@@ -1,0 +1,168 @@
+# Kebugaran, kulit, dan keluarga A–Z — Health Vietnam (Bahasa Indonesia)
+
+> Explore 125 fitness, skincare, pregnancy, pediatrics, and family wellness topics A–Z on Health Vietnam.
+
+- **Buka direktori A–Z interaktif di HealthVietnam.com →** [https://healthvietnam.com/id/lifestyle-a-z](https://healthvietnam.com/id/lifestyle-a-z)
+- **Total topik terindeks:** 125
+- **Terakhir diperbarui:** 2026-12-14
+- **Other A–Z Directories:** [Kesehatan A–Z](./all.md) · [Penyakit & Spesialisasi A–Z](./clinical.md) · [Kesehatan Mental & Tidur A–Z](./mind.md) · [Pola makan dan suplemen A–Z](./nutrition.md) · [Resep & Bahan A–Z](./culinary.md)
+
+---
+
+## Dikelompokkan per Spesialisasi
+
+### [Kebugaran & Olahraga](../categories/the-thao-van-dong/README.md) (35)
+
+- [Bersepeda](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/cycling-overview)
+- [Bersepeda Luar Ruangan](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/outdoor-cycling)
+- [Cedera & Pencegahan](https://healthvietnam.com/id/fitness-exercise/strength-training-hub/walking-injuries-and-prevention)
+- [Jalan Kaki](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/walking-overview)
+- [Jalan Kaki & Lari](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/walking-running)
+- [Jalan Kaki untuk Menurunkan Berat Badan](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/walking-for-weight-loss)
+- [Kardio, Lari & Jalan Kaki](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking)
+- [Kebugaran & Olahraga](https://healthvietnam.com/id/fitness-exercise)
+- [Kelenturan & Peregangan](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/flexibility-and-stretching)
+- [Kelenturan, Yoga & Pemulihan](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/flexibility-recovery)
+- [Kesehatan & Keselamatan Olahraga](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/fitness-health-and-safety)
+- [Lari](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/running-overview)
+- [Latihan Kardio](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/cardio)
+- [Latihan Kardio](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/cardio-workouts)
+- [Latihan Kekuatan & Otot](https://healthvietnam.com/id/fitness-exercise/strength-training-hub/strength-training)
+- [Latihan Kekuatan & Otot](https://healthvietnam.com/id/fitness-exercise/strength-training-hub)
+- [Latihan Otot Perut](https://healthvietnam.com/id/fitness-exercise/strength-training-hub/fitness-abs-overview)
+- [Latihan Seluruh Tubuh](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/full-body-workouts)
+- [Latihan Silang](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/crosstraining-overview)
+- [Latihan Tubuh Bagian Atas](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/upper-body-workouts)
+- [Latihan Tubuh Bagian Bawah](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/lower-body-workouts)
+- [Motivasi Latihan](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/fitness-motivation-overview)
+- [Nutrisi Olahraga](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/sports-nutrition)
+- [Olahraga di Rumah](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/home-workouts)
+- [Olahraga Luar Ruangan](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/outdoor-fitness-experiences)
+- [Pakaian Olahraga](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/activewear)
+- [Pemulihan Pascaolahraga](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/workout-recovery)
+- [Peralatan, Perlengkapan & Pakaian Yoga](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/yoga-equipment-gear-clothing)
+- [Pilates](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/pilates)
+- [Program Kekuatan untuk Olahraga](https://healthvietnam.com/id/fitness-exercise/strength-training-hub/strength-programs-for-sports)
+- [Rencana Latihan & Perlengkapan](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear)
+- [Sepatu, Pakaian & Perlengkapan Jalan Kaki](https://healthvietnam.com/id/fitness-exercise/cardio-running-walking/walking-shoes-apparel-gear)
+- [Untuk Pemula](https://healthvietnam.com/id/fitness-exercise/workout-plans-gear/fitness-beginners-overview)
+- [Yoga](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility/yoga)
+- [Yoga, Pilates & Mobilitas](https://healthvietnam.com/id/fitness-exercise/yoga-pilates-flexibility)
+
+### [Kesehatan Pria & Reproduksi](../categories/nam-khoa-sinh-san/README.md) (27)
+
+- [Aborsi](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/abortion)
+- [Cara Memilih Kontrasepsi](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-how-to-choose)
+- [Gonore](https://healthvietnam.com/id/mens-reproductive-health/std-overview/gonorrhea)
+- [Herpes Genital](https://healthvietnam.com/id/mens-reproductive-health/std-overview/herpes)
+- [HPV (Human Papillomavirus)](https://healthvietnam.com/id/mens-reproductive-health/std-overview/hpv)
+- [Identitas Gender](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility/gender-identity)
+- [Infeksi Menular Seksual (IMS)](https://healthvietnam.com/id/mens-reproductive-health/std-overview)
+- [Infeksi Menular Seksual Lainnya](https://healthvietnam.com/id/mens-reproductive-health/std-overview/more-std)
+- [Jenis-jenis KB Spiral (IUD)](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-iuds)
+- [Kesehatan Pria & Kesuburan](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility)
+- [Kesehatan Pria & Reproduksi](https://healthvietnam.com/id/mens-reproductive-health)
+- [Kesehatan Seksual](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility/sexual-health)
+- [Kesehatan Transgender](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility/transgender-health)
+- [Klamidia](https://healthvietnam.com/id/mens-reproductive-health/std-overview/chlamydia)
+- [Kondom](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/male-condoms-overview)
+- [Kontrasepsi & KB](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-overview)
+- [Kontrasepsi & Keluarga Berencana](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception)
+- [Kontrasepsi Darurat](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/emergency-contraception-overview)
+- [Kontrasepsi Hormonal](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/hormonal-contraception)
+- [Kontrasepsi Tanpa Resep](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-over-the-counter-choices)
+- [Masalah Kesehatan Reproduksi](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility/reproductive-health-issues)
+- [Membahas Kontrasepsi](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-discussions)
+- [Metode Kontrasepsi Permanen](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-permanent-methods)
+- [Penggunaan Pil KB](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-the-pill)
+- [Pilihan Kontrasepsi dengan Resep](https://healthvietnam.com/id/mens-reproductive-health/mens-health-fertility/birth-control-prescription-options)
+- [Saat Kontrasepsi Gagal](https://healthvietnam.com/id/mens-reproductive-health/birth-control-contraception/birth-control-failure)
+- [Sifilis](https://healthvietnam.com/id/mens-reproductive-health/std-overview/syphilis)
+
+### [Kulit & Kecantikan](../categories/da-lieu-lam-dep/README.md) (21)
+
+- [Dermatitis Seboroik](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/seborrheic-dermatitis)
+- [Eksim & Dermatitis](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/eczema-and-dermatitis)
+- [Herpes Zoster (Cacar Ular)](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/shingles)
+- [Infeksi Jamur, Bakteri & Virus](https://healthvietnam.com/id/skin-beauty/skincare-beauty/fungal-bacterial-viral-infections)
+- [Jerawat](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/acne-overview)
+- [Kesenjangan Layanan Kesehatan](https://healthvietnam.com/id/skin-beauty/skincare-beauty/health-divide-skin-conditions)
+- [Kondisi & Penyakit Kulit](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/skin-conditions)
+- [Kondisi & Penyakit Kulit](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub)
+- [Kondisi Kulit Lainnya](https://healthvietnam.com/id/skin-beauty/skincare-beauty/more-skin-conditions)
+- [Kulit & Kecantikan](https://healthvietnam.com/id/skin-beauty)
+- [Perawatan Kulit](https://healthvietnam.com/id/skin-beauty/skincare-beauty/skincare)
+- [Perawatan Kulit & Kecantikan](https://healthvietnam.com/id/skin-beauty/skincare-beauty)
+- [Perawatan Kulit & Produk Pembersih](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/skin-care-and-cleansing-products)
+- [Perawatan Kulit Antipenuaan](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/anti-aging-beauty)
+- [Perawatan Kulit Harian](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/acne-daily-skin-care)
+- [Perawatan Rambut & Kulit Kepala](https://healthvietnam.com/id/skin-beauty/hair-scalp-nails/hair-and-scalp-care)
+- [Prosedur Estetika Profesional](https://healthvietnam.com/id/skin-beauty/skincare-beauty/acne-professional-procedures)
+- [Psoriasis](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/psoriasis)
+- [Rambut, Kulit Kepala & Kuku](https://healthvietnam.com/id/skin-beauty/hair-scalp-nails)
+- [Remaja & Jerawat](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/acne-in-teens)
+- [Vitiligo](https://healthvietnam.com/id/skin-beauty/skin-conditions-hub/vitiligo)
+
+### [Kesehatan Anak](../categories/nhi-khoa/README.md) (19)
+
+- [Batuk, Pilek & Flu](https://healthvietnam.com/id/childrens-health/pediatric-conditions/kids-cold-and-flu)
+- [Bayi Baru Lahir & Perkembangan Anak](https://healthvietnam.com/id/childrens-health/newborn-child-development)
+- [Cacar Air](https://healthvietnam.com/id/childrens-health/pediatric-conditions/chicken-pox)
+- [Campak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/measles)
+- [Demam](https://healthvietnam.com/id/childrens-health/pediatric-conditions/fever)
+- [Infeksi Umum pada Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/kids-health-common-infections)
+- [Kesehatan Anak](https://healthvietnam.com/id/childrens-health)
+- [Kesehatan Kulit Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/kids-dermatology-topics)
+- [Kutu Kepala](https://healthvietnam.com/id/childrens-health/pediatric-conditions/head-lice)
+- [Masalah Kesehatan Bayi Prematur](https://healthvietnam.com/id/childrens-health/pediatric-conditions/preemie-health-issues)
+- [Masalah Kesehatan Remaja](https://healthvietnam.com/id/childrens-health/pediatric-conditions/teen-health-issues)
+- [Nutrisi Anak & MPASI](https://healthvietnam.com/id/childrens-health/newborn-child-development/child-nutrition-weaning)
+- [Obat yang Umum Diresepkan untuk Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/kids-health-drug-profiles)
+- [Obesitas & Berat Badan Berlebih pada Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/child-obesity)
+- [Penyakit pada Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions)
+- [Penyakit Umum pada Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/common-childhood-illnesses)
+- [Perawatan Bayi Baru Lahir](https://healthvietnam.com/id/childrens-health/newborn-child-development/newborn-baby-care)
+- [Pertumbuhan & Perkembangan Anak](https://healthvietnam.com/id/childrens-health/newborn-child-development/child-growth-development)
+- [Vaksinasi Anak](https://healthvietnam.com/id/childrens-health/pediatric-conditions/childhood-vaccines)
+
+### [Kesehatan Wanita](../categories/phu-khoa/README.md) (15)
+
+- [Endometriosis](https://healthvietnam.com/id/womens-health/endometriosis)
+- [Gangguan Menstruasi](https://healthvietnam.com/id/womens-health/menstrual-disorders-overview)
+- [Gangguan Siklus Menstruasi](https://healthvietnam.com/id/womens-health/menstrual-cycle-disorders)
+- [Histerektomi & Alternatifnya](https://healthvietnam.com/id/womens-health/hysterectomy-and-alternatives)
+- [Infeksi Jamur](https://healthvietnam.com/id/womens-health/yeast-infections)
+- [Kesehatan Vagina](https://healthvietnam.com/id/womens-health/vaginal-health)
+- [Kesehatan Wanita](https://healthvietnam.com/id/womens-health)
+- [Kesuburan](https://healthvietnam.com/id/womens-health/pcos-fertility-overview)
+- [Kondisi Rahim](https://healthvietnam.com/id/womens-health/uterine-conditions)
+- [Kram Menstruasi](https://healthvietnam.com/id/womens-health/menstrual-cramps-overview)
+- [Menopause](https://healthvietnam.com/id/womens-health/menopause-overview)
+- [Menstruasi Normal](https://healthvietnam.com/id/womens-health/normal-menstruation-overview)
+- [Miom Rahim (Fibroid)](https://healthvietnam.com/id/womens-health/uterine-fibroids)
+- [PCOS (Sindrom Ovarium Polikistik)](https://healthvietnam.com/id/womens-health/pcos-overview)
+- [PMS & PMDD](https://healthvietnam.com/id/womens-health/pms-pmdd-overview)
+
+### [Kehamilan & Pascamelahirkan](../categories/thai-ky-sau-sinh/README.md) (7)
+
+- [Kehamilan & Pascamelahirkan](https://healthvietnam.com/id/pregnancy-postpartum)
+- [Komplikasi Kehamilan & Persalinan](https://healthvietnam.com/id/pregnancy-postpartum/pregnancy-complications-labor)
+- [Nutrisi Ibu Hamil](https://healthvietnam.com/id/pregnancy-postpartum/pregnancy-nutrition)
+- [Pascamelahirkan & Menyusui](https://healthvietnam.com/id/pregnancy-postpartum/postpartum-breastfeeding)
+- [Pemeriksaan Kehamilan & USG](https://healthvietnam.com/id/pregnancy-postpartum/prenatal-care-ultrasound)
+- [Program Hamil & Pembuahan](https://healthvietnam.com/id/pregnancy-postpartum/trying-to-conceive)
+- [Trimester Kehamilan & Gejalanya](https://healthvietnam.com/id/pregnancy-postpartum/trimesters-pregnancy-symptoms)
+
+### [Penuaan Sehat](../categories/cao-tuoi/README.md) (1)
+
+- [Penuaan Sehat](https://healthvietnam.com/id/healthy-aging)
+
+---
+
+## Penafian Medis
+
+Informasi dalam direktori ini dan di HealthVietnam.com semata-mata untuk tujuan edukasi kesehatan dan tidak menggantikan nasihat, diagnosis, atau perawatan dokter profesional.
+
+---
+
+[← Kembali ke Direktori Bahasa Indonesia](../README.md) · [Buka direktori A–Z interaktif di HealthVietnam.com →](https://healthvietnam.com/id/lifestyle-a-z)

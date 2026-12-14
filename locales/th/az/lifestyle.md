@@ -1,0 +1,168 @@
+# การออกกำลังกาย ผิวพรรณ และสุขภาพครอบครัว A–Z — Health Vietnam (ภาษาไทย)
+
+> Explore 125 fitness, skincare, pregnancy, pediatrics, and family wellness topics A–Z on Health Vietnam.
+
+- **เปิดหน้าค้นหา A–Z บน HealthVietnam.com →** [https://healthvietnam.com/th/lifestyle-a-z](https://healthvietnam.com/th/lifestyle-a-z)
+- **จำนวนหัวข้อทั้งหมด:** 125
+- **อัปเดตล่าสุด:** 2026-12-14
+- **Other A–Z Directories:** [สุขภาพ A–Z](./all.md) · [โรคและสาขาเฉพาะทาง A–Z](./clinical.md) · [สุขภาพจิตและการนอนหลับ A–Z](./mind.md) · [อาหารและผลิตภัณฑ์เสริมอาหาร A–Z](./nutrition.md) · [สูตรอาหารและวัตถุดิบ A–Z](./culinary.md)
+
+---
+
+## จัดกลุ่มตามสาขาการแพทย์
+
+### [สมรรถภาพทางกายและการออกกำลังกาย](../categories/the-thao-van-dong/README.md) (35)
+
+- [การเดิน](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/walking-overview)
+- [การเดินเพื่อลดน้ำหนัก](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/walking-for-weight-loss)
+- [การเดินและการวิ่ง](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/walking-running)
+- [การบาดเจ็บและการป้องกัน](https://healthvietnam.com/th/fitness-exercise/strength-training-hub/walking-injuries-and-prevention)
+- [การปั่นจักรยาน](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/cycling-overview)
+- [การปั่นจักรยานกลางแจ้ง](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/outdoor-cycling)
+- [การฝึกความแข็งแรงของกล้ามเนื้อ](https://healthvietnam.com/th/fitness-exercise/strength-training-hub/strength-training)
+- [การฝึกความแข็งแรงของกล้ามเนื้อ](https://healthvietnam.com/th/fitness-exercise/strength-training-hub)
+- [การฝึกแบบผสมผสาน (Cross-Training)](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/crosstraining-overview)
+- [การฟื้นฟูร่างกายหลังออกกำลังกาย](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/workout-recovery)
+- [การวิ่ง](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/running-overview)
+- [การออกกำลังกายกลางแจ้ง](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/outdoor-fitness-experiences)
+- [การออกกำลังกายกล้ามเนื้อหน้าท้อง](https://healthvietnam.com/th/fitness-exercise/strength-training-hub/fitness-abs-overview)
+- [การออกกำลังกายช่วงบน](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/upper-body-workouts)
+- [การออกกำลังกายช่วงล่าง](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/lower-body-workouts)
+- [การออกกำลังกายทั่วร่างกาย](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/full-body-workouts)
+- [การออกกำลังกายที่บ้าน](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/home-workouts)
+- [การออกกำลังกายแบบคาร์ดิโอ](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/cardio)
+- [การออกกำลังกายแบบแอโรบิก](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/cardio-workouts)
+- [ความยืดหยุ่น โยคะ และการฟื้นฟู](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/flexibility-recovery)
+- [ความยืดหยุ่นและการยืดเหยียดกล้ามเนื้อ](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/flexibility-and-stretching)
+- [คาร์ดิโอ การวิ่ง และการเดิน](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking)
+- [ชุดออกกำลังกาย](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/activewear)
+- [โปรแกรมฝึกซ้อมสำหรับกีฬา](https://healthvietnam.com/th/fitness-exercise/strength-training-hub/strength-programs-for-sports)
+- [แผนการออกกำลังกายและอุปกรณ์](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear)
+- [พิลาทิส](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/pilates)
+- [โภชนาการเพื่อการกีฬา](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/sports-nutrition)
+- [โยคะ](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/yoga)
+- [โยคะ พิลาทิส และการยืดเหยียด](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility)
+- [รองเท้า เครื่องแต่งกาย และอุปกรณ์](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/walking-shoes-apparel-gear)
+- [แรงจูงใจในการออกกำลังกาย](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/fitness-motivation-overview)
+- [สมรรถภาพทางกายและการออกกำลังกาย](https://healthvietnam.com/th/fitness-exercise)
+- [สำหรับผู้เริ่มต้น](https://healthvietnam.com/th/fitness-exercise/workout-plans-gear/fitness-beginners-overview)
+- [สุขภาพและความปลอดภัยทางการกีฬา](https://healthvietnam.com/th/fitness-exercise/cardio-running-walking/fitness-health-and-safety)
+- [อุปกรณ์และเครื่องแต่งกายโยคะ](https://healthvietnam.com/th/fitness-exercise/yoga-pilates-flexibility/yoga-equipment-gear-clothing)
+
+### [สุขภาพเพศชายและอนามัยการเจริญพันธุ์](../categories/nam-khoa-sinh-san/README.md) (27)
+
+- [การคุมกำเนิด](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-overview)
+- [การคุมกำเนิด](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception)
+- [การคุมกำเนิดฉุกเฉิน](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/emergency-contraception-overview)
+- [การคุมกำเนิดแบบถาวร (การทำหมัน)](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-permanent-methods)
+- [การใช้ยาคุมกำเนิด](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-the-pill)
+- [การพูดคุยเรื่องการคุมกำเนิด](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-discussions)
+- [การยุติการตั้งครรภ์](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/abortion)
+- [เชื้อไวรัสเอชพีวี (HPV)](https://healthvietnam.com/th/mens-reproductive-health/std-overview/hpv)
+- [ถุงยางอนามัย](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/male-condoms-overview)
+- [ทางเลือกยาตามใบสั่งแพทย์](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility/birth-control-prescription-options)
+- [ประเภทของห่วงอนามัย (IUD)](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-iuds)
+- [ปัญหาสุขภาพเจริญพันธุ์](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility/reproductive-health-issues)
+- [เมื่อการคุมกำเนิดล้มเหลว](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-failure)
+- [ยาคุมกำเนิดแบบไม่ต้องใช้ใบสั่งแพทย์](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-over-the-counter-choices)
+- [โรคซิฟิลิส](https://healthvietnam.com/th/mens-reproductive-health/std-overview/syphilis)
+- [โรคติดต่อทางเพศสัมพันธ์อื่นๆ](https://healthvietnam.com/th/mens-reproductive-health/std-overview/more-std)
+- [โรคติดต่อทางเพศสัมพันธ์ (STIs)](https://healthvietnam.com/th/mens-reproductive-health/std-overview)
+- [โรคเริมที่อวัยวะเพศ (Herpes)](https://healthvietnam.com/th/mens-reproductive-health/std-overview/herpes)
+- [โรคหนองใน](https://healthvietnam.com/th/mens-reproductive-health/std-overview/gonorrhea)
+- [โรคหนองในเทียม (Chlamydia)](https://healthvietnam.com/th/mens-reproductive-health/std-overview/chlamydia)
+- [วิธีคุมกำเนิดด้วยฮอร์โมน](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/hormonal-contraception)
+- [วิธีเลือกวิธีคุมกำเนิด](https://healthvietnam.com/th/mens-reproductive-health/birth-control-contraception/birth-control-how-to-choose)
+- [สุขภาพชายและภาวะเจริญพันธุ์](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility)
+- [สุขภาพทางเพศ](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility/sexual-health)
+- [สุขภาพบุคคลข้ามเพศ](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility/transgender-health)
+- [สุขภาพเพศชายและอนามัยการเจริญพันธุ์](https://healthvietnam.com/th/mens-reproductive-health)
+- [อัตลักษณ์ทางเพศ](https://healthvietnam.com/th/mens-reproductive-health/mens-health-fertility/gender-identity)
+
+### [ผิวพรรณและความงาม](../categories/da-lieu-lam-dep/README.md) (21)
+
+- [การดูแลผิวชะลอวัย](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/anti-aging-beauty)
+- [การดูแลผิวประจำวัน](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/acne-daily-skin-care)
+- [การดูแลผิวพรรณ](https://healthvietnam.com/th/skin-beauty/skincare-beauty/skincare)
+- [การดูแลผิวและความงาม](https://healthvietnam.com/th/skin-beauty/skincare-beauty)
+- [การดูแลเส้นผมและหนังศีรษะ](https://healthvietnam.com/th/skin-beauty/hair-scalp-nails/hair-and-scalp-care)
+- [การติดเชื้อรา แบคทีเรีย และไวรัส](https://healthvietnam.com/th/skin-beauty/skincare-beauty/fungal-bacterial-viral-infections)
+- [ความเหลื่อมล้ำด้านสุขภาพ](https://healthvietnam.com/th/skin-beauty/skincare-beauty/health-divide-skin-conditions)
+- [ผลิตภัณฑ์ดูแลและทำความสะอาดผิว](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/skin-care-and-cleansing-products)
+- [ผิวพรรณและความงาม](https://healthvietnam.com/th/skin-beauty)
+- [โรคงูสวัด](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/shingles)
+- [โรคด่างขาว](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/vitiligo)
+- [โรคผิวหนัง](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/skin-conditions)
+- [โรคผิวหนังอื่นๆ](https://healthvietnam.com/th/skin-beauty/skincare-beauty/more-skin-conditions)
+- [โรคผื่นแพ้ต่อมไขมัน (เซ็บเดิร์ม)](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/seborrheic-dermatitis)
+- [โรคผื่นภูมิแพ้ผิวหนังและผิวหนังอักเสบ](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/eczema-and-dermatitis)
+- [โรคและภาวะทางผิวหนัง](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub)
+- [โรคสะเก็ดเงิน](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/psoriasis)
+- [สิว](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/acne-overview)
+- [สิวในวัยรุ่น](https://healthvietnam.com/th/skin-beauty/skin-conditions-hub/acne-in-teens)
+- [เส้นผม หนังศีรษะ และเล็บ](https://healthvietnam.com/th/skin-beauty/hair-scalp-nails)
+- [หัตถการความงามโดยผู้เชี่ยวชาญ](https://healthvietnam.com/th/skin-beauty/skincare-beauty/acne-professional-procedures)
+
+### [สุขภาพเด็ก](../categories/nhi-khoa/README.md) (19)
+
+- [การเจริญเติบโตและพัฒนาการเด็ก](https://healthvietnam.com/th/childrens-health/newborn-child-development/child-growth-development)
+- [การดูแลทารกแรกเกิดและเด็กเล็ก](https://healthvietnam.com/th/childrens-health/newborn-child-development/newborn-baby-care)
+- [ทารกแรกเกิดและพัฒนาการเด็ก](https://healthvietnam.com/th/childrens-health/newborn-child-development)
+- [ปัญหาสุขภาพทารกคลอดก่อนกำหนด](https://healthvietnam.com/th/childrens-health/pediatric-conditions/preemie-health-issues)
+- [ปัญหาสุขภาพวัยรุ่น](https://healthvietnam.com/th/childrens-health/pediatric-conditions/teen-health-issues)
+- [โภชนาการเด็กและการเริ่มอาหารเสริม](https://healthvietnam.com/th/childrens-health/newborn-child-development/child-nutrition-weaning)
+- [ยาที่แพทย์สั่งจ่ายบ่อยในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/kids-health-drug-profiles)
+- [โรคติดเชื้อที่พบบ่อยในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/kids-health-common-infections)
+- [โรคที่พบบ่อยในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/common-childhood-illnesses)
+- [โรคและภาวะในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions)
+- [โรคหวัดและไข้หวัดใหญ่ในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/kids-cold-and-flu)
+- [โรคหัด](https://healthvietnam.com/th/childrens-health/pediatric-conditions/measles)
+- [โรคอ้วนและภาวะน้ำหนักเกินในเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/child-obesity)
+- [โรคอีสุกอีใส](https://healthvietnam.com/th/childrens-health/pediatric-conditions/chicken-pox)
+- [วัคซีนสำหรับเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/childhood-vaccines)
+- [สุขภาพเด็ก](https://healthvietnam.com/th/childrens-health)
+- [สุขภาพผิวเด็ก](https://healthvietnam.com/th/childrens-health/pediatric-conditions/kids-dermatology-topics)
+- [เหา](https://healthvietnam.com/th/childrens-health/pediatric-conditions/head-lice)
+- [อาการไข้](https://healthvietnam.com/th/childrens-health/pediatric-conditions/fever)
+
+### [สุขภาพสตรี](../categories/phu-khoa/README.md) (15)
+
+- [กลุ่มอาการก่อนมีประจำเดือน (PMS และ PMDD)](https://healthvietnam.com/th/womens-health/pms-pmdd-overview)
+- [การติดเชื้อยีสต์ (เชื้อรา)](https://healthvietnam.com/th/womens-health/yeast-infections)
+- [การผ่าตัดมดลูกและทางเลือกการรักษา](https://healthvietnam.com/th/womens-health/hysterectomy-and-alternatives)
+- [ความผิดปกติของประจำเดือน](https://healthvietnam.com/th/womens-health/menstrual-disorders-overview)
+- [ความผิดปกติของรอบเดือน](https://healthvietnam.com/th/womens-health/menstrual-cycle-disorders)
+- [เนื้องอกมดลูก](https://healthvietnam.com/th/womens-health/uterine-fibroids)
+- [ประจำเดือน](https://healthvietnam.com/th/womens-health/normal-menstruation-overview)
+- [ภาวะเจริญพันธุ์](https://healthvietnam.com/th/womens-health/pcos-fertility-overview)
+- [ภาวะถุงน้ำรังไข่หลายใบ (PCOS)](https://healthvietnam.com/th/womens-health/pcos-overview)
+- [ภาวะเยื่อบุโพรงมดลูกเจริญผิดที่](https://healthvietnam.com/th/womens-health/endometriosis)
+- [โรคเกี่ยวกับมดลูก](https://healthvietnam.com/th/womens-health/uterine-conditions)
+- [วัยหมดประจำเดือน (วัยทอง)](https://healthvietnam.com/th/womens-health/menopause-overview)
+- [สุขภาพช่องคลอด](https://healthvietnam.com/th/womens-health/vaginal-health)
+- [สุขภาพสตรี](https://healthvietnam.com/th/womens-health)
+- [อาการปวดประจำเดือน](https://healthvietnam.com/th/womens-health/menstrual-cramps-overview)
+
+### [การตั้งครรภ์และหลังคลอด](../categories/thai-ky-sau-sinh/README.md) (7)
+
+- [การดูแลหลังคลอดและการให้นมบุตร](https://healthvietnam.com/th/pregnancy-postpartum/postpartum-breastfeeding)
+- [การตั้งครรภ์และหลังคลอด](https://healthvietnam.com/th/pregnancy-postpartum)
+- [การเตรียมตัวตั้งครรภ์](https://healthvietnam.com/th/pregnancy-postpartum/trying-to-conceive)
+- [การฝากครรภ์และอัลตราซาวนด์](https://healthvietnam.com/th/pregnancy-postpartum/prenatal-care-ultrasound)
+- [ไตรมาสการตั้งครรภ์และอาการ](https://healthvietnam.com/th/pregnancy-postpartum/trimesters-pregnancy-symptoms)
+- [ภาวะแทรกซ้อนขณะตั้งครรภ์และการคลอด](https://healthvietnam.com/th/pregnancy-postpartum/pregnancy-complications-labor)
+- [โภชนาการสำหรับหญิงตั้งครรภ์](https://healthvietnam.com/th/pregnancy-postpartum/pregnancy-nutrition)
+
+### [การสูงวัยอย่างมีสุขภาพดี](../categories/cao-tuoi/README.md) (1)
+
+- [การสูงวัยอย่างมีสุขภาพดี](https://healthvietnam.com/th/healthy-aging)
+
+---
+
+## ข้อสงวนสิทธิ์ทางการแพทย์
+
+ข้อมูลในสารบบนี้และบน HealthVietnam.com จัดทำขึ้นเพื่อการศึกษาและให้ความรู้ด้านสุขภาพเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือคำแนะนำจากแพทย์ผู้เชี่ยวชาญได้
+
+---
+
+[← กลับสู่สารบบภาษาไทย](../README.md) · [เปิดหน้าค้นหา A–Z บน HealthVietnam.com →](https://healthvietnam.com/th/lifestyle-a-z)

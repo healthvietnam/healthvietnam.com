@@ -1,11 +1,12 @@
 # Blood Pressure Category, MAP & Pulse Pressure Calculator
 
-> Classify systolic/diastolic blood pressure per VNHA/ESC guidelines, compute MAP & pulse pressure, and flag hypertensive crisis.
+> Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/blood-pressure**](https://healthvietnam.com/en/tools/blood-pressure)
-- **Last medical review:** 2026-11-25 · **Formula version:** `v1.1.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
 - **Category:** Heart & Metabolism
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "blood-pressure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -13,13 +14,14 @@
 
 ## Clinical Scope & Limitations
 
-Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care.
+Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care. Note: in pregnancy/postpartum, BP ≥ 160/110 mmHg is severe-range hypertension requiring urgent obstetric evaluation.
 
 ---
 
 ## Primary Clinical References
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
+- [2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (HBPM)](https://pubmed.ncbi.nlm.nih.gov/39210715/)
 
 ---
 
@@ -52,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)

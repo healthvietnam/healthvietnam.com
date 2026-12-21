@@ -1,45 +1,56 @@
-# Калькулятор БЖУ (макронутриенты) и клетчатки
+# Daily Macro & Fiber Calculator
 
-> Распределение суточной калорийности на граммы белка, углеводов, полезных жиров и пищевых волокон.
+> Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal.
 
-- **Рассчитать онлайн:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
-- **Последняя мед. проверка:** 2026-11-25 · **Версия формулы:** `v1.1.0` · **Последнее обновление:** 2026-12-14
-- **Клиническая методология и формулы:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "macro"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% вычислений выполняются локально в вашем браузере — без регистрации и без передачи личных медицинских данных на сервер.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Область применения и клинические ограничения
+## Clinical Scope & Limitations
 
 General guidance for healthy adults; consult a registered dietitian for medical nutrition therapy.
 
 ---
 
-## Первоисточники и клинические рекомендации
+## Primary Clinical References
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
 
 ---
 
-## Связанные бесплатные калькуляторы
+## Frequently Asked Questions
 
-- [Калькулятор ИМТ, BMR и TDEE (ВОЗ Азия-Тихий океан)](./bmi.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/bmi)
-- [Калькулятор суточной нормы белка (GLP-1 и фитнес)](./protein.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/protein)
-- [Соотношение талия/рост (WHtR) и процент жира](./waist-body-fat.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/waist-body-fat)
+### Why shouldn't dietary fat drop too low?
 
----
-
-## Читать на других языках (15)
-
-[Tiếng Việt](../../vi/calculators/macro.md) · [English](../../en/calculators/macro.md) · [简体中文](../../zh/calculators/macro.md) · [ភាសាខ្មែរ](../../km/calculators/macro.md) · [ພາສາລາວ](../../lo/calculators/macro.md) · [မြန်မာဘာသာ](../../my/calculators/macro.md) · [ภาษาไทย](../../th/calculators/macro.md) · [Bahasa Indonesia](../../id/calculators/macro.md) · **Русский** · [Português](../../pt/calculators/macro.md) · [Français](../../fr/calculators/macro.md) · [Deutsch](../../de/calculators/macro.md) · [日本語](../../ja/calculators/macro.md) · [한국어](../../ko/calculators/macro.md) · [हिन्दी](../../hi/calculators/macro.md)
+Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorption (A, D, E, K) and hormone health.
 
 ---
 
-## Медицинский отказ от ответственности
+## Related Free Clinical Calculators
 
-Материалы данного справочника и сайта HealthVietnam.com носят исключительно информационно-образовательный характер и не заменяют очную консультацию, диагностику или лечение у квалифицированного врача. При неотложных состояниях немедленно вызывайте скорую помощь.
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
-[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/macro)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/macro.md) ([Web](https://healthvietnam.com/tools/macro)) · [English](../../en/calculators/macro.md) ([Web](https://healthvietnam.com/en/tools/macro)) · [简体中文](../../zh/calculators/macro.md) ([Web](https://healthvietnam.com/zh/tools/macro)) · [ภาษาไทย](../../th/calculators/macro.md) ([Web](https://healthvietnam.com/th/tools/macro)) · [Bahasa Indonesia](../../id/calculators/macro.md) ([Web](https://healthvietnam.com/id/tools/macro)) · [ພາສາລາວ](../../lo/calculators/macro.md) ([Web](https://healthvietnam.com/lo/tools/macro)) · [ភាសាខ្មែរ](../../km/calculators/macro.md) ([Web](https://healthvietnam.com/km/tools/macro)) · [မြန်မာဘာသာ](../../my/calculators/macro.md) ([Web](https://healthvietnam.com/my/tools/macro))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Русский Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/macro)

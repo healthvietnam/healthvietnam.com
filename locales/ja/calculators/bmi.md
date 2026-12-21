@@ -1,46 +1,57 @@
-# BMI・基礎代謝（BMR）・TDEE計算ツール（WHOアジア太平洋基準）
+# BMI, BMR & TDEE Calculator (WHO Asia-Pacific)
 
-> アジア人に適したWHOアジア太平洋基準（過体重≥23.0、肥満≥25.0）と世界基準でBMI・BMR・1日消費カロリーを算出。
+> Calculate adult BMI with WHO Asia-Pacific cutoffs, resting metabolic rate (BMR), and total daily energy expenditure (TDEE).
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/bmi**](https://healthvietnam.com/en/tools/bmi)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.2.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/bmi**](https://healthvietnam.com/en/tools/bmi)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 適用範囲と医学的留意事項
+## Clinical Scope & Limitations
 
 For adults ≥ 18 years only. Not intended for children, pregnant individuals, or elite strength athletes.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Primary Clinical References
 
 - [WHO WPRO Asia-Pacific BMI Perspective (2000)](https://iris.who.int/handle/10665/206936)
 - [Mifflin et al., Am J Clin Nutr 1990](https://pubmed.ncbi.nlm.nih.gov/2305711/)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [タンパク質・筋肉維持計算ツール（GLP-1・筋トレ対応）](./protein.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/protein)
-- [ウエスト身長比（WHtR）・体脂肪率推定ツール](./waist-body-fat.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/waist-body-fat)
-- [PFCバランス（マクロ栄養素）・食物繊維計算ツール](./macro.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/macro)
+### Why use the WHO Asia-Pacific BMI scale?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/bmi.md) · [English](../../en/calculators/bmi.md) · [简体中文](../../zh/calculators/bmi.md) · [ភាសាខ្មែរ](../../km/calculators/bmi.md) · [ພາສາລາວ](../../lo/calculators/bmi.md) · [မြန်မာဘာသာ](../../my/calculators/bmi.md) · [ภาษาไทย](../../th/calculators/bmi.md) · [Bahasa Indonesia](../../id/calculators/bmi.md) · [Русский](../../ru/calculators/bmi.md) · [Português](../../pt/calculators/bmi.md) · [Français](../../fr/calculators/bmi.md) · [Deutsch](../../de/calculators/bmi.md) · **日本語** · [한국어](../../ko/calculators/bmi.md) · [हिन्दी](../../hi/calculators/bmi.md)
+Asian adults typically carry higher visceral fat at lower BMI values, so WHO WPRO sets overweight at ≥ 23.0 and obesity at ≥ 25.0.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/bmi)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/bmi.md) ([Web](https://healthvietnam.com/tools/bmi)) · [English](../../en/calculators/bmi.md) ([Web](https://healthvietnam.com/en/tools/bmi)) · [简体中文](../../zh/calculators/bmi.md) ([Web](https://healthvietnam.com/zh/tools/bmi)) · [ภาษาไทย](../../th/calculators/bmi.md) ([Web](https://healthvietnam.com/th/tools/bmi)) · [Bahasa Indonesia](../../id/calculators/bmi.md) ([Web](https://healthvietnam.com/id/tools/bmi)) · [ພາສາລາວ](../../lo/calculators/bmi.md) ([Web](https://healthvietnam.com/lo/tools/bmi)) · [ភាសាខ្មែរ](../../km/calculators/bmi.md) ([Web](https://healthvietnam.com/km/tools/bmi)) · [မြန်မာဘာသာ](../../my/calculators/bmi.md) ([Web](https://healthvietnam.com/my/tools/bmi))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/bmi)

@@ -1,45 +1,56 @@
-# Makronährstoff- & Ballaststoff-Rechner
+# Daily Macro & Fiber Calculator
 
-> Teilt Ihr tägliches Kalorienziel in Gramm Protein, Kohlenhydrate, gesunde Fette und Ballaststoffe auf.
+> Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal.
 
-- **Online berechnen:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
-- **Letzte med. Prüfung:** 2026-11-25 · **Formelversion:** `v1.1.0` · **Zuletzt aktualisiert:** 2026-12-14
-- **Klinische Methodik & Formeln:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "macro"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100 % lokal im Browser berechnet — kein Login erforderlich und keine Übertragung persönlicher Messwerte an Server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Anwendungsbereich & Medizinische Grenzen
+## Clinical Scope & Limitations
 
 General guidance for healthy adults; consult a registered dietitian for medical nutrition therapy.
 
 ---
 
-## Primäre Klinische Leitlinien & Quellen
+## Primary Clinical References
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
 
 ---
 
-## Passende kostenlose klinische Rechner
+## Frequently Asked Questions
 
-- [BMI-, BMR- & TDEE-Rechner (WHO Asien-Pazifik & Global)](./bmi.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/bmi)
-- [Protein- & Muskelerhalt-Rechner (GLP-1 & Fitness)](./protein.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/protein)
-- [Taille-zu-Größe-Verhältnis (WHtR) & Körperfett](./waist-body-fat.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/waist-body-fat)
+### Why shouldn't dietary fat drop too low?
 
----
-
-## In anderen Sprachen lesen (15)
-
-[Tiếng Việt](../../vi/calculators/macro.md) · [English](../../en/calculators/macro.md) · [简体中文](../../zh/calculators/macro.md) · [ភាសាខ្មែរ](../../km/calculators/macro.md) · [ພາສາລາວ](../../lo/calculators/macro.md) · [မြန်မာဘာသာ](../../my/calculators/macro.md) · [ภาษาไทย](../../th/calculators/macro.md) · [Bahasa Indonesia](../../id/calculators/macro.md) · [Русский](../../ru/calculators/macro.md) · [Português](../../pt/calculators/macro.md) · [Français](../../fr/calculators/macro.md) · **Deutsch** · [日本語](../../ja/calculators/macro.md) · [한국어](../../ko/calculators/macro.md) · [हिन्दी](../../hi/calculators/macro.md)
+Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorption (A, D, E, K) and hormone health.
 
 ---
 
-## Medizinischer Haftungsausschluss
+## Related Free Clinical Calculators
 
-Alle Inhalte dieses Verzeichnisses und auf HealthVietnam.com dienen ausschließlich der allgemeinen Gesundheitsbildung und ersetzen keine ärztliche Beratung, Diagnose oder Behandlung. Wenden Sie sich bei Notfällen sofort an den Notdienst.
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
-[← 41 Kostenlose Klinische Rechner](./README.md) · [Zurück zum deutschen Verzeichnis](../README.md) · [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/macro)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/macro.md) ([Web](https://healthvietnam.com/tools/macro)) · [English](../../en/calculators/macro.md) ([Web](https://healthvietnam.com/en/tools/macro)) · [简体中文](../../zh/calculators/macro.md) ([Web](https://healthvietnam.com/zh/tools/macro)) · [ภาษาไทย](../../th/calculators/macro.md) ([Web](https://healthvietnam.com/th/tools/macro)) · [Bahasa Indonesia](../../id/calculators/macro.md) ([Web](https://healthvietnam.com/id/tools/macro)) · [ພາສາລາວ](../../lo/calculators/macro.md) ([Web](https://healthvietnam.com/lo/tools/macro)) · [ភាសាខ្មែរ](../../km/calculators/macro.md) ([Web](https://healthvietnam.com/km/tools/macro)) · [မြန်မာဘာသာ](../../my/calculators/macro.md) ([Web](https://healthvietnam.com/my/tools/macro))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Deutsch Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/macro)

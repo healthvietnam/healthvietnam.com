@@ -1,30 +1,31 @@
-# ເຄື່ອງປະເມີນສຽງສົດ (Web Audio) ແລະ ຄິດໄລ່ລະດັບສຽງປອດໄພ NIOSH 3 dB
+# Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator
 
-> ຄິດໄລ່ປະລິມານສຽງລົບກວນປະຈຳວັນ (%) ແລະ L_EX,8h ຕາມກົດ 3 dB ຂອງ NIOSH.
+> Calculate Daily Noise Dose % and 8-hour L_EX per NIOSH/WHO 3 dB exchange rules, plus an optional cross-platform live Web Audio microphone estimator.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/noise-exposure**](https://healthvietnam.com/lo/tools/noise-exposure)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ເຄື່ອງມືດູແລສຸຂະພາບ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/noise-exposure**](https://healthvietnam.com/lo/tools/noise-exposure)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "noise-exposure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Live browser microphone readings are approximate (±5–8 dB by hardware) and do not replace a calibrated IEC 61672 meter.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [CDC / NIOSH Sound Level Meter & Noise Criteria](https://www.cdc.gov/niosh/noise/about/app.html)
 - [WHO Safe Listening Standards](https://www.who.int/activities/making-listening-safe)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### What dBA level risks hearing damage?
 
@@ -32,25 +33,25 @@ Live browser microphone readings are approximate (±5–8 dB by hardware) and do
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ຄ່າປະກັນສຸຂະພາບ ແລະ ສິດທິປະໂຫຍດ BHYT ຫວຽດນາມ](./bhyt-calculator.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/bhyt-calculator)
-- [ເຄື່ອງຄິດໄລ່ປະລິມານແຄລຊຽມ ແລະ ສຸຂະພາບກະດູກ (NIN / IOF)](./calcium-bone.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/calcium-bone)
-- [ເຄື່ອງມືຈັດຈານອາຫານເບົາຫວານ ແລະ ຄິດໄລ່ພາລະນ້ຳຕານ (GI/GL)](./diabetes-plate.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-plate)
-- [ເຄື່ອງມືກະກຽມຄຳຖາມ ແລະ ໃບສະຫຼຸບສຳລັບພົບແພດ (AHRQ + NIA)](./doctor-visit-prep.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/doctor-visit-prep)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/lo/tools/bhyt-calculator)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/lo/tools/calcium-bone)
+- [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) — [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-plate)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/lo/tools/doctor-visit-prep)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/tools/noise-exposure)) · [English](../../en/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/en/tools/noise-exposure)) · [简体中文](../../zh/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/zh/tools/noise-exposure)) · [ภาษาไทย](../../th/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/th/tools/noise-exposure)) · [Bahasa Indonesia](../../id/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/id/tools/noise-exposure)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/km/tools/noise-exposure)) · [မြန်မာဘာသာ](../../my/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/my/tools/noise-exposure))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/noise-exposure)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/noise-exposure)

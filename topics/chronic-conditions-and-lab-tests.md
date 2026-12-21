@@ -2,7 +2,7 @@
 
 > A cross-lingual guide to Health Vietnam's major chronic disease specialties — cardiology, diabetes, liver & digestive care, kidney disease, respiratory care, neurology, oncology, and lab diagnostics — paired with free browser-private calculators for HbA1c, blood pressure, lipids, eGFR, FIB-4, HOMA-IR, CBC, and SI lab-unit conversion.
 
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2026-12-21
 - **Official Portal:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [Tiếng Việt](https://healthvietnam.com/)
 
 ---
@@ -48,4 +48,4 @@
 
 ---
 
-[← Back to Master Directory](../README.md) · [All 16 Calculators](../HEALTH-CALCULATORS.md) · [Comparisons](../COMPARISONS.md)
+[← Back to Master Directory](../README.md) · [All 60 Calculators](../HEALTH-CALCULATORS.md) · [52 Health Quizzes](https://healthvietnam.com/en/quizzes) · [Comparisons](../COMPARISONS.md)

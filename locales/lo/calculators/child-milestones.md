@@ -1,30 +1,31 @@
-# ການຕິດຕາມພັດທະນາການເດັກ (CDC 2022) ແລະ ຄັດກອງອໍທິຊຶມ M-CHAT-R
+# Child Developmental Milestones (CDC 2022) & M-CHAT-R
 
-> ຕິດຕາມພັດທະນາການເດັກ CDC 2022 (2–60 ເດືອນ), ປັບອາຍຸເກີດກ່ອນກຳນົດ ແລະ ຄັດກອງ M-CHAT-R.
+> Track all 12 CDC 2022 developmental age bands with preterm correction, skill-regression red flags, and exact M-CHAT-R scoring (16–30m).
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/child-milestones**](https://healthvietnam.com/lo/tools/child-milestones)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ກຸມານເວດ ແລະ ການເຕີບໂຕຂອງເດັກ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/child-milestones**](https://healthvietnam.com/lo/tools/child-milestones)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Pediatrics & Child Growth
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-milestones"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 M-CHAT-R is a screening tool for toddlers 16–30 months, not a formal ASD diagnosis.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [CDC Learn the Signs. Act Early. (2022)](https://www.cdc.gov/act-early/milestones/)
 - [Robins et al., Pediatrics 2014 (M-CHAT-R)](https://pubmed.ncbi.nlm.nih.gov/24366990/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### What next for an M-CHAT-R score of 3–7?
 
@@ -32,22 +33,24 @@ Administer the structured M-CHAT-R/F follow-up interview with your pediatrician.
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ BMI ແລະ ກຣາຟການເຕີບໂຕເດັກ ແລະ ໄວລຸ້ນ (WHO 0–19 ປີ)](./child-bmi.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/child-bmi)
+- [Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)](./child-bmi.md) — [Open free calculator](https://healthvietnam.com/lo/tools/child-bmi)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/lo/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/lo/tools/pediatric-fever-dosing)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/child-milestones.md) ([Web](https://healthvietnam.com/tools/child-milestones)) · [English](../../en/calculators/child-milestones.md) ([Web](https://healthvietnam.com/en/tools/child-milestones)) · [简体中文](../../zh/calculators/child-milestones.md) ([Web](https://healthvietnam.com/zh/tools/child-milestones)) · [ภาษาไทย](../../th/calculators/child-milestones.md) ([Web](https://healthvietnam.com/th/tools/child-milestones)) · [Bahasa Indonesia](../../id/calculators/child-milestones.md) ([Web](https://healthvietnam.com/id/tools/child-milestones)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/child-milestones.md) ([Web](https://healthvietnam.com/km/tools/child-milestones)) · [မြန်မာဘာသာ](../../my/calculators/child-milestones.md) ([Web](https://healthvietnam.com/my/tools/child-milestones))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/child-milestones)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/child-milestones)

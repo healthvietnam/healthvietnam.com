@@ -1,46 +1,57 @@
-# HbA1c ↔ 推定平均血糖値（eAG）換算ツール
+# HbA1c ↔ Average Blood Glucose (eAG) Converter
 
-> ADAG式によりHbA1c（%）、IFCC（mmol/mol）、平均血糖値（mg/dL・mmol/L）を双方向換算。
+> Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation.
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/hba1c**](https://healthvietnam.com/en/tools/hba1c)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.2.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/hba1c**](https://healthvietnam.com/en/tools/hba1c)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "hba1c"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 適用範囲と医学的留意事項
+## Clinical Scope & Limitations
 
 HbA1c may be unreliable in anemia, recent transfusion, hemoglobinopathies (e.g. thalassemia), advanced CKD, or pregnancy.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Primary Clinical References
 
 - [ADA ADAG Study (Nathan et al., Diabetes Care 2008)](https://pubmed.ncbi.nlm.nih.gov/18540046/)
 - [CDC A1C Test Reference Ranges](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [脂質パネル解析（Non-HDL・TC/HDL比・Friedewald LDL）](./lipid.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/lipid)
-- [血圧分類・平均動脈圧（MAP）・脈圧計算ツール](./blood-pressure.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/blood-pressure)
-- [インスリン抵抗性計算ツール（HOMA-IR・TyG指数）](./homa-ir.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/homa-ir)
+### Does a single HbA1c ≥ 6.5% diagnose diabetes?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/hba1c.md) · [English](../../en/calculators/hba1c.md) · [简体中文](../../zh/calculators/hba1c.md) · [ភាសាខ្មែរ](../../km/calculators/hba1c.md) · [ພາສາລາວ](../../lo/calculators/hba1c.md) · [မြန်မာဘာသာ](../../my/calculators/hba1c.md) · [ภาษาไทย](../../th/calculators/hba1c.md) · [Bahasa Indonesia](../../id/calculators/hba1c.md) · [Русский](../../ru/calculators/hba1c.md) · [Português](../../pt/calculators/hba1c.md) · [Français](../../fr/calculators/hba1c.md) · [Deutsch](../../de/calculators/hba1c.md) · **日本語** · [한국어](../../ko/calculators/hba1c.md) · [हिन्दी](../../hi/calculators/hba1c.md)
+No single test should be used for self-diagnosis; physicians typically confirm with repeat testing and clinical evaluation.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/hba1c)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/hba1c.md) ([Web](https://healthvietnam.com/tools/hba1c)) · [English](../../en/calculators/hba1c.md) ([Web](https://healthvietnam.com/en/tools/hba1c)) · [简体中文](../../zh/calculators/hba1c.md) ([Web](https://healthvietnam.com/zh/tools/hba1c)) · [ภาษาไทย](../../th/calculators/hba1c.md) ([Web](https://healthvietnam.com/th/tools/hba1c)) · [Bahasa Indonesia](../../id/calculators/hba1c.md) ([Web](https://healthvietnam.com/id/tools/hba1c)) · [ພາສາລາວ](../../lo/calculators/hba1c.md) ([Web](https://healthvietnam.com/lo/tools/hba1c)) · [ភាសាខ្មែរ](../../km/calculators/hba1c.md) ([Web](https://healthvietnam.com/km/tools/hba1c)) · [မြန်မာဘာသာ](../../my/calculators/hba1c.md) ([Web](https://healthvietnam.com/my/tools/hba1c))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/hba1c)

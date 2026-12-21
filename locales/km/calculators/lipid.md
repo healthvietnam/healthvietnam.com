@@ -1,30 +1,32 @@
-# ឧបករណ៍វិភាគខ្លាញ់ក្នុងឈាម (Non-HDL, TC/HDL និង Friedewald LDL)
+# Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)
 
-> វិភាគកូលេស្តេរ៉ុលសរុប HDL ទ្រីគ្លីសេរីដ Non-HDL សមាមាត្រ TC/HDL និង Friedewald LDL ជាឯកតា mmol/L ឬ mg/dL។
+> Interpret Total Cholesterol, HDL, Triglycerides, Non-HDL, TC/HDL ratio, and Sampson-NIH 2020 (TG ≤ 800 mg/dL) / Friedewald LDL in mmol/L or mg/dL.
 
-- **ប្រើប្រាស់អនឡាញ:** [**https://healthvietnam.com/km/tools/lipid**](https://healthvietnam.com/km/tools/lipid)
-- **ត្រួតពិនិត្យចុងក្រោយ:** 2026-11-25 · **កំណែរូបមន្ត:** `v1.1.0` · **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
-- **Category:** បេះដូង និងមេតាបូលីស
-- **វិធីសាស្ត្រ និងភស្តុតាងគ្លីនិក:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/km/tools/lipid**](https://healthvietnam.com/km/tools/lipid)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "lipid"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ដំណើរការ 100% លើកម្មវិធីរុករក ដោយមិនបាច់ចុះឈ្មោះ។
-
----
-
-## វិសាលភាព និងដែនកំណត់គ្លីនិក
-
-រូបមន្ត Friedewald LDL មិនត្រឹមត្រូវទេនៅពេល Triglycerides ≥ 400 mg/dL (4.52 mmol/L)។ គោលដៅ LDL សម្រាប់អ្នកជំងឺបេះដូង ឬទឹកនោមផ្អែមគឺតឹងរ៉ឹងជាងនេះច្រើន។
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ឯកសារយោងគ្លីនិក
+## Clinical Scope & Limitations
 
+Sampson-NIH 2020 LDL-C remains valid up to TG ≤ 800 mg/dL (9.04 mmol/L), whereas Friedewald locks out at ≥ 400 mg/dL; above 800 mg/dL use direct LDL or Non-HDL. LDL targets are much stricter for people with CVD or diabetes.
+
+---
+
+## Primary Clinical References
+
+- [Sampson et al., JAMA Cardiology 2020 (NIH LDL-C Equation)](https://pubmed.ncbi.nlm.nih.gov/32101255/)
 - [CDC Cholesterol Reference Ranges](https://www.cdc.gov/cholesterol/about/index.html)
-- [Cleveland Clinic — Non-HDL Cholesterol](https://my.clevelandclinic.org/health/articles/non-hdl-cholesterol)
+- [Cleveland Clinic: Non-HDL Cholesterol](https://my.clevelandclinic.org/health/articles/non-hdl-cholesterol)
 
 ---
 
-## សំណួរដែលសួរញឹកញាប់
+## Frequently Asked Questions
 
 ### What is Non-HDL cholesterol?
 
@@ -32,25 +34,25 @@ Non-HDL = Total Cholesterol − HDL-C, capturing all atherogenic lipoprotein par
 
 ---
 
-## ឧបករណ៍គ្លីនិកពាក់ព័ន្ធ
+## Related Free Clinical Calculators
 
-- [ឧបករណ៍បម្លែង HbA1c ↔ កម្រិតជាតិស្ករមធ្យមក្នុងឈាម (eAG)](./hba1c.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/hba1c)
-- [ឧបករណ៍វាយតម្លៃកម្រិតសម្ពាធឈាម MAP និងសម្ពាធជីពចរ](./blood-pressure.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/blood-pressure)
-- [ឧបករណ៍គណនាហានិភ័យជំងឺបេះដូង ១០ ឆ្នាំ (AHA PREVENT™ 2024)](./cardio-prevent.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/cardio-prevent)
-- [ឧបករណ៍គណនាភាពធន់នឹងអាំងស៊ុយលីន (HOMA-IR និងសន្ទស្សន៍ TyG)](./homa-ir.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/homa-ir)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/km/tools/hba1c)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/km/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/km/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/km/tools/homa-ir)
 
 ---
 
-## អានជាភាសាផ្សេង
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/lipid.md) ([Web](https://healthvietnam.com/tools/lipid)) · [English](../../en/calculators/lipid.md) ([Web](https://healthvietnam.com/en/tools/lipid)) · [简体中文](../../zh/calculators/lipid.md) ([Web](https://healthvietnam.com/zh/tools/lipid)) · [ภาษาไทย](../../th/calculators/lipid.md) ([Web](https://healthvietnam.com/th/tools/lipid)) · [Bahasa Indonesia](../../id/calculators/lipid.md) ([Web](https://healthvietnam.com/id/tools/lipid)) · [ພາສາລາວ](../../lo/calculators/lipid.md) ([Web](https://healthvietnam.com/lo/tools/lipid)) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../my/calculators/lipid.md) ([Web](https://healthvietnam.com/my/tools/lipid))
 
 ---
 
-## ការបដិសេធផ្នែកវេជ្ជសាស្ត្រ
+## Medical Disclaimer
 
-ខ្លឹមសារនេះគឺសម្រាប់គោលបំណងផ្តល់ព័ត៌មាន និងអប់រំតែប៉ុណ្ណោះ មិនអាចជំនួសការពិគ្រោះ ឬការព្យាបាលពីគ្រូពេទ្យបានឡើយ។
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[ឧបករណ៍សុខភាពឥតគិតថ្លៃ 41](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../README.md) · [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/lipid)
+[60 Free Health Calculators](./README.md) · [Back to ភាសាខ្មែរ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/km/tools/lipid)

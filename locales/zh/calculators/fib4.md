@@ -1,30 +1,32 @@
-# FIB-4 肝纤维化指数与 AST/ALT 比值计算器
+# FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator
 
-> 结合年龄、肝酶 AST、ALT 与血小板计数，无创计算 FIB-4 肝纤维化评分与 AST/ALT 比值，适用于脂肪肝或乙肝人群筛查。
+> Calculate non-invasive FIB-4 liver fibrosis score (Sterling 2006), AST/ALT ratio, and Fatty Liver Index (FLI, Bedogni 2006) from age, AST, ALT, platelets, BMI, waist, GGT, and triglycerides.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/fib4**](https://healthvietnam.com/zh/tools/fib4)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 化验单指标解读
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/fib4**](https://healthvietnam.com/zh/tools/fib4)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "fib4"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-在 35–65 岁人群中验证最充分（≥ 65 岁人群低风险排除切点调整为 < 2.0）。不能替代肝脏弹性成像（FibroScan）或专科医生评估。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
+
+Best validated for ages 35–65 (cutoff shifts to < 2.0 for age ≥ 65). Does not replace elastography (FibroScan) or specialist evaluation.
+
+---
+
+## Primary Clinical References
 
 - [Sterling et al., Hepatology 2006 (FIB-4)](https://pubmed.ncbi.nlm.nih.gov/16729309/)
+- [Bedogni et al., BMC Gastroenterology 2006 (Fatty Liver Index - FLI)](https://pubmed.ncbi.nlm.nih.gov/17081293/)
 - [EASL–EASD–EASO MASLD Guidelines (2024)](https://pubmed.ncbi.nlm.nih.gov/38851997/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Which unit should I enter for Platelets (PLT)?
 
@@ -32,24 +34,25 @@ Enter platelets in 10⁹/L (G/L, e.g. 220). If your report lists 220,000 /µL, d
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [医学检验单位换算器（SI mmol/L、µmol/L ↔ mg/dL）](./lab-units.md) — [立即免费计算](https://healthvietnam.com/zh/tools/lab-units)
-- [肾功能 eGFR 估算器（CKD-EPI 2021 无种族公式）](./egfr.md) — [立即免费计算](https://healthvietnam.com/zh/tools/egfr)
-- [基础血常规（CBC）指标解读与中性粒细胞绝对值（ANC）计算器](./cbc.md) — [立即免费计算](https://healthvietnam.com/zh/tools/cbc)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/zh/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/zh/tools/egfr)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/zh/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/zh/tools/thyroid-lab-interpreter)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/fib4.md) ([Web](https://healthvietnam.com/tools/fib4)) · [English](../../en/calculators/fib4.md) ([Web](https://healthvietnam.com/en/tools/fib4)) · **简体中文** · [ภาษาไทย](../../th/calculators/fib4.md) ([Web](https://healthvietnam.com/th/tools/fib4)) · [Bahasa Indonesia](../../id/calculators/fib4.md) ([Web](https://healthvietnam.com/id/tools/fib4)) · [ພາສາລາວ](../../lo/calculators/fib4.md) ([Web](https://healthvietnam.com/lo/tools/fib4)) · [ភាសាខ្មែរ](../../km/calculators/fib4.md) ([Web](https://healthvietnam.com/km/tools/fib4)) · [မြန်မာဘာသာ](../../my/calculators/fib4.md) ([Web](https://healthvietnam.com/my/tools/fib4))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/fib4)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/fib4)

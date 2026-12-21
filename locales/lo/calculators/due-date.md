@@ -1,29 +1,30 @@
-# ເຄື່ອງຄິດໄລ່ວັນກຳນົດເກີດລູກ ແລະ ອາຍຸຄັນ
+# Pregnancy Due Date & Gestational Age Calculator
 
-> ປະເມີນວັນກຳນົດເກີດລູກ, ອາຍຸຄັນປັດຈຸບັນ (ອາທິດ+ວັນ), ໄຕມາດ ແລະ ໝາຍກຳນົດກວດຄັນສຳຄັນຈາກ LMP, IVF ຫຼື ອັລຕຣາຊາວ.
+> Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/due-date**](https://healthvietnam.com/lo/tools/due-date)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-11-25 · **ເວີຊັນສູດ:** `v1.1.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ການດຳລົງຊີວິດ, ອອກກຳລັງກາຍ ແລະ ຖືພາ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/due-date**](https://healthvietnam.com/lo/tools/due-date)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "due-date"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-ເປັນການປະເມີນເທົ່ານັ້ນ. ຕາມ ACOG, ການອັລຕຣາຊາວໄຕມາດທີ 1 (ວັດຄວາມຍາວຫົວ-ກົ້ນ CRL) ແມ່ນວິທີທີ່ແມ່ນຍຳທີ່ສຸດໃນການກຳນົດວັນກຳນົດເກີດ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
 
-- [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the most accurate method for establishing due date.
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Primary Clinical References
+
+- [ACOG Committee Opinion No. 700: Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+
+---
+
+## Frequently Asked Questions
 
 ### Does a cycle shorter or longer than 28 days affect my due date?
 
@@ -31,24 +32,25 @@ Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງວາງແຜນດື່ມນ້ຳປະຈຳວັນ ແລະ ຮອບການນອນ 90 ນາທີ](./sleep.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/sleep)
-- [ເຄື່ອງຄິດໄລ່ແຄລໍຣີອອກກຳລັງກາຍ (MET) ແລະ 5 ໂຊນອັດຕາເຕັ້ນຫົວໃຈ](./exercise-calories.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/exercise-calories)
-- [ເຄື່ອງຄິດໄລ່ວັນໄຂ່ຕົກ ແລະ ຊ່ວງມີໂອກາດຖືພາສູງ](./ovulation.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/lo/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/lo/tools/exercise-calories)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/lo/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/lo/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/due-date.md) ([Web](https://healthvietnam.com/tools/due-date)) · [English](../../en/calculators/due-date.md) ([Web](https://healthvietnam.com/en/tools/due-date)) · [简体中文](../../zh/calculators/due-date.md) ([Web](https://healthvietnam.com/zh/tools/due-date)) · [ภาษาไทย](../../th/calculators/due-date.md) ([Web](https://healthvietnam.com/th/tools/due-date)) · [Bahasa Indonesia](../../id/calculators/due-date.md) ([Web](https://healthvietnam.com/id/tools/due-date)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/due-date.md) ([Web](https://healthvietnam.com/km/tools/due-date)) · [မြန်မာဘာသာ](../../my/calculators/due-date.md) ([Web](https://healthvietnam.com/my/tools/due-date))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/due-date)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/due-date)

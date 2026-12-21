@@ -1,29 +1,30 @@
-# ເຄື່ອງອ່ານຜົນກວດເມັດເລືອດພື້ນຖານ (CBC) ແລະ ຄິດໄລ່ ANC
+# Basic CBC Marker Interpreter & ANC Calculator
 
-> ກວດສອບຄ່າເມັດເລືອດ CBC ແຕ່ລະລາຍການ (ໂດຍໃຫ້ຄວາມສຳຄັນກັບຄ່າອ້າງອີງໃນໃບກວດຂອງທ່ານ) ແລະ ຄິດໄລ່ຄ່າ ANC.
+> Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC).
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/cbc**](https://healthvietnam.com/lo/tools/cbc)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-11-25 · **ເວີຊັນສູດ:** `v1.1.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ອ່ານຜົນກວດຫ້ອງທົດລອງ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/cbc**](https://healthvietnam.com/lo/tools/cbc)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cbc"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-ຊ່ວງອ້າງອີງແຕກຕ່າງກັນຕາມຫ້ອງແລັບ, ອາຍຸ, ເພດ ແລະ ການຖືພາ. ໃຫ້ຄວາມສຳຄັນກັບຊ່ວງຄ່າໃນໃບກວດຂອງທ່ານສະເໝີ ແລະ ປຶກສາທ່ານໝໍກ່ຽວກັບຜົນທັງໝົດ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
 
-- [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
+Reference ranges vary by laboratory, age, sex, and pregnancy. Always prioritize your lab report's range and review results as a full panel with your doctor.
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Primary Clinical References
+
+- [MedlinePlus / NIH: Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
+
+---
+
+## Frequently Asked Questions
 
 ### Why can I enter my own lab's reference range?
 
@@ -31,24 +32,25 @@ Different analyzers and reagents have slightly different reference intervals; en
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງແປງຫົວໜ່ວຍຜົນກວດເລືອດ (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/lab-units)
-- [ເຄື່ອງຄິດໄລ່ໜ້າທີ່ໝາກໄຂ່ຫຼັງ eGFR (CKD-EPI 2021)](./egfr.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/egfr)
-- [ເຄື່ອງຄິດໄລ່ດັດຊະນີພັງຜືດຕັບ FIB-4 ແລະ ອັດຕາສ່ວນ AST/ALT](./fib4.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/fib4)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/lo/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/lo/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/lo/tools/fib4)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/lo/tools/thyroid-lab-interpreter)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/cbc.md) ([Web](https://healthvietnam.com/tools/cbc)) · [English](../../en/calculators/cbc.md) ([Web](https://healthvietnam.com/en/tools/cbc)) · [简体中文](../../zh/calculators/cbc.md) ([Web](https://healthvietnam.com/zh/tools/cbc)) · [ภาษาไทย](../../th/calculators/cbc.md) ([Web](https://healthvietnam.com/th/tools/cbc)) · [Bahasa Indonesia](../../id/calculators/cbc.md) ([Web](https://healthvietnam.com/id/tools/cbc)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/cbc.md) ([Web](https://healthvietnam.com/km/tools/cbc)) · [မြန်မာဘာသာ](../../my/calculators/cbc.md) ([Web](https://healthvietnam.com/my/tools/cbc))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/cbc)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/cbc)

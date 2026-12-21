@@ -1,30 +1,31 @@
-# ແບບທົດສອບຄວາມສ່ຽງເບົາຫວານປະເພດ 2 ແລະ ກ່ອນເບົາຫວານ (ອາຊີ-ປາຊີຟິກ)
+# Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)
 
-> ປະເມີນຄະແນນຄວາມສ່ຽງເບົາຫວານປະເພດ 2 (Bang 2009 / ADA-CDC) ດ້ວຍເກນ BMI WHO ອາຊີ-ປາຊີຟິກ.
+> Assess prediabetes and type 2 diabetes risk in 60 seconds using the validated ADA/CDC (Bang 2009) score adapted with WHO Asia-Pacific BMI cutoffs (≥23) and waist screening.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/diabetes-risk**](https://healthvietnam.com/lo/tools/diabetes-risk)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຄັດກອງຄວາມສ່ຽງພະຍາດ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/diabetes-risk**](https://healthvietnam.com/lo/tools/diabetes-risk)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "diabetes-risk"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 For adults ≥18 without a prior diabetes diagnosis. A high score is a screening prompt for confirmatory blood testing, not a diagnosis.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [Bang et al., Ann Intern Med 2009 (ADA/CDC Risk Test)](https://pubmed.ncbi.nlm.nih.gov/19949143/)
 - [ADA 60-Second Type 2 Diabetes Risk Test](https://diabetes.org/diabetes-risk-test)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### What score indicates high risk?
 
@@ -32,26 +33,25 @@ A score of 5 or higher out of 10 indicates elevated risk for prediabetes or undi
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບຄັດກອງຄວາມສ່ຽງພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ ແລະ ຕາຕະລາງ KDIGO 2024](./kidney-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/kidney-risk)
-- [ການປະເມີນຄວາມສ່ຽງ ແລະ ຄຳແນະນຳຄັດກອງມະເຮັງລຳໄສ້ໃຫຍ່ (APCS + NCI)](./colorectal-cancer-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
-- [ແບບຄັດກອງກຸ່ມອາການລຳໄສ້ແປປວນ (IBS) — ເກນ Rome IV ແລະ Bristol](./ibs-screening.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ibs-screening)
-- [ແບບຄັດກອງການໄດ້ຍິນ (HHIA-S / NIDCD) ແລະ ແຈ້ງເຕືອນຫູດັບ 72 ຊົ່ວໂມງ](./hearing-check.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/hearing-check)
-- [ແຜນທີ່ໄລຍະໝົດປະຈຳເດືອນ (STRAW+10) ແລະ ມາດຕາສ່ວນອາການ (MRS)](./menopause-map.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/menopause-map)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/lo/tools/ibs-screening)
+- [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/lo/tools/hearing-check)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/tools/diabetes-risk)) · [English](../../en/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/en/tools/diabetes-risk)) · [简体中文](../../zh/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/zh/tools/diabetes-risk)) · [ภาษาไทย](../../th/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/th/tools/diabetes-risk)) · [Bahasa Indonesia](../../id/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/id/tools/diabetes-risk)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/km/tools/diabetes-risk)) · [မြန်မာဘာသာ](../../my/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/my/tools/diabetes-risk))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-risk)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-risk)

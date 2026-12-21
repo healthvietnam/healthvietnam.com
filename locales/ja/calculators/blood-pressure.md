@@ -1,45 +1,57 @@
-# 血圧分類・平均動脈圧（MAP）・脈圧計算ツール
+# Blood Pressure Category, MAP & Pulse Pressure Calculator
 
-> ESC/AHA/VNHAガイドラインに基づく血圧分類と平均動脈圧（MAP）・脈圧を評価。
+> Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis.
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/blood-pressure**](https://healthvietnam.com/en/tools/blood-pressure)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.1.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/blood-pressure**](https://healthvietnam.com/en/tools/blood-pressure)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "blood-pressure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
-
----
-
-## 適用範囲と医学的留意事項
-
-Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Clinical Scope & Limitations
+
+Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care. Note: in pregnancy/postpartum, BP ≥ 160/110 mmHg is severe-range hypertension requiring urgent obstetric evaluation.
+
+---
+
+## Primary Clinical References
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
+- [2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (HBPM)](https://pubmed.ncbi.nlm.nih.gov/39210715/)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [HbA1c ↔ 推定平均血糖値（eAG）換算ツール](./hba1c.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/hba1c)
-- [脂質パネル解析（Non-HDL・TC/HDL比・Friedewald LDL）](./lipid.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/lipid)
-- [インスリン抵抗性計算ツール（HOMA-IR・TyG指数）](./homa-ir.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/homa-ir)
+### Why does VNHA/ESC use 140/90 vs ACC/AHA 130/80?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/blood-pressure.md) · [English](../../en/calculators/blood-pressure.md) · [简体中文](../../zh/calculators/blood-pressure.md) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) · [မြန်မာဘာသာ](../../my/calculators/blood-pressure.md) · [ภาษาไทย](../../th/calculators/blood-pressure.md) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) · [Русский](../../ru/calculators/blood-pressure.md) · [Português](../../pt/calculators/blood-pressure.md) · [Français](../../fr/calculators/blood-pressure.md) · [Deutsch](../../de/calculators/blood-pressure.md) · **日本語** · [한국어](../../ko/calculators/blood-pressure.md) · [हिन्दी](../../hi/calculators/blood-pressure.md)
+VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and classify 130–139/85–89 as High-Normal requiring lifestyle action.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/en/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/blood-pressure)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/tools/blood-pressure)) · [English](../../en/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/en/tools/blood-pressure)) · [简体中文](../../zh/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/zh/tools/blood-pressure)) · [ภาษาไทย](../../th/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/th/tools/blood-pressure)) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/id/tools/blood-pressure)) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/lo/tools/blood-pressure)) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/km/tools/blood-pressure)) · [မြန်မာဘာသာ](../../my/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/my/tools/blood-pressure))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)

@@ -3,9 +3,10 @@
 > Track all 12 CDC 2022 developmental age bands with preterm correction, skill-regression red flags, and exact M-CHAT-R scoring (16–30m).
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/child-milestones**](https://healthvietnam.com/en/tools/child-milestones)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Pediatrics & Child Growth
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-milestones"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -35,12 +36,14 @@ Administer the structured M-CHAT-R/F follow-up interview with your pediatrician.
 ## Related Free Clinical Calculators
 
 - [Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)](./child-bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/child-bmi)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/en/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/en/tools/pediatric-fever-dosing)
 
 ---
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/child-milestones.md) ([Web](https://healthvietnam.com/tools/child-milestones)) · **English** · [简体中文](../../zh/calculators/child-milestones.md) ([Web](https://healthvietnam.com/zh/tools/child-milestones)) · [ภาษาไทย](../../th/calculators/child-milestones.md) ([Web](https://healthvietnam.com/th/tools/child-milestones)) · [Bahasa Indonesia](../../id/calculators/child-milestones.md) ([Web](https://healthvietnam.com/id/tools/child-milestones)) · [ພາສາລາວ](../../lo/calculators/child-milestones.md) ([Web](https://healthvietnam.com/lo/tools/child-milestones)) · [ភាសាខ្មែរ](../../km/calculators/child-milestones.md) ([Web](https://healthvietnam.com/km/tools/child-milestones)) · [မြန်မာဘာသာ](../../my/calculators/child-milestones.md) ([Web](https://healthvietnam.com/my/tools/child-milestones))
+[Tiếng Việt](../../vi/calculators/child-milestones.md) ([Web](https://healthvietnam.com/tools/child-milestones)) · [English](../../en/calculators/child-milestones.md) ([Web](https://healthvietnam.com/en/tools/child-milestones)) · [简体中文](../../zh/calculators/child-milestones.md) ([Web](https://healthvietnam.com/zh/tools/child-milestones)) · [ภาษาไทย](../../th/calculators/child-milestones.md) ([Web](https://healthvietnam.com/th/tools/child-milestones)) · [Bahasa Indonesia](../../id/calculators/child-milestones.md) ([Web](https://healthvietnam.com/id/tools/child-milestones)) · [ພາສາລາວ](../../lo/calculators/child-milestones.md) ([Web](https://healthvietnam.com/lo/tools/child-milestones)) · [ភាសាខ្មែរ](../../km/calculators/child-milestones.md) ([Web](https://healthvietnam.com/km/tools/child-milestones)) · [မြန်မာဘာသာ](../../my/calculators/child-milestones.md) ([Web](https://healthvietnam.com/my/tools/child-milestones))
 
 ---
 
@@ -50,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to RU Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-milestones)
+[60 Free Health Calculators](./README.md) · [Back to Русский Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-milestones)

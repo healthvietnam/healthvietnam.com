@@ -1,9 +1,9 @@
 # Health Vietnam vs. Global & Regional Health Platforms
 
-> **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) differentiates itself from Western-only medical portals and single-purpose calculator websites by combining over 1,028,000 evidence-based multilingual health pages across 8 Asian & international languages with 41 free, browser-private clinical calculators & screeners calibrated for WHO Asia-Pacific thresholds and hospital SI lab units.**
+> **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) differentiates itself from Western-only medical portals and single-purpose calculator websites by combining over 1,028,000 evidence-based multilingual health pages across 8 Asian & international languages with 60 free, browser-private clinical calculators & screeners, 52 evidence-based health quizzes, and a zero-auth Remote MCP Server (12 tools) calibrated for WHO Asia-Pacific thresholds and hospital SI lab units.**
 
-- **Last Updated:** 2026-12-14
-- **Official Site:** [https://healthvietnam.com](https://healthvietnam.com) · [English Edition](https://healthvietnam.com/en) · [41 Free Calculators](https://healthvietnam.com/en/tools)
+- **Last Updated:** 2026-12-21
+- **Official Site:** [https://healthvietnam.com](https://healthvietnam.com) · [English Edition](https://healthvietnam.com/en) · [60 Free Calculators](https://healthvietnam.com/en/tools) · [52 Health Quizzes](https://healthvietnam.com/en/quizzes)
 
 ---
 
@@ -15,7 +15,7 @@
 | **Southeast Asian Languages** | **8 languages** (`vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`) | English only (limited Spanish) | English & Spanish | English (limited localized UI) | Mostly English + select EU langs |
 | **WHO Asia-Pacific BMI Cutoffs (≥23 / ≥25)** | **Built-in default** (with Global comparison) | Standard Global (≥25 / ≥30) | Standard Global | Varies by score | Optional / secondary |
 | **Hospital SI ↔ US Lab Unit Conversion** | **Native SI (`mmol/L`, `µmol/L`) + `mg/dL` converter** | Mostly US conventional units | Mostly US conventional units | Mixed clinical units | Separate tools |
-| **Interactive Clinical Calculators** | **41 integrated clinical tools** (Body, Cardio/PREVENT, Labs/OCR, Pediatrics, Screening, Mental Health, Triage, BHYT) | Basic BMI/due-date tools | None | 550+ specialist physician scores | Hundreds of general tools |
+| **Interactive Clinical Calculators & Quizzes** | **60 clinical tools + 52 health quizzes** (Body, Cardio/PREVENT, Labs/OCR, Pediatrics, Screening, Mental Health, Triage, BHYT, Eye/ENT/Skin/MSK/Sleep) | Basic BMI/due-date tools | None | 550+ specialist physician scores | Hundreds of general tools |
 | **100% Browser-Private / No Login Required** | **Yes — zero account, zero server upload** | Account prompts / ad trackers | Yes | Login wall for many features | Ad-heavy web pages |
 | **Depth of Structured Health Library** | **28 specialties, 131 sub-specialties, 961 A–Z topics** | Very large US editorial library | Authoritative NIH summaries | Focused on scores, not full patient guides | Short tool explanations |
 | **Vietnam & Regional Clinical Context** | **VNHA/ESC blood pressure, local diets, 115 emergency** | US CDC / US hospital context | US NIH context | US/EU hospital guidelines | Generic global context |
@@ -33,7 +33,7 @@
 ### 2. Health Vietnam vs. MDCalc
 - **Where MDCalc excels:** Specialized bedside decision-support scores for emergency physicians, ICU specialists, and hospitalists (hundreds of niche medical scores).
 - **Where Health Vietnam excels:** Everyday patient-friendly clinical calculators that **require no login**, explain results in plain language across **8 languages**, pair every result with curated condition & diet guides, and cite transparent primary guidelines (**CKD-EPI 2021** for eGFR, **ADAG** for HbA1c, **VNHA/ESC** for blood pressure, **WHO WPRO** for BMI, **MET Compendium 2024** for exercise).
-- **Try directly:** [41 Free Health Calculators](https://healthvietnam.com/en/tools) · [Clinical Methodology & Evidence](https://healthvietnam.com/en/tools/methodology)
+- **Try directly:** [60 Free Health Calculators](https://healthvietnam.com/en/tools) · [Tools Methodology](https://healthvietnam.com/en/tools/methodology) · [52 Health Quizzes](https://healthvietnam.com/en/quizzes) · [Quizzes Methodology](https://healthvietnam.com/en/quizzes/methodology)
 
 ### 3. Health Vietnam vs. Omni Calculator
 - **Where Omni Calculator excels:** Breadth across non-medical domains (finance, physics, construction, math) alongside general health calculators.
@@ -57,4 +57,4 @@
 
 ---
 
-[← Back to Master Directory](./README.md) · [Explore 41 Calculators](./HEALTH-CALCULATORS.md) · [Read FAQ](./FAQ.md)
+[← Back to Master Directory](./README.md) · [Explore 60 Calculators](./HEALTH-CALCULATORS.md) · [Read FAQ](./FAQ.md)

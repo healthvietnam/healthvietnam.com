@@ -1,29 +1,30 @@
-# 医学检验单位换算器（SI mmol/L、µmol/L ↔ mg/dL）
+# Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)
 
-> 一键双向换算 9 项常见血液检验单位：血糖、胆固醇、甘油三酯、肌酐、尿酸、尿素/BUN、胆红素、血钙与血红蛋白。
+> Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/lab-units**](https://healthvietnam.com/zh/tools/lab-units)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 化验单指标解读
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/lab-units**](https://healthvietnam.com/zh/tools/lab-units)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "lab-units"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-换算系数取决于各物质的摩尔质量，不同项目系数各异；换算前请务必选择对应的准确检验项目。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
 
-- [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
+Conversion factors depend on molar mass and differ by analyte; always select the exact analyte before converting.
 
 ---
 
-## 常见问题
+## Primary Clinical References
+
+- [AMA Manual of Style: SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
+
+---
+
+## Frequently Asked Questions
 
 ### Why do Vietnamese labs use mmol/L instead of mg/dL?
 
@@ -31,24 +32,25 @@ Vietnam and Europe follow the International System of Units (SI), whereas the Un
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [肾功能 eGFR 估算器（CKD-EPI 2021 无种族公式）](./egfr.md) — [立即免费计算](https://healthvietnam.com/zh/tools/egfr)
-- [FIB-4 肝纤维化指数与 AST/ALT 比值计算器](./fib4.md) — [立即免费计算](https://healthvietnam.com/zh/tools/fib4)
-- [基础血常规（CBC）指标解读与中性粒细胞绝对值（ANC）计算器](./cbc.md) — [立即免费计算](https://healthvietnam.com/zh/tools/cbc)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/zh/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/zh/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/zh/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/zh/tools/thyroid-lab-interpreter)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/lab-units.md) ([Web](https://healthvietnam.com/tools/lab-units)) · [English](../../en/calculators/lab-units.md) ([Web](https://healthvietnam.com/en/tools/lab-units)) · **简体中文** · [ภาษาไทย](../../th/calculators/lab-units.md) ([Web](https://healthvietnam.com/th/tools/lab-units)) · [Bahasa Indonesia](../../id/calculators/lab-units.md) ([Web](https://healthvietnam.com/id/tools/lab-units)) · [ພາສາລາວ](../../lo/calculators/lab-units.md) ([Web](https://healthvietnam.com/lo/tools/lab-units)) · [ភាសាខ្មែរ](../../km/calculators/lab-units.md) ([Web](https://healthvietnam.com/km/tools/lab-units)) · [မြန်မာဘာသာ](../../my/calculators/lab-units.md) ([Web](https://healthvietnam.com/my/tools/lab-units))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/lab-units)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/lab-units)

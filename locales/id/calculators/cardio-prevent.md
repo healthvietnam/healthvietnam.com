@@ -1,30 +1,31 @@
-# Kalkulator Risiko Kardiovaskular 10 Tahun (AHA PREVENT™ 2024)
+# 10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)
 
-> Hitung risiko total penyakit kardiovaskular & ASCVD 10 tahun usia 30–79 dengan persamaan AHA PREVENT™ 2024 bebas ras, eGFR, dan stadium CKM.
+> Estimate 10-year Total CVD and ASCVD risk for adults 30–79 using the race-free AHA PREVENT™ 2024 base equations, incorporating eGFR and CKM syndrome staging.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/cardio-prevent**](https://healthvietnam.com/id/tools/cardio-prevent)
-- **Tinjauan medis terakhir:** 2026-12-14 · **Versi rumus:** `v3.0.0-aha-prevent-2024` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Jantung & Metabolisme
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/cardio-prevent**](https://healthvietnam.com/id/tools/cardio-prevent)
+- **Last medical review:** 2026-12-14 · **Formula version:** `3.0.0-aha-prevent-2024` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cardio-prevent"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Primary prevention only for adults 30–79 without prior MI, stroke, or heart failure. Derived in US cohorts (~6.6M adults); not validated in Vietnamese/East Asian populations, so absolute risk may be over- or under-estimated — always confirm statin/BP decisions with a clinician.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
+
+Primary prevention only for adults 30–79 without prior MI, stroke, or heart failure. Derived in US cohorts (~6.6M adults); not validated in Vietnamese/East Asian populations, so absolute risk may be over- or under-estimated; always confirm statin/BP decisions with a clinician.
+
+---
+
+## Primary Clinical References
 
 - [AHA PREVENT™ 2024 Equations (Khan et al., Circulation 2024)](https://pubmed.ncbi.nlm.nih.gov/37947085/)
 - [AHA Presidential Advisory on CKM Health (Ndumele et al., Circulation 2023)](https://pubmed.ncbi.nlm.nih.gov/37807924/)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### How does AHA PREVENT™ 2024 differ from Framingham or 2013 PCE?
 
@@ -32,25 +33,25 @@ PREVENT 2024 removes race coefficients, starts at age 30 (instead of 40), integr
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Konverter HbA1c ↔ Glukosa Darah Rata-Rata (eAG)](./hba1c.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/hba1c)
-- [Analisis Panel Lipid (Non-HDL, Rasio TC/HDL & LDL Friedewald)](./lipid.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/lipid)
-- [Kalkulator Kategori Tekanan Darah, MAP & Tekanan Nadi](./blood-pressure.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/blood-pressure)
-- [Kalkulator Resistensi Insulin (HOMA-IR & Indeks TyG)](./homa-ir.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/homa-ir)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/id/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/id/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/id/tools/blood-pressure)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/id/tools/homa-ir)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/tools/cardio-prevent)) · [English](../../en/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/en/tools/cardio-prevent)) · [简体中文](../../zh/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/zh/tools/cardio-prevent)) · [ภาษาไทย](../../th/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/th/tools/cardio-prevent)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/lo/tools/cardio-prevent)) · [ភាសាខ្មែរ](../../km/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/km/tools/cardio-prevent)) · [မြန်မာဘာသာ](../../my/calculators/cardio-prevent.md) ([Web](https://healthvietnam.com/my/tools/cardio-prevent))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/cardio-prevent)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/cardio-prevent)

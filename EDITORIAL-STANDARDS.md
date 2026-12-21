@@ -3,10 +3,10 @@
 > **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) publishes consumer health education, condition guides, nutrition references, and interactive clinical calculators grounded in peer-reviewed guidelines from WHO, AHA/ESC, ADA, KDIGO, ACOG, ISSN, and national health authorities across 8 languages.**
 
 - **About & Editorial Process:** [English](https://healthvietnam.com/en/pages/about) · [Tiếng Việt](https://healthvietnam.com/pages/about)
-- **Medical Expert Board:** [English](https://healthvietnam.com/en/pages/medical-expert-board) · [Tiếng Việt](https://healthvietnam.com/pages/medical-expert-board)
-- **Calculator Clinical Methodology:** [English](https://healthvietnam.com/en/tools/methodology) · [Tiếng Việt](https://healthvietnam.com/tools/methodology)
+- **Tools Clinical Methodology (60 Tools):** [English](https://healthvietnam.com/en/tools/methodology) · [Tiếng Việt](https://healthvietnam.com/tools/methodology)
+- **Quizzes Clinical Methodology (52 Quizzes):** [English](https://healthvietnam.com/en/quizzes/methodology) · [Tiếng Việt](https://healthvietnam.com/quizzes/methodology)
 - **Editorial Contact:** `editorial@healthvietnam.com`
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2026-12-21
 
 ---
 
@@ -16,7 +16,7 @@
 2. **Regional & Asia-Pacific Relevance:** Health content is explicitly adapted for Vietnam and Southeast Asia — including **WHO Asia-Pacific BMI & waist cutoffs**, **SI laboratory unit conversions** (`mmol/L`, `µmol/L`, `g/L`), local nutritional context, and emergency guidance.
 3. **Clear Red-Flag & Limitation Disclosures:** High-risk topics (cardiac emergencies, severe hypertension ≥ 180/120 mmHg, stroke signs, pediatric red flags, pregnancy complications) highlight warning signs requiring urgent in-person care. Every clinical calculator explicitly declares who the formula does *not* apply to.
 4. **Multilingual Consistency Across 8 Languages:** Translations across `vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, and `my` preserve consistent medical meaning and link via canonical localized URLs.
-5. **Reader Privacy First:** All 16 interactive calculators execute 100% inside the reader's browser without requiring account signup or sending personal health measurements to external servers.
+5. **Reader Privacy First:** All 60 interactive clinical tools and 52 evidence-based health quizzes execute 100% inside the reader's browser without requiring account signup or sending personal health measurements to external servers.
 
 ---
 

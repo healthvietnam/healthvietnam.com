@@ -1,30 +1,31 @@
-# ເຄື່ອງປະເມີນອັດຕາສ່ວນແອວຕໍ່ລວງສູງ (WHtR) ແລະ ໄຂມັນໃນຮ່າງກາຍ
+# Waist-to-Height Ratio (WHtR) & Body Fat Estimator
 
-> ປະເມີນໄຂມັນໜ້າທ້ອງດ້ວຍອັດຕາສ່ວນແອວຕໍ່ລວງສູງ (WHtR), ເກນຮອບແອວ WHO ອາຊີ ແລະ ສູດປະເມີນໄຂມັນ US Navy.
+> Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/waist-body-fat**](https://healthvietnam.com/lo/tools/waist-body-fat)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-11-25 · **ເວີຊັນສູດ:** `v1.1.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຮ່າງກາຍ ແລະ ໂພຊະນາການ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/waist-body-fat**](https://healthvietnam.com/lo/tools/waist-body-fat)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "waist-body-fat"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-ບໍ່ໃຊ້ໃນໄລຍະຖືພາ. ເປີເຊັນໄຂມັນຮ່າງກາຍ US Navy ເປັນການປະເມີນຈາກການວັດແທກຮ່າງກາຍ (±3–4% ທຽບກັບ DEXA).
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
+
+Not applicable during pregnancy or for individuals with ascites. US Navy body fat % is an anthropometric estimate (±3–4% vs DEXA).
+
+---
+
+## Primary Clinical References
 
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### What are the Asian waist circumference cutoffs?
 
@@ -32,24 +33,25 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ BMI, BMR ແລະ TDEE (ມາດຕະຖານ WHO ອາຊີ-ປາຊີຟິກ)](./bmi.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/bmi)
-- [ເຄື່ອງຄິດໄລ່ຄວາມຕ້ອງການໂປຣຕີນ ແລະ ຮັກສາກ້າມຊີ້ນ (GLP-1 & ອອກກຳລັງກາຍ)](./protein.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/protein)
-- [ເຄື່ອງຄິດໄລ່ສານອາຫານ Macro ແລະ ໄຍອາຫານປະຈຳວັນ](./macro.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/lo/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/lo/tools/protein)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/lo/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/lo/tools/supplement-dosage-ul)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/tools/waist-body-fat)) · [English](../../en/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/en/tools/waist-body-fat)) · [简体中文](../../zh/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/zh/tools/waist-body-fat)) · [ภาษาไทย](../../th/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/th/tools/waist-body-fat)) · [Bahasa Indonesia](../../id/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/id/tools/waist-body-fat)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/km/tools/waist-body-fat)) · [မြန်မာဘာသာ](../../my/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/my/tools/waist-body-fat))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/waist-body-fat)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/waist-body-fat)

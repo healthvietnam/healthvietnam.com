@@ -1,30 +1,31 @@
-# Kalkulator Kalori Olahraga (MET) & 5 Zona Detak Jantung
+# Exercise Calories Burned (MET) & Heart Rate Zones
 
-> Perkirakan kalori terbakar memakai nilai MET Compendium 2024 ditambah 5 zona detak jantung target (Karvonen / Tanaka).
+> Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka).
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/exercise-calories**](https://healthvietnam.com/id/tools/exercise-calories)
-- **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Gaya Hidup, Kebugaran & Kehamilan
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/exercise-calories**](https://healthvietnam.com/id/tools/exercise-calories)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "exercise-calories"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Angka merupakan estimasi populasi. Obat beta-blocker dan penyakit jantung memengaruhi respons detak jantung — konsultasikan zona latihan yang aman dengan dokter.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
+
+Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response; consult your physician for safe training zones.
+
+---
+
+## Primary Clinical References
 
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### Which heart rate zone is best for fat burning and endurance?
 
@@ -32,24 +33,25 @@ Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower i
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Perencana Hidrasi Harian & Siklus Tidur 90 Menit](./sleep.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/sleep)
-- [Kalkulator Hari Perkiraan Lahir (HPL) & Usia Kehamilan](./due-date.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/due-date)
-- [Kalkulator Ovulasi & Masa Subur](./ovulation.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/id/tools/sleep)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/id/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/id/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/id/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/tools/exercise-calories)) · [English](../../en/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/en/tools/exercise-calories)) · [简体中文](../../zh/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/zh/tools/exercise-calories)) · [ภาษาไทย](../../th/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/th/tools/exercise-calories)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/lo/tools/exercise-calories)) · [ភាសាខ្មែរ](../../km/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/km/tools/exercise-calories)) · [မြန်မာဘာသာ](../../my/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/my/tools/exercise-calories))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/exercise-calories)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/exercise-calories)

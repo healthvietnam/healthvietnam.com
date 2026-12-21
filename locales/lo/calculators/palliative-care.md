@@ -1,57 +1,57 @@
-# ການປະເມີນຄວາມຕ້ອງການການດູແລປະຄັບປະຄອງ ແລະ ອາການ (CAPC + ESAS-r)
+# Palliative Care Needs & Symptom Burden (CAPC + ESAS-r)
 
-> ປະເມີນຄວາມຕ້ອງການການດູແລແບບປະຄັບປະຄອງດ້ວຍ CAPC ແລະ ຄະແນນອາການ ESAS-r (0–10).
+> Evaluate serious illness burden using CAPC criteria and 0–10 ESAS-r symptom ratings to determine when palliative care co-management can help.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/palliative-care**](https://healthvietnam.com/lo/tools/palliative-care)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຄັດກອງຄວາມສ່ຽງພະຍາດ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/palliative-care**](https://healthvietnam.com/lo/tools/palliative-care)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "palliative-care"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Appropriate alongside curative treatment at any stage. Severe uncontrolled pain or dyspnea warrants urgent clinician contact.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
-- [CAPC — Get Palliative Care](https://getpalliativecare.org/rightforyou/)
+- [CAPC: Get Palliative Care](https://getpalliativecare.org/rightforyou/)
 - [Watanabe et al., 2011 (ESAS-r)](https://pubmed.ncbi.nlm.nih.gov/21227739/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Does palliative care mean giving up treatment?
 
-No — it runs alongside active curative treatment at any stage.
+No. It runs alongside active curative treatment at any stage.
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບທົດສອບຄວາມສ່ຽງເບົາຫວານປະເພດ 2 ແລະ ກ່ອນເບົາຫວານ (ອາຊີ-ປາຊີຟິກ)](./diabetes-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-risk)
-- [ແບບຄັດກອງຄວາມສ່ຽງພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ ແລະ ຕາຕະລາງ KDIGO 2024](./kidney-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/kidney-risk)
-- [ການປະເມີນຄວາມສ່ຽງ ແລະ ຄຳແນະນຳຄັດກອງມະເຮັງລຳໄສ້ໃຫຍ່ (APCS + NCI)](./colorectal-cancer-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
-- [ແບບຄັດກອງກຸ່ມອາການລຳໄສ້ແປປວນ (IBS) — ເກນ Rome IV ແລະ Bristol](./ibs-screening.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ibs-screening)
-- [ແບບຄັດກອງການໄດ້ຍິນ (HHIA-S / NIDCD) ແລະ ແຈ້ງເຕືອນຫູດັບ 72 ຊົ່ວໂມງ](./hearing-check.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/hearing-check)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/lo/tools/ibs-screening)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/palliative-care.md) ([Web](https://healthvietnam.com/tools/palliative-care)) · [English](../../en/calculators/palliative-care.md) ([Web](https://healthvietnam.com/en/tools/palliative-care)) · [简体中文](../../zh/calculators/palliative-care.md) ([Web](https://healthvietnam.com/zh/tools/palliative-care)) · [ภาษาไทย](../../th/calculators/palliative-care.md) ([Web](https://healthvietnam.com/th/tools/palliative-care)) · [Bahasa Indonesia](../../id/calculators/palliative-care.md) ([Web](https://healthvietnam.com/id/tools/palliative-care)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/palliative-care.md) ([Web](https://healthvietnam.com/km/tools/palliative-care)) · [မြန်မာဘာသာ](../../my/calculators/palliative-care.md) ([Web](https://healthvietnam.com/my/tools/palliative-care))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/palliative-care)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/palliative-care)

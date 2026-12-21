@@ -3,9 +3,10 @@
 > Private 21-item PQ-B screening with conditional distress scoring (0–105) and transparent clinical (≥6) and public (≥24) cutoffs.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/psychosis-screening**](https://healthvietnam.com/en/tools/psychosis-screening)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Mental & Behavioral Health
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "psychosis-screening"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -20,7 +21,7 @@ Not diagnostic; excludes substance- or delirium-induced episodes. Runs 100% priv
 ## Primary Clinical References
 
 - [Loewy et al., Schizophr Res 2011 (PQ-B)](https://pubmed.ncbi.nlm.nih.gov/21571506/)
-- [Mental Health America — Psychosis Test](https://screening.mhanational.org/screening-tools/psychosis/)
+- [Mental Health America: Psychosis Test](https://screening.mhanational.org/screening-tools/psychosis/)
 
 ---
 
@@ -28,7 +29,7 @@ Not diagnostic; excludes substance- or delirium-induced episodes. Runs 100% priv
 
 ### Does a high PQ-B score diagnose psychosis?
 
-No — severe sleep loss, trauma, anxiety, and depression can also elevate PQ-B scores.
+No. Severe sleep loss, trauma, anxiety, and depression can also elevate PQ-B scores.
 
 ---
 
@@ -38,7 +39,6 @@ No — severe sleep loss, trauma, anxiety, and depression can also elevate PQ-B 
 - [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) — [Open free calculator](https://healthvietnam.com/en/tools/alcohol-suite)
 - [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/en/tools/nicotine-quit)
 - [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/en/tools/substance-addiction)
-- [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./teen-self-esteem.md) — [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem)
 
 ---
 
@@ -54,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening)

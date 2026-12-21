@@ -1,57 +1,57 @@
-# 舒缓医疗需求与症状负荷评估（CAPC + ESAS-r）
+# Palliative Care Needs & Symptom Burden (CAPC + ESAS-r)
 
-> 结合 CAPC 框架与 ESAS-r 症状负荷评分，评估重病患者及其照护者引入舒缓医疗的时机。
+> Evaluate serious illness burden using CAPC criteria and 0–10 ESAS-r symptom ratings to determine when palliative care co-management can help.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/palliative-care**](https://healthvietnam.com/zh/tools/palliative-care)
-- **最近医学审校:** 2026-12-14 · **公式版本:** `v2.0.0` · **最后更新:** 2026-12-14
-- **Category:** 临床疾病风险筛查
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/palliative-care**](https://healthvietnam.com/zh/tools/palliative-care)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "palliative-care"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 适用范围与临床局限
+## Clinical Scope & Limitations
 
 Appropriate alongside curative treatment at any stage. Severe uncontrolled pain or dyspnea warrants urgent clinician contact.
 
 ---
 
-## 主要临床参考文献
+## Primary Clinical References
 
-- [CAPC — Get Palliative Care](https://getpalliativecare.org/rightforyou/)
+- [CAPC: Get Palliative Care](https://getpalliativecare.org/rightforyou/)
 - [Watanabe et al., 2011 (ESAS-r)](https://pubmed.ncbi.nlm.nih.gov/21227739/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Does palliative care mean giving up treatment?
 
-No — it runs alongside active curative treatment at any stage.
+No. It runs alongside active curative treatment at any stage.
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [2 型糖尿病与糖尿病前期风险测试（亚太标准）](./diabetes-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/diabetes-risk)
-- [慢性肾脏病风险筛查与 KDIGO 2024 风险矩阵](./kidney-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/kidney-risk)
-- [结直肠癌风险评估与筛查指南（APCS 亚太评分 + NCI）](./colorectal-cancer-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/colorectal-cancer-risk)
-- [肠易激综合征（IBS）筛查器——罗马 IV 标准与布里斯托分型](./ibs-screening.md) — [立即免费计算](https://healthvietnam.com/zh/tools/ibs-screening)
-- [听力自测筛查（HHIA-S / NIDCD）与 72 小时突发性耳聋警示](./hearing-check.md) — [立即免费计算](https://healthvietnam.com/zh/tools/hearing-check)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/zh/tools/ibs-screening)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/palliative-care.md) ([Web](https://healthvietnam.com/tools/palliative-care)) · [English](../../en/calculators/palliative-care.md) ([Web](https://healthvietnam.com/en/tools/palliative-care)) · **简体中文** · [ภาษาไทย](../../th/calculators/palliative-care.md) ([Web](https://healthvietnam.com/th/tools/palliative-care)) · [Bahasa Indonesia](../../id/calculators/palliative-care.md) ([Web](https://healthvietnam.com/id/tools/palliative-care)) · [ພາສາລາວ](../../lo/calculators/palliative-care.md) ([Web](https://healthvietnam.com/lo/tools/palliative-care)) · [ភាសាខ្មែរ](../../km/calculators/palliative-care.md) ([Web](https://healthvietnam.com/km/tools/palliative-care)) · [မြန်မာဘာသာ](../../my/calculators/palliative-care.md) ([Web](https://healthvietnam.com/my/tools/palliative-care))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/palliative-care)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/palliative-care)

@@ -3,9 +3,10 @@
 > Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/waist-body-fat**](https://healthvietnam.com/en/tools/waist-body-fat)
-- **Last medical review:** 2026-11-25 · **Formula version:** `v1.1.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
 - **Category:** Body & Nutrition
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "waist-body-fat"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -13,7 +14,7 @@
 
 ## Clinical Scope & Limitations
 
-Not applicable during pregnancy. US Navy body fat % is an anthropometric estimate (±3–4% vs DEXA).
+Not applicable during pregnancy or for individuals with ascites. US Navy body fat % is an anthropometric estimate (±3–4% vs DEXA).
 
 ---
 
@@ -37,6 +38,7 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 - [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
 - [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
 - [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
@@ -52,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)

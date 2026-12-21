@@ -2,7 +2,7 @@
 
 > Evidence-based nutrition guidance across 8 languages covering weight management, therapeutic meal plans (diabetes, DASH, gut health), macronutrient planning, GLP-1 muscle-retention protein targets, vitamins, minerals, omega-3, probiotics, and herbal interaction safety.
 
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2026-12-21
 - **Official Portal:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [Tiếng Việt](https://healthvietnam.com/)
 
 ---
@@ -40,4 +40,4 @@
 
 ---
 
-[← Back to Master Directory](../README.md) · [All 16 Calculators](../HEALTH-CALCULATORS.md) · [Comparisons](../COMPARISONS.md)
+[← Back to Master Directory](../README.md) · [All 60 Calculators](../HEALTH-CALCULATORS.md) · [52 Health Quizzes](https://healthvietnam.com/en/quizzes) · [Comparisons](../COMPARISONS.md)

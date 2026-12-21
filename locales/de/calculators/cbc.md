@@ -1,45 +1,56 @@
-# Kleines Blutbild (CBC) & Neutrophilenzahl (ANC)
+# Basic CBC Marker Interpreter & ANC Calculator
 
-> Übersichtliche Einordnung der Blutbildwerte mit Vorrang Ihres Labor-Referenzbereichs sowie ANC-Berechnung.
+> Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC).
 
-- **Online berechnen:** [**https://healthvietnam.com/en/tools/cbc**](https://healthvietnam.com/en/tools/cbc)
-- **Letzte med. Prüfung:** 2026-11-25 · **Formelversion:** `v1.1.0` · **Zuletzt aktualisiert:** 2026-12-14
-- **Klinische Methodik & Formeln:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/cbc**](https://healthvietnam.com/en/tools/cbc)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cbc"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100 % lokal im Browser berechnet — kein Login erforderlich und keine Übertragung persönlicher Messwerte an Server.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Anwendungsbereich & Medizinische Grenzen
+## Clinical Scope & Limitations
 
 Reference ranges vary by laboratory, age, sex, and pregnancy. Always prioritize your lab report's range and review results as a full panel with your doctor.
 
 ---
 
-## Primäre Klinische Leitlinien & Quellen
+## Primary Clinical References
 
-- [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
-
----
-
-## Passende kostenlose klinische Rechner
-
-- [Laborwert-Einheitenrechner (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/lab-units)
-- [Nierenfunktion eGFR-Rechner (CKD-EPI 2021)](./egfr.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/egfr)
-- [Leberfibrose-Index FIB-4 & AST/ALT-Quotient](./fib4.md) — [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/fib4)
+- [MedlinePlus / NIH: Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
 
 ---
 
-## In anderen Sprachen lesen (15)
+## Frequently Asked Questions
 
-[Tiếng Việt](../../vi/calculators/cbc.md) · [English](../../en/calculators/cbc.md) · [简体中文](../../zh/calculators/cbc.md) · [ភាសាខ្មែរ](../../km/calculators/cbc.md) · [ພາສາລາວ](../../lo/calculators/cbc.md) · [မြန်မာဘာသာ](../../my/calculators/cbc.md) · [ภาษาไทย](../../th/calculators/cbc.md) · [Bahasa Indonesia](../../id/calculators/cbc.md) · [Русский](../../ru/calculators/cbc.md) · [Português](../../pt/calculators/cbc.md) · [Français](../../fr/calculators/cbc.md) · **Deutsch** · [日本語](../../ja/calculators/cbc.md) · [한국어](../../ko/calculators/cbc.md) · [हिन्दी](../../hi/calculators/cbc.md)
+### Why can I enter my own lab's reference range?
 
----
-
-## Medizinischer Haftungsausschluss
-
-Alle Inhalte dieses Verzeichnisses und auf HealthVietnam.com dienen ausschließlich der allgemeinen Gesundheitsbildung und ersetzen keine ärztliche Beratung, Diagnose oder Behandlung. Wenden Sie sich bei Notfällen sofort an den Notdienst.
+Different analyzers and reagents have slightly different reference intervals; entering your lab's printed range ensures accurate comparison.
 
 ---
 
-[← 41 Kostenlose Klinische Rechner](./README.md) · [Zurück zum deutschen Verzeichnis](../README.md) · [Rechner kostenlos öffnen →](https://healthvietnam.com/en/tools/cbc)
+## Related Free Clinical Calculators
+
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
+
+---
+
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/cbc.md) ([Web](https://healthvietnam.com/tools/cbc)) · [English](../../en/calculators/cbc.md) ([Web](https://healthvietnam.com/en/tools/cbc)) · [简体中文](../../zh/calculators/cbc.md) ([Web](https://healthvietnam.com/zh/tools/cbc)) · [ภาษาไทย](../../th/calculators/cbc.md) ([Web](https://healthvietnam.com/th/tools/cbc)) · [Bahasa Indonesia](../../id/calculators/cbc.md) ([Web](https://healthvietnam.com/id/tools/cbc)) · [ພາສາລາວ](../../lo/calculators/cbc.md) ([Web](https://healthvietnam.com/lo/tools/cbc)) · [ភាសាខ្មែរ](../../km/calculators/cbc.md) ([Web](https://healthvietnam.com/km/tools/cbc)) · [မြန်မာဘာသာ](../../my/calculators/cbc.md) ([Web](https://healthvietnam.com/my/tools/cbc))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Deutsch Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cbc)

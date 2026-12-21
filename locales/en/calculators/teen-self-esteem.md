@@ -3,9 +3,10 @@
 > Validated 10-item Rosenberg Self-Esteem Scale (0–30 with exact reverse scoring) for teens and young adults, 100% browser-private.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/teen-self-esteem**](https://healthvietnam.com/en/tools/teen-self-esteem)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Mental & Behavioral Health
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "teen-self-esteem"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -38,7 +39,6 @@ Reflects current self-worth perceptions, not a clinical psychiatric diagnosis.
 - [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) — [Open free calculator](https://healthvietnam.com/en/tools/alcohol-suite)
 - [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/en/tools/nicotine-quit)
 - [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening)
-- [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/en/tools/substance-addiction)
 
 ---
 
@@ -54,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem)

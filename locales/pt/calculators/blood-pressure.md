@@ -1,45 +1,57 @@
-# Classificação de Pressão Arterial, PAM e Pressão de Pulso
+# Blood Pressure Category, MAP & Pulse Pressure Calculator
 
-> Classifica leituras de PA segundo diretrizes ESC/AHA/VNHA e calcula pressão arterial média (PAM).
+> Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis.
 
-- **Calcular Online:** [**https://healthvietnam.com/en/tools/blood-pressure**](https://healthvietnam.com/en/tools/blood-pressure)
-- **Última revisão médica:** 2026-11-25 · **Versão da fórmula:** `v1.1.0` · **Última atualização:** 2026-12-14
-- **Metodologia Clínica e Fórmulas:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/blood-pressure**](https://healthvietnam.com/en/tools/blood-pressure)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "blood-pressure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% processado no seu navegador — sem login e sem envio de medições pessoais para servidores externos.
-
----
-
-## Escopo Clínico e Limitações
-
-Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referências Clínicas Primárias
+## Clinical Scope & Limitations
+
+Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care. Note: in pregnancy/postpartum, BP ≥ 160/110 mmHg is severe-range hypertension requiring urgent obstetric evaluation.
+
+---
+
+## Primary Clinical References
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
+- [2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (HBPM)](https://pubmed.ncbi.nlm.nih.gov/39210715/)
 
 ---
 
-## Calculadoras Clínicas Relacionadas
+## Frequently Asked Questions
 
-- [Conversor HbA1c ↔ Glicemia Média (eAG)](./hba1c.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/hba1c)
-- [Analisador de Perfil Lipídico (Não-HDL, CT/HDL e LDL)](./lipid.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/lipid)
-- [Calculadora de Resistência à Insulina (HOMA-IR e TyG)](./homa-ir.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/homa-ir)
+### Why does VNHA/ESC use 140/90 vs ACC/AHA 130/80?
 
----
-
-## Ler em outros idiomas (15)
-
-[Tiếng Việt](../../vi/calculators/blood-pressure.md) · [English](../../en/calculators/blood-pressure.md) · [简体中文](../../zh/calculators/blood-pressure.md) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) · [မြန်မာဘာသာ](../../my/calculators/blood-pressure.md) · [ภาษาไทย](../../th/calculators/blood-pressure.md) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) · [Русский](../../ru/calculators/blood-pressure.md) · **Português** · [Français](../../fr/calculators/blood-pressure.md) · [Deutsch](../../de/calculators/blood-pressure.md) · [日本語](../../ja/calculators/blood-pressure.md) · [한국어](../../ko/calculators/blood-pressure.md) · [हिन्दी](../../hi/calculators/blood-pressure.md)
+VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and classify 130–139/85–89 as High-Normal requiring lifestyle action.
 
 ---
 
-## Aviso Médico
+## Related Free Clinical Calculators
 
-As informações neste diretório e no HealthVietnam.com têm finalidade estritamente educacional e não substituem consulta, diagnóstico ou tratamento médico profissional. Em caso de emergência, procure atendimento imediato.
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/en/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
-[← 41 Calculadoras Clínicas Gratuitas](./README.md) · [Voltar ao Diretório em Português](../README.md) · [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/blood-pressure)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/tools/blood-pressure)) · [English](../../en/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/en/tools/blood-pressure)) · [简体中文](../../zh/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/zh/tools/blood-pressure)) · [ภาษาไทย](../../th/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/th/tools/blood-pressure)) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/id/tools/blood-pressure)) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/lo/tools/blood-pressure)) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/km/tools/blood-pressure)) · [မြန်မာဘာသာ](../../my/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/my/tools/blood-pressure))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Português Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)

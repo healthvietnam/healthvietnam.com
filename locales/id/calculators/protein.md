@@ -1,29 +1,30 @@
-# Kalkulator Kebutuhan Protein & Massa Otot (GLP-1 & Kebugaran)
+# Protein & Muscle Retention Calculator (GLP-1 & Fitness)
 
-> Perkirakan target protein harian dan per makan untuk menjaga massa otot selama terapi GLP-1, penurunan berat badan, atau latihan beban.
+> Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/protein**](https://healthvietnam.com/id/tools/protein)
-- **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Tubuh & Nutrisi
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/protein**](https://healthvietnam.com/id/tools/protein)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "protein"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Penderita penyakit ginjal kronis (PGK/CKD) harus berkonsultasi dengan dokter sebelum meningkatkan asupan protein harian.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
+
+Individuals with chronic kidney disease (CKD) should consult a physician before increasing daily protein intake.
+
+---
+
+## Primary Clinical References
 
 - [ISSN Position Stand: Protein and Exercise (2017)](https://pubmed.ncbi.nlm.nih.gov/28642676/)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### Why split protein across 3–4 meals?
 
@@ -31,24 +32,25 @@ Hitting ~25–35g of protein per meal supports muscle protein synthesis and is e
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Kalkulator BMI, BMR & TDEE (Skala WHO Asia-Pasifik)](./bmi.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bmi)
-- [Kalkulator Rasio Lingkar Pinggang-Tinggi (WHtR) & Lemak Tubuh](./waist-body-fat.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/waist-body-fat)
-- [Kalkulator Makronutrisi & Serat Harian](./macro.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/id/tools/bmi)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/id/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/id/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/id/tools/supplement-dosage-ul)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/protein.md) ([Web](https://healthvietnam.com/tools/protein)) · [English](../../en/calculators/protein.md) ([Web](https://healthvietnam.com/en/tools/protein)) · [简体中文](../../zh/calculators/protein.md) ([Web](https://healthvietnam.com/zh/tools/protein)) · [ภาษาไทย](../../th/calculators/protein.md) ([Web](https://healthvietnam.com/th/tools/protein)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/protein.md) ([Web](https://healthvietnam.com/lo/tools/protein)) · [ភាសាខ្មែរ](../../km/calculators/protein.md) ([Web](https://healthvietnam.com/km/tools/protein)) · [မြန်မာဘာသာ](../../my/calculators/protein.md) ([Web](https://healthvietnam.com/my/tools/protein))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/protein)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/protein)

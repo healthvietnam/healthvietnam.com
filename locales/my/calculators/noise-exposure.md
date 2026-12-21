@@ -1,30 +1,31 @@
-# တိုက်ရိုက်ဆူညံသံတိုင်းတာမှု (Web Audio) နှင့် NIOSH 3 dB ဘေးကင်းပမာဏ တွက်ချက်ကိရိယာ
+# Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator
 
-> NIOSH 3 dB စည်းမျဉ်းဖြင့် နေ့စဉ်ဆူညံသံပမာဏ (%) နှင့် ဘေးကင်းသောနားထောင်ချိန်ကို တွက်ချက်ပါ။
+> Calculate Daily Noise Dose % and 8-hour L_EX per NIOSH/WHO 3 dB exchange rules, plus an optional cross-platform live Web Audio microphone estimator.
 
-- **အွန်လိုင်းအသုံးပြုရန်:** [**https://healthvietnam.com/my/tools/noise-exposure**](https://healthvietnam.com/my/tools/noise-exposure)
-- **နောက်ဆုံးစိစစ်မှု:** 2026-12-14 · **ပုံသေနည်းဗားရှင်း:** `v2.0.0` · **နောက်ဆုံးအပ်ဒိတ်:** 2026-12-14
-- **Category:** ကျန်းမာရေး အထောက်အကူပြု ကိရိယာများ
-- **ဆေးပညာနည်းလမ်းနှင့် သက်သေအထောက်အထား:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/my/tools/noise-exposure**](https://healthvietnam.com/my/tools/noise-exposure)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "noise-exposure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ဘရောက်ဇာအတွင်း 100% အလုပ်လုပ်ပြီး အကောင့်မလိုပါ။
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## အသုံးပြုနိုင်သည့် နယ်ပယ်နှင့် ကန့်သတ်ချက်
+## Clinical Scope & Limitations
 
 Live browser microphone readings are approximate (±5–8 dB by hardware) and do not replace a calibrated IEC 61672 meter.
 
 ---
 
-## ဆေးပညာ ကိုးကားချက်များ
+## Primary Clinical References
 
 - [CDC / NIOSH Sound Level Meter & Noise Criteria](https://www.cdc.gov/niosh/noise/about/app.html)
 - [WHO Safe Listening Standards](https://www.who.int/activities/making-listening-safe)
 
 ---
 
-## မေးလေ့ရှိသော မေးခွန်းများ
+## Frequently Asked Questions
 
 ### What dBA level risks hearing damage?
 
@@ -32,25 +33,25 @@ Live browser microphone readings are approximate (±5–8 dB by hardware) and do
 
 ---
 
-## ဆက်စပ် ကျန်းမာရေးကိရိယာများ
+## Related Free Clinical Calculators
 
-- [ဗီယက်နမ် ကျန်းမာရေးအာမခံ (BHYT) အာမခံကြေးနှင့် ခံစားခွင့်တွက်ချက်ကိရိယာ](./bhyt-calculator.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/bhyt-calculator)
-- [နေ့စဉ်ကယ်လ်စီယမ်စားသုံးမှုနှင့် အရိုးကျန်းမာရေး တွက်ချက်ကိရိယာ (NIN / IOF)](./calcium-bone.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/calcium-bone)
-- [ဆီးချိုပန်းကန်စီစဉ်ကိရိယာနှင့် သကြားဓာတ်ဝန် (GI/GL) တွက်ချက်မှု](./diabetes-plate.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/diabetes-plate)
-- [ဆရာဝန်ထံမေးမြန်းရန် မေးခွန်းပြင်ဆင်ကိရိယာနှင့် ဆေးခန်းမှတ်တမ်း (AHRQ + NIA)](./doctor-visit-prep.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/doctor-visit-prep)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/my/tools/bhyt-calculator)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/my/tools/calcium-bone)
+- [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) — [Open free calculator](https://healthvietnam.com/my/tools/diabetes-plate)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/my/tools/doctor-visit-prep)
 
 ---
 
-## အခြားဘာသာစကားဖြင့် ဖတ်ရန်
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/tools/noise-exposure)) · [English](../../en/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/en/tools/noise-exposure)) · [简体中文](../../zh/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/zh/tools/noise-exposure)) · [ภาษาไทย](../../th/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/th/tools/noise-exposure)) · [Bahasa Indonesia](../../id/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/id/tools/noise-exposure)) · [ພາສາລາວ](../../lo/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/lo/tools/noise-exposure)) · [ភាសាខ្មែរ](../../km/calculators/noise-exposure.md) ([Web](https://healthvietnam.com/km/tools/noise-exposure)) · **မြန်မာဘာသာ**
 
 ---
 
-## ဆေးဘက်ဆိုင်ရာ ရှင်းလင်းချက်
+## Medical Disclaimer
 
-ဤအကြောင်းအရာသည် ဗဟုသုတနှင့် ပညာပေးရန်အတွက်သာဖြစ်ပြီး ဆရာဝန်၏ ဆေးဘက်ဆိုင်ရာအကြံဉာဏ်နှင့် ကုသမှုကို အစားမထိုးနိုင်ပါ။
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[အခမဲ့ ကျန်းမာရေးကိရိယာ 41 ခု](./README.md) · [မြန်မာဘာသာ စာရင်းသို့ ပြန်သွားရန်](../README.md) · [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/noise-exposure)
+[60 Free Health Calculators](./README.md) · [Back to မြန်မာဘာသာ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/my/tools/noise-exposure)

@@ -1,46 +1,58 @@
-# 지질검사 분석기 (Non-HDL·TC/HDL·Friedewald LDL)
+# Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)
 
-> 총콜레스테롤·HDL·중성지방(mg/dL & mmol/L)을 해석하고 Non-HDL과 LDL을 자동 계산합니다.
+> Interpret Total Cholesterol, HDL, Triglycerides, Non-HDL, TC/HDL ratio, and Sampson-NIH 2020 (TG ≤ 800 mg/dL) / Friedewald LDL in mmol/L or mg/dL.
 
-- **온라인 계산:** [**https://healthvietnam.com/en/tools/lipid**](https://healthvietnam.com/en/tools/lipid)
-- **최근 의학 검토일:** 2026-11-25 · **공식 버전:** `v1.1.0` · **최종 업데이트:** 2026-12-14
-- **임상 계산 공식 및 의학적 근거:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/lipid**](https://healthvietnam.com/en/tools/lipid)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "lipid"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 모든 계산은 브라우저에서 100% 로컬 실행됩니다. 회원가입이 필요 없으며 개인 건강 수치가 서버로 전송되지 않습니다.
-
----
-
-## 적용 범위 및 의학적 주의사항
-
-Friedewald LDL is invalid when triglycerides ≥ 400 mg/dL (4.52 mmol/L). LDL targets are much stricter for people with CVD or diabetes.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 주요 임상 가이드라인 및 참고문헌
+## Clinical Scope & Limitations
 
+Sampson-NIH 2020 LDL-C remains valid up to TG ≤ 800 mg/dL (9.04 mmol/L), whereas Friedewald locks out at ≥ 400 mg/dL; above 800 mg/dL use direct LDL or Non-HDL. LDL targets are much stricter for people with CVD or diabetes.
+
+---
+
+## Primary Clinical References
+
+- [Sampson et al., JAMA Cardiology 2020 (NIH LDL-C Equation)](https://pubmed.ncbi.nlm.nih.gov/32101255/)
 - [CDC Cholesterol Reference Ranges](https://www.cdc.gov/cholesterol/about/index.html)
-- [Cleveland Clinic — Non-HDL Cholesterol](https://my.clevelandclinic.org/health/articles/non-hdl-cholesterol)
+- [Cleveland Clinic: Non-HDL Cholesterol](https://my.clevelandclinic.org/health/articles/non-hdl-cholesterol)
 
 ---
 
-## 관련 무료 임상 계산기
+## Frequently Asked Questions
 
-- [당화혈색소(HbA1c) ↔ 평균혈당(eAG) 변환기](./hba1c.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/hba1c)
-- [혈압 분류·평균동맥압(MAP)·맥압 계산기](./blood-pressure.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/blood-pressure)
-- [인슐린 저항성 계산기 (HOMA-IR & TyG 지수)](./homa-ir.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/homa-ir)
+### What is Non-HDL cholesterol?
 
----
-
-## 다른 언어로 읽기 (15개 언어)
-
-[Tiếng Việt](../../vi/calculators/lipid.md) · [English](../../en/calculators/lipid.md) · [简体中文](../../zh/calculators/lipid.md) · [ភាសាខ្មែរ](../../km/calculators/lipid.md) · [ພາສາລາວ](../../lo/calculators/lipid.md) · [မြန်မာဘာသာ](../../my/calculators/lipid.md) · [ภาษาไทย](../../th/calculators/lipid.md) · [Bahasa Indonesia](../../id/calculators/lipid.md) · [Русский](../../ru/calculators/lipid.md) · [Português](../../pt/calculators/lipid.md) · [Français](../../fr/calculators/lipid.md) · [Deutsch](../../de/calculators/lipid.md) · [日本語](../../ja/calculators/lipid.md) · **한국어** · [हिन्दी](../../hi/calculators/lipid.md)
+Non-HDL = Total Cholesterol − HDL-C, capturing all atherogenic lipoprotein particles in a single calculated number.
 
 ---
 
-## 의학적 면책 조항
+## Related Free Clinical Calculators
 
-본 디렉토리 및 HealthVietnam.com의 정보는 건강 교육 및 정보 제공 목적이며 의사의 전문적인 진단이나 치료를 대체할 수 없습니다. 응급 상황에서는 즉시 119 또는 가까운 응급실을 이용하세요.
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/en/tools/hba1c)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
-[← 무료 임상 건강 계산기 41종](./README.md) · [한국어 디렉토리로 돌아가기](../README.md) · [무료 계산기 열기 →](https://healthvietnam.com/en/tools/lipid)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/lipid.md) ([Web](https://healthvietnam.com/tools/lipid)) · [English](../../en/calculators/lipid.md) ([Web](https://healthvietnam.com/en/tools/lipid)) · [简体中文](../../zh/calculators/lipid.md) ([Web](https://healthvietnam.com/zh/tools/lipid)) · [ภาษาไทย](../../th/calculators/lipid.md) ([Web](https://healthvietnam.com/th/tools/lipid)) · [Bahasa Indonesia](../../id/calculators/lipid.md) ([Web](https://healthvietnam.com/id/tools/lipid)) · [ພາສາລາວ](../../lo/calculators/lipid.md) ([Web](https://healthvietnam.com/lo/tools/lipid)) · [ភាសាខ្មែរ](../../km/calculators/lipid.md) ([Web](https://healthvietnam.com/km/tools/lipid)) · [မြန်မာဘာသာ](../../my/calculators/lipid.md) ([Web](https://healthvietnam.com/my/tools/lipid))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 한국어 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/lipid)

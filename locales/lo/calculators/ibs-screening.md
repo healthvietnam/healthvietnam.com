@@ -1,30 +1,31 @@
-# ແບບຄັດກອງກຸ່ມອາການລຳໄສ້ແປປວນ (IBS) — ເກນ Rome IV ແລະ Bristol
+# Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)
 
-> ປະເມີນກຸ່ມອາການລຳໄສ້ແປປວນຕາມເກນ Rome IV, ຊະນິດອາຈົມ Bristol ແລະ ສັນຍານອັນຕະລາຍ.
+> Screen IBS via Rome IV criteria, classify IBS-C/D/M/U by Bristol stool proportions, and flag 7 GI alarm features.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/ibs-screening**](https://healthvietnam.com/lo/tools/ibs-screening)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຄັດກອງຄວາມສ່ຽງພະຍາດ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/ibs-screening**](https://healthvietnam.com/lo/tools/ibs-screening)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "ibs-screening"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Alarm features (bleeding, weight loss, anemia, onset ≥45y) require diagnostic GI evaluation.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [Lacy et al., Am J Gastroenterol 2021 (ACG IBS Guideline)](https://pubmed.ncbi.nlm.nih.gov/33315591/)
 - [Rome IV Criteria](https://theromefoundation.org/rome-iv/rome-iv-criteria/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Does IBS cause colon cancer?
 
@@ -32,26 +33,25 @@ No, though alarm symptoms must always be ruled out.
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບທົດສອບຄວາມສ່ຽງເບົາຫວານປະເພດ 2 ແລະ ກ່ອນເບົາຫວານ (ອາຊີ-ປາຊີຟິກ)](./diabetes-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-risk)
-- [ແບບຄັດກອງຄວາມສ່ຽງພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ ແລະ ຕາຕະລາງ KDIGO 2024](./kidney-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/kidney-risk)
-- [ການປະເມີນຄວາມສ່ຽງ ແລະ ຄຳແນະນຳຄັດກອງມະເຮັງລຳໄສ້ໃຫຍ່ (APCS + NCI)](./colorectal-cancer-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
-- [ແບບຄັດກອງການໄດ້ຍິນ (HHIA-S / NIDCD) ແລະ ແຈ້ງເຕືອນຫູດັບ 72 ຊົ່ວໂມງ](./hearing-check.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/hearing-check)
-- [ແຜນທີ່ໄລຍະໝົດປະຈຳເດືອນ (STRAW+10) ແລະ ມາດຕາສ່ວນອາການ (MRS)](./menopause-map.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/menopause-map)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
+- [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/lo/tools/hearing-check)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/tools/ibs-screening)) · [English](../../en/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/en/tools/ibs-screening)) · [简体中文](../../zh/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/zh/tools/ibs-screening)) · [ภาษาไทย](../../th/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/th/tools/ibs-screening)) · [Bahasa Indonesia](../../id/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/id/tools/ibs-screening)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/km/tools/ibs-screening)) · [မြန်မာဘာသာ](../../my/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/my/tools/ibs-screening))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ibs-screening)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/ibs-screening)

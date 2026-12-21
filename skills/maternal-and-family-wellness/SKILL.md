@@ -1,33 +1,32 @@
 ---
 name: maternal-and-family-wellness
-description: Support pregnancy due-date & milestone tracking, blood pressure & MAP classification (VNHA/ESC), 90-minute sleep & hydration planning, and MET exercise heart-rate zones using Health Vietnam's verified calculators and 8-language guides.
+description: Support pregnancy due-date, GWG & preeclampsia screening, ovulation, pediatric fever dosing, Vietnam vaccine schedules, child BMI/milestones, VNHA/ESC 7-day HBPM blood pressure, senior FRAIL/STEADI fall prevention, sleep & MET exercise zones using Health Vietnam's 60 MCP calculators, 52 quiz methodologies, and 8-language guides.
 ---
 
-# Maternal, Cardiovascular, Sleep & Fitness Wellness Coach
+# Maternal, Pediatric, Cardiovascular & Family Wellness Coach
 
-Use this skill for everyday family & preventive health planning: pregnancy due dates and prenatal milestones, blood pressure monitoring, daily hydration and 90-minute sleep cycles, and safe exercise calorie / heart-rate zone planning across 8 languages.
+Use this skill for family and preventive health planning across life stages: pregnancy due dates and gestational weight/preeclampsia screening, ovulation, safe pediatric fever dosing, vaccination schedules, child growth/milestones, home blood pressure tracking, daily hydration/sleep cycles, senior fall/frailty screening, and safe exercise heart-rate zones across 8 languages.
 
 ## Supported Clinical Tools (`https://healthvietnam.com/mcp`)
 
-- `calculate_health_metric` with `tool: "due-date"` — Estimated due date, current gestational age (weeks + days), trimester, and key prenatal screening milestones (LMP, IVF transfer, or ultrasound).
-- `calculate_health_metric` with `tool: "blood-pressure"` — Blood pressure classification under **VNHA / ESC / AHA** guidelines, Mean Arterial Pressure (MAP), and pulse pressure.
-- `calculate_health_metric` with `tool: "sleep"` — Daily fluid target adjusted for weight/activity/climate and optimal bedtimes/wake times across 90-minute sleep cycles.
-- `calculate_health_metric` with `tool: "exercise-calories"` — Activity calorie burn using the **2024 Compendium of Physical Activities (MET)** plus 5 target heart-rate training zones (Karvonen / Tanaka).
-- Web-only interactive companion: [Ovulation & Fertile Window Calculator](https://healthvietnam.com/en/tools/ovulation) (6-day fertile window across 3 upcoming cycles).
+All tools execute deterministically via `calculate_health_metric` (call `get_clinical_methodology` first if unsure of inputs). Match the user's language prefix on public links (`/` for `vi`, `/<lang>/` for `en`, `zh`, `th`, `id`, `lo`, `km`, `my`):
+
+- **`due-date`** – Estimated due date, gestational age, trimester & prenatal milestones (LMP, IVF, ultrasound) · [Methodology](https://healthvietnam.com/en/tools/methodology/due-date)
+- **`pregnancy-weight-preeclampsia`** – IOM/WHO-APAC gestational weight gain & USPSTF/ACOG preeclampsia screening · [Methodology](https://healthvietnam.com/en/tools/methodology/pregnancy-weight-preeclampsia)
+- **`ovulation`** – 6-day fertile window across 3 cycles with cycle-history variability · [Methodology](https://healthvietnam.com/en/tools/methodology/ovulation)
+- **`pediatric-fever-dosing`** – Weight-based Paracetamol & Ibuprofen dosing with `< 3 months` & liver/kidney safety locks · [Methodology](https://healthvietnam.com/en/tools/methodology/pediatric-fever-dosing)
+- **`vn-vaccine-schedule`** – Vietnam EPI & optional vaccination schedule with pregnancy/immunocompromised live-vaccine contraindication checks · [Methodology](https://healthvietnam.com/en/tools/methodology/vn-vaccine-schedule)
+- **`child-bmi`** & **`child-milestones`** – WHO child growth Z-scores & developmental / M-CHAT-R screening · [Tools Methodology](https://healthvietnam.com/en/tools/methodology)
+- **`blood-pressure`** – VNHA / ESC / AHA blood pressure classification, 7-day HBPM averaging, MAP & hypotension/hypertensive crisis `115` alerts · [Methodology](https://healthvietnam.com/en/tools/methodology/blood-pressure)
+- **`senior-sarcf-frail-steadi`** & **`osteoporosis-osta-frax`** – Geriatric SARC-F, FRAIL, CDC STEADI fall risk & Asian OSTA bone screening · [Tools Methodology](https://healthvietnam.com/en/tools/methodology)
+- **`sleep`** & **`exercise-calories`** – 90-minute sleep cycles, climate-adjusted hydration, 2024 Compendium MET calories & heart-rate zones · [Tools Methodology](https://healthvietnam.com/en/tools/methodology)
+- **Companion Family Quizzes (`get_health_quiz_methodology`):** Use `audience: "pregnancy"`, `"pediatric"`, or `"older_adult"` to surface matching educational quizzes & methodology dossiers (`https://healthvietnam.com/en/quizzes/methodology`, or `https://healthvietnam.com/quizzes/methodology` for Vietnamese).
 
 ## Step-by-Step Workflow
 
-1. **Check schemas & compute with `calculate_health_metric`**
-   - Call `get_clinical_methodology` for the specific tool if needed to confirm exact input names and valid ranges.
-   - Execute `calculate_health_metric` with the user's `lang` (`vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`).
-
-2. **Enrich with curated guides via `search_medical_guides`**
-   - Pull 2–4 authoritative guides matching the user's stage or goal (e.g., trimester nutrition & warning signs, home blood pressure technique, sleep hygiene/CBT-I, safe cardio progression).
-
-3. **Apply strict clinical safety notes**
-   - **Blood Pressure:** Flag readings **≥ 180/120 mmHg** with chest pain, dyspnea, neurological deficits, or visual changes as a medical emergency requiring immediate care.
-   - **Pregnancy & Ovulation:** Note that per ACOG guidelines, first-trimester ultrasound (CRL) is the gold standard for pregnancy dating, and calendar ovulation estimation must never be used as sole contraception.
-   - **Hydration & Exercise:** Note that heart failure or advanced CKD patients on physician-prescribed fluid restriction must follow individualized medical limits, and beta-blockers/heart disease alter target heart-rate zones.
-
-4. **Always cite canonical URLs**
-   - Include the returned `canonicalUrl` and `methodologyUrl` on `https://healthvietnam.com` so the user can interactively explore adjustments in their browser with 100% privacy.
+1. **Screen urgent red flags first**
+   - Infants `< 3 months` with fever `>= 38.0°C` or hypothermia `< 36.0°C`, pregnancy preeclampsia warning signs (severe headache, visual changes, right upper quadrant pain, BP >= 160/110), or hypertensive emergency (`>= 180/120 mmHg` with symptoms) require immediate urgent medical care.
+2. **Compute deterministically via `calculate_health_metric`**
+   - Call `get_clinical_methodology` when verifying input ranges, then execute `calculate_health_metric` with the user's `lang`.
+3. **Enrich with curated guides & localized methodology links**
+   - Call `search_medical_guides` and cite canonical localized URLs on `https://healthvietnam.com` (never `.md` URLs).

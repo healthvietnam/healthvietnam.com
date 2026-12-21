@@ -1,45 +1,56 @@
-# Calculateur de Protéines et Masse Musculaire (GLP-1 & Sport)
+# Protein & Muscle Retention Calculator (GLP-1 & Fitness)
 
-> Estime l'apport quotidien et par repas en protéines (ISSN) pour préserver la masse maigre sous GLP-1, déficit calorique ou musculation.
+> Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training.
 
-- **Calculer en ligne:** [**https://healthvietnam.com/en/tools/protein**](https://healthvietnam.com/en/tools/protein)
-- **Dernière révision médicale:** 2026-11-25 · **Version de la formule:** `v1.1.0` · **Dernière mise à jour:** 2026-12-14
-- **Méthodologie Clinique et Formules:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/protein**](https://healthvietnam.com/en/tools/protein)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "protein"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100 % calculé localement dans votre navigateur — sans compte requis et sans envoi de données personnelles vers un serveur.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Champ d'Application et Limites Cliniques
+## Clinical Scope & Limitations
 
 Individuals with chronic kidney disease (CKD) should consult a physician before increasing daily protein intake.
 
 ---
 
-## Références Cliniques Primaires
+## Primary Clinical References
 
 - [ISSN Position Stand: Protein and Exercise (2017)](https://pubmed.ncbi.nlm.nih.gov/28642676/)
 
 ---
 
-## Calculateurs Cliniques Associés
+## Frequently Asked Questions
 
-- [Calculateur IMC, MB et TDEE (OMS Asie-Pacifique & Global)](./bmi.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/bmi)
-- [Rapport Taille/Taille (WHtR) et Masse Grasse](./waist-body-fat.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/waist-body-fat)
-- [Calculateur de Macronutriments et Fibres](./macro.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/macro)
+### Why split protein across 3–4 meals?
 
----
-
-## Lire dans d'autres langues (15)
-
-[Tiếng Việt](../../vi/calculators/protein.md) · [English](../../en/calculators/protein.md) · [简体中文](../../zh/calculators/protein.md) · [ភាសាខ្មែរ](../../km/calculators/protein.md) · [ພາສາລາວ](../../lo/calculators/protein.md) · [မြန်မာဘာသာ](../../my/calculators/protein.md) · [ภาษาไทย](../../th/calculators/protein.md) · [Bahasa Indonesia](../../id/calculators/protein.md) · [Русский](../../ru/calculators/protein.md) · [Português](../../pt/calculators/protein.md) · **Français** · [Deutsch](../../de/calculators/protein.md) · [日本語](../../ja/calculators/protein.md) · [한국어](../../ko/calculators/protein.md) · [हिन्दी](../../hi/calculators/protein.md)
+Hitting ~25–35g of protein per meal supports muscle protein synthesis and is easier to tolerate with smaller appetites.
 
 ---
 
-## Avertissement Médical
+## Related Free Clinical Calculators
 
-Les informations de ce répertoire et de HealthVietnam.com sont fournies à titre éducatif uniquement et ne remplacent pas un avis, un diagnostic ou un traitement médical professionnel. En cas d'urgence, contactez immédiatement les secours.
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/en/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
-[← 41 Calculateurs Cliniques Gratuits](./README.md) · [Retour au Répertoire Français](../README.md) · [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/protein)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/protein.md) ([Web](https://healthvietnam.com/tools/protein)) · [English](../../en/calculators/protein.md) ([Web](https://healthvietnam.com/en/tools/protein)) · [简体中文](../../zh/calculators/protein.md) ([Web](https://healthvietnam.com/zh/tools/protein)) · [ภาษาไทย](../../th/calculators/protein.md) ([Web](https://healthvietnam.com/th/tools/protein)) · [Bahasa Indonesia](../../id/calculators/protein.md) ([Web](https://healthvietnam.com/id/tools/protein)) · [ພາສາລາວ](../../lo/calculators/protein.md) ([Web](https://healthvietnam.com/lo/tools/protein)) · [ភាសាខ្មែរ](../../km/calculators/protein.md) ([Web](https://healthvietnam.com/km/tools/protein)) · [မြန်မာဘာသာ](../../my/calculators/protein.md) ([Web](https://healthvietnam.com/my/tools/protein))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Français Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/protein)

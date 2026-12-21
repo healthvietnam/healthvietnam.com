@@ -3,9 +3,10 @@
 > Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/due-date**](https://healthvietnam.com/en/tools/due-date)
-- **Last medical review:** 2026-11-25 · **Formula version:** `v1.1.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
 - **Category:** Lifestyle, Fitness & Maternity
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "due-date"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -19,7 +20,7 @@ Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the 
 
 ## Primary Clinical References
 
-- [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+- [ACOG Committee Opinion No. 700: Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
 
 ---
 
@@ -36,6 +37,7 @@ Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while
 - [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
 - [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
 - [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
@@ -51,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/due-date)

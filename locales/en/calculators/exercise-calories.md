@@ -3,9 +3,10 @@
 > Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka).
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/exercise-calories**](https://healthvietnam.com/en/tools/exercise-calories)
-- **Last medical review:** 2026-11-25 · **Formula version:** `v1.1.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
 - **Category:** Lifestyle, Fitness & Maternity
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "exercise-calories"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -13,7 +14,7 @@
 
 ## Clinical Scope & Limitations
 
-Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response — consult your physician for safe training zones.
+Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response; consult your physician for safe training zones.
 
 ---
 
@@ -37,6 +38,7 @@ Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower i
 - [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
 - [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
 - [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
@@ -52,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)

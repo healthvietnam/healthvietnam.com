@@ -1,45 +1,56 @@
-# Calculateur d'Ovulation et Fenêtre de Fertilité
+# Ovulation & Fertile Window Calculator
 
-> Estime le jour d'ovulation, la fenêtre fertile de 6 jours et la date la plus précoce pour un test de grossesse sur 3 cycles.
+> Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles.
 
-- **Calculer en ligne:** [**https://healthvietnam.com/en/tools/ovulation**](https://healthvietnam.com/en/tools/ovulation)
-- **Dernière révision médicale:** 2026-11-25 · **Version de la formule:** `v1.1.0` · **Dernière mise à jour:** 2026-12-14
-- **Méthodologie Clinique et Formules:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/ovulation**](https://healthvietnam.com/en/tools/ovulation)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "ovulation"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100 % calculé localement dans votre navigateur — sans compte requis et sans envoi de données personnelles vers un serveur.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Champ d'Application et Limites Cliniques
+## Clinical Scope & Limitations
 
 Do not rely on calendar calculations as a standalone contraception method, as ovulation timing can shift from cycle to cycle.
 
 ---
 
-## Références Cliniques Primaires
+## Primary Clinical References
 
 - [Wilcox et al., NEJM 1995 (6-Day Fertile Window)](https://pubmed.ncbi.nlm.nih.gov/7477165/)
 
 ---
 
-## Calculateurs Cliniques Associés
+## Frequently Asked Questions
 
-- [Hydratation Quotidienne et Cycles de Sommeil (90 min)](./sleep.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/sleep)
-- [Calories d'Exercice (MET 2024) et 5 Zones Cardiaques](./exercise-calories.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/exercise-calories)
-- [Date Prévue d'Accouchement et Âge Gestationnel](./due-date.md) — [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/due-date)
+### Why is the fertile window 6 days if an egg lives ~24 hours?
 
----
-
-## Lire dans d'autres langues (15)
-
-[Tiếng Việt](../../vi/calculators/ovulation.md) · [English](../../en/calculators/ovulation.md) · [简体中文](../../zh/calculators/ovulation.md) · [ភាសាខ្មែរ](../../km/calculators/ovulation.md) · [ພາສາລາວ](../../lo/calculators/ovulation.md) · [မြန်မာဘာသာ](../../my/calculators/ovulation.md) · [ภาษาไทย](../../th/calculators/ovulation.md) · [Bahasa Indonesia](../../id/calculators/ovulation.md) · [Русский](../../ru/calculators/ovulation.md) · [Português](../../pt/calculators/ovulation.md) · **Français** · [Deutsch](../../de/calculators/ovulation.md) · [日本語](../../ja/calculators/ovulation.md) · [한국어](../../ko/calculators/ovulation.md) · [हिन्दी](../../hi/calculators/ovulation.md)
+Sperm can survive up to 5 days inside the reproductive tract, making the 5 days before ovulation through ovulation day the highest-probability window.
 
 ---
 
-## Avertissement Médical
+## Related Free Clinical Calculators
 
-Les informations de ce répertoire et de HealthVietnam.com sont fournies à titre éducatif uniquement et ne remplacent pas un avis, un diagnostic ou un traitement médical professionnel. En cas d'urgence, contactez immédiatement les secours.
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-[← 41 Calculateurs Cliniques Gratuits](./README.md) · [Retour au Répertoire Français](../README.md) · [Ouvrir le calculateur gratuit →](https://healthvietnam.com/en/tools/ovulation)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/ovulation.md) ([Web](https://healthvietnam.com/tools/ovulation)) · [English](../../en/calculators/ovulation.md) ([Web](https://healthvietnam.com/en/tools/ovulation)) · [简体中文](../../zh/calculators/ovulation.md) ([Web](https://healthvietnam.com/zh/tools/ovulation)) · [ภาษาไทย](../../th/calculators/ovulation.md) ([Web](https://healthvietnam.com/th/tools/ovulation)) · [Bahasa Indonesia](../../id/calculators/ovulation.md) ([Web](https://healthvietnam.com/id/tools/ovulation)) · [ພາສາລາວ](../../lo/calculators/ovulation.md) ([Web](https://healthvietnam.com/lo/tools/ovulation)) · [ភាសាខ្មែរ](../../km/calculators/ovulation.md) ([Web](https://healthvietnam.com/km/tools/ovulation)) · [မြန်မာဘာသာ](../../my/calculators/ovulation.md) ([Web](https://healthvietnam.com/my/tools/ovulation))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Français Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/ovulation)

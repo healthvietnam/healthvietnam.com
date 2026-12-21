@@ -1,29 +1,31 @@
-# 血压分级、平均动脉压（MAP）与脉压评估器
+# Blood Pressure Category, MAP & Pulse Pressure Calculator
 
-> 按 VNHA/ESC 指南分级收缩压与舒张压，计算平均动脉压（MAP）与脉压，并提示高血压危象警示。
+> Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/blood-pressure**](https://healthvietnam.com/zh/tools/blood-pressure)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 心血管与代谢评估
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/blood-pressure**](https://healthvietnam.com/zh/tools/blood-pressure)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "blood-pressure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-仅适用于成年人。若血压 ≥ 180/120 mmHg 并伴有胸痛、呼吸困难、神经系统症状或视物模糊，请立即就医急救。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
+
+Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care. Note: in pregnancy/postpartum, BP ≥ 160/110 mmHg is severe-range hypertension requiring urgent obstetric evaluation.
+
+---
+
+## Primary Clinical References
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
+- [2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (HBPM)](https://pubmed.ncbi.nlm.nih.gov/39210715/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Why does VNHA/ESC use 140/90 vs ACC/AHA 130/80?
 
@@ -31,25 +33,25 @@ VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and cl
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [糖化血红蛋白 HbA1c ↔ 平均血糖（eAG）换算器](./hba1c.md) — [立即免费计算](https://healthvietnam.com/zh/tools/hba1c)
-- [血脂四项解读器（Non-HDL、TC/HDL 与 Friedewald LDL）](./lipid.md) — [立即免费计算](https://healthvietnam.com/zh/tools/lipid)
-- [10 年心血管风险计算器（AHA PREVENT™ 2024）](./cardio-prevent.md) — [立即免费计算](https://healthvietnam.com/zh/tools/cardio-prevent)
-- [胰岛素抵抗指数计算器（HOMA-IR 与 TyG 指数）](./homa-ir.md) — [立即免费计算](https://healthvietnam.com/zh/tools/homa-ir)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/zh/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/zh/tools/lipid)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/zh/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/zh/tools/homa-ir)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/tools/blood-pressure)) · [English](../../en/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/en/tools/blood-pressure)) · **简体中文** · [ภาษาไทย](../../th/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/th/tools/blood-pressure)) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/id/tools/blood-pressure)) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/lo/tools/blood-pressure)) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/km/tools/blood-pressure)) · [မြန်မာဘာသာ](../../my/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/my/tools/blood-pressure))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/blood-pressure)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/blood-pressure)

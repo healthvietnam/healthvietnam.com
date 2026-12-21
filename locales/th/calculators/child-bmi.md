@@ -1,30 +1,31 @@
-# เครื่องคำนวณ BMI และกราฟการเจริญเติบโตเด็กและวัยรุ่น 0–19 ปี (เกณฑ์ WHO)
+# Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)
 
-> คำนวณค่า Z-score และเปอร์เซ็นไทล์ของ BMI ส่วนสูง และน้ำหนักเด็กอายุ 0–19 ปี ตามมาตรฐาน LMS ของ WHO 2006/2007
+> Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/child-bmi**](https://healthvietnam.com/th/tools/child-bmi)
-- **ตรวจสอบล่าสุด:** 2026-12-14 · **เวอร์ชันสูตร:** `v2.0.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** กุมารเวชศาสตร์และพัฒนาการเด็ก
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/child-bmi**](https://healthvietnam.com/th/tools/child-bmi)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Pediatrics & Child Growth
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัด
+## Clinical Scope & Limitations
 
 For ages 0–19 years (0–228 months). Preterm corrected age applies up to 24 months. Does not replace clinical pediatric evaluation.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Primary Clinical References
 
 - [WHO Child Growth Standards (2006, 0–5y)](https://www.who.int/tools/child-growth-standards)
 - [WHO Growth Reference (2007, 5–19y)](https://www.who.int/tools/growth-reference-data-for-5to19-years)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### How do WHO and CDC pediatric growth charts differ?
 
@@ -32,22 +33,24 @@ WHO 2006 sets a prescriptive international standard based on breastfed infants a
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [แบบติดตามพัฒนาการเด็ก (CDC 2022) และคัดกรองออทิซึม M-CHAT-R](./child-milestones.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/child-milestones)
+- [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) — [Open free calculator](https://healthvietnam.com/th/tools/child-milestones)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/th/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/th/tools/pediatric-fever-dosing)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/child-bmi.md) ([Web](https://healthvietnam.com/tools/child-bmi)) · [English](../../en/calculators/child-bmi.md) ([Web](https://healthvietnam.com/en/tools/child-bmi)) · [简体中文](../../zh/calculators/child-bmi.md) ([Web](https://healthvietnam.com/zh/tools/child-bmi)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/child-bmi.md) ([Web](https://healthvietnam.com/id/tools/child-bmi)) · [ພາສາລາວ](../../lo/calculators/child-bmi.md) ([Web](https://healthvietnam.com/lo/tools/child-bmi)) · [ភាសាខ្មែរ](../../km/calculators/child-bmi.md) ([Web](https://healthvietnam.com/km/tools/child-bmi)) · [မြန်မာဘာသာ](../../my/calculators/child-bmi.md) ([Web](https://healthvietnam.com/my/tools/child-bmi))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/child-bmi)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/child-bmi)

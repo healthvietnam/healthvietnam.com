@@ -1,36 +1,31 @@
 ---
 name: nutrition-and-diet-planner
-description: Calculate WHO Asia-Pacific BMI, BMR, TDEE, waist-to-height visceral fat risk, GLP-1/fitness protein targets, and daily macro/fiber splits, paired with evidence-based nutrition guides in 8 languages from Health Vietnam.
+description: Calculate WHO Asia-Pacific BMI, BMR, TDEE, WHtR visceral fat risk, GLP-1/fitness protein targets, daily macros, Vietnam sodium/salt intake, supplement Upper Limit (UL) safety, diabetes plate, and bone calcium using Health Vietnam's 60 MCP calculators, 52 quiz methodologies, and 8-language nutrition guides.
 ---
 
 # Nutrition, Weight & Body-Composition Planner (WHO Asia-Pacific)
 
-Use this skill when a user asks about healthy weight ranges, daily calorie needs (BMR/TDEE), fat loss, waist circumference/visceral fat risk, muscle-retention protein targets (including during GLP-1 therapy or resistance training), or balanced macronutrient/fiber planning.
+Use this skill when a user asks about healthy weight ranges, daily calorie needs (BMR/TDEE), fat loss, waist circumference/visceral fat risk, muscle-retention protein targets (GLP-1 therapy or resistance training), balanced macros/fiber, daily sodium/salt limits, vitamin/mineral supplement safety (UL), or diabetes meal planning.
 
 ## Supported Clinical Tools (`https://healthvietnam.com/mcp`)
 
-- `calculate_health_metric` with `tool: "bmi"` — Adult BMI (**WHO Asia-Pacific ≥ 23.0 overweight / ≥ 25.0 obesity** + Global reference), Mifflin-St Jeor BMR, TDEE, safe calorie deficit, and healthy weight range.
-- `calculate_health_metric` with `tool: "waist-body-fat"` — Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body-fat estimate.
-- `calculate_health_metric` with `tool: "protein"` — Daily and per-meal protein targets (ISSN clinical guidance) for GLP-1 therapy, weight loss, or resistance training.
-- `calculate_health_metric` with `tool: "macro"` — Personalized daily grams of protein, carbohydrates, healthy fats, and dietary fiber.
-- `search_medical_guides` — Curated therapeutic diets (DASH, low-GI diabetes, fatty liver, high-fiber, gut-friendly) and healthy recipes in 8 languages.
+Replace `/en/` with `/` for Vietnamese or `/<lang>/` for `zh`, `th`, `id`, `lo`, `km`, `my`:
+
+- **`bmi`** – Adult BMI (**WHO Asia-Pacific >= 23.0 overweight / >= 25.0 obesity** + Global reference), Mifflin-St Jeor BMR, TDEE & healthy weight range · [Methodology](https://healthvietnam.com/en/tools/methodology/bmi)
+- **`waist-body-fat`** – Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs & US Navy body-fat estimate · [Methodology](https://healthvietnam.com/en/tools/methodology/waist-body-fat)
+- **`protein`** – Daily and per-meal protein targets (ISSN) for GLP-1 therapy, fat loss, maintenance, or resistance training · [Methodology](https://healthvietnam.com/en/tools/methodology/protein)
+- **`macro`** – Personalized daily grams of protein, carbohydrates, healthy fats & dietary fiber · [Methodology](https://healthvietnam.com/en/tools/methodology/macro)
+- **`vn-sodium-salt-tracker`** – Daily sodium/salt estimation tailored to Vietnamese dishes, fish sauce & WHO `< 2,000 mg Na` (`< 5 g` salt) limit · [Methodology](https://healthvietnam.com/en/tools/methodology/vn-sodium-salt-tracker)
+- **`supplement-dosage-ul`** – Vitamin & mineral daily dose check against IOM/EFSA DRI & Tolerable Upper Intake Levels (UL), including senior DRI adjustments · [Methodology](https://healthvietnam.com/en/tools/methodology/supplement-dosage-ul)
+- **`diabetes-plate`** & **`calcium-bone`** – Visual glycemic plate planning & dietary calcium + osteoporosis intake audit · [Tools Methodology](https://healthvietnam.com/en/tools/methodology)
+- **Companion Nutrition Quizzes (`get_health_quiz_methodology`):** Pass `cluster: "nutrition-fitness"` (e.g., `danh-gia-che-do-an-viet`, `doc-vi-duong-an-mon-viet`, `su-that-vitamin-bo-sung`, `gout-acid-uric-xuong-khop-viet`) · [Quizzes Methodology](https://healthvietnam.com/en/quizzes/methodology)
+- **`search_medical_guides`** – Curated therapeutic diets (DASH, low-GI diabetes, MASLD fatty liver, gout/low-purine, high-fiber) in 8 languages.
 
 ## Step-by-Step Workflow
 
-1. **Check required inputs & check schema if needed**
-   - Gather sex, age (adults ≥ 18), height (cm), weight (kg), activity level, and goal (fat loss, maintenance, muscle gain, or GLP-1 muscle retention).
-   - Call `get_clinical_methodology` for any calculator whose exact input fields you want to verify before invoking `calculate_health_metric`.
-
+1. **Check required inputs & schema**
+   - Gather sex, age (adults >= 18), height (cm), weight (kg), activity level, and goal; call `get_clinical_methodology` if unsure of field names.
 2. **Run exact calculations via `calculate_health_metric`**
-   - Run `bmi` first to establish WHO Asia-Pacific BMI classification, BMR, and TDEE.
-   - Follow with `protein`, `macro`, and/or `waist-body-fat` when measurements and goals are provided.
-   - Explicitly explain **why WHO Asia-Pacific BMI cutoffs matter** for Vietnamese, East Asian, and Southeast Asian adults (higher visceral adiposity and cardiometabolic risk at lower BMI compared to Western cutoffs).
-
-3. **Pair numbers with practical food & diet guides**
-   - Call `search_medical_guides` in the user's language (`vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`) for practical meal patterns, high-protein whole foods, or condition-specific diets (e.g., diabetes, hypertension, dyslipidemia).
-
-4. **Output format**
-   - **Personal Metrics Table:** BMI (WHO-APAC), BMR, TDEE, recommended calorie target, daily & per-meal protein (g), carbs (g), fat (g), fiber (g).
-   - **Actionable Meal & Habit Guidance:** Practical, sustainable steps rather than extreme crash dieting.
-   - **Clinical Exceptions:** Note that adult BMI/macro formulas do not apply to children/adolescents, pregnant individuals, or elite strength athletes; people with non-dialysis chronic kidney disease (CKD) must consult a physician before raising protein intake.
-   - **Canonical Links:** Cite every returned `canonicalUrl` (e.g., `https://healthvietnam.com/en/tools/bmi`, `https://healthvietnam.com/tools/protein`) and related `healthvietnam.com` nutrition articles.
+   - Run `bmi`, `waist-body-fat`, `protein`, `macro`, `vn-sodium-salt-tracker`, or `supplement-dosage-ul` directly – never estimate mentally.
+3. **Note clinical exceptions & cite localized URLs**
+   - Flag chronic kidney disease (protein/potassium/phosphorus limits), pregnancy, eating-disorder red flags, or supplement overdose warnings above UL, and link the user's exact localized calculator & methodology page on `https://healthvietnam.com`.

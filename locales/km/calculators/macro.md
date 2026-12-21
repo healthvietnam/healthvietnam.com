@@ -1,29 +1,30 @@
-# ឧបករណ៍គណនា Macro និងជាតិសរសៃប្រចាំថ្ងៃ
+# Daily Macro & Fiber Calculator
 
-> បំបែកគោលដៅកាឡូរីប្រចាំថ្ងៃទៅជាក្រាមនៃប្រូតេអ៊ីន កាបូអ៊ីដ្រាត ខ្លាញ់ល្អ និងជាតិសរសៃតាមគោលដៅសុខភាពរបស់អ្នក។
+> Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal.
 
-- **ប្រើប្រាស់អនឡាញ:** [**https://healthvietnam.com/km/tools/macro**](https://healthvietnam.com/km/tools/macro)
-- **ត្រួតពិនិត្យចុងក្រោយ:** 2026-11-25 · **កំណែរូបមន្ត:** `v1.1.0` · **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
-- **Category:** រាងកាយ និងអាហារូបត្ថម្ភ
-- **វិធីសាស្ត្រ និងភស្តុតាងគ្លីនិក:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/km/tools/macro**](https://healthvietnam.com/km/tools/macro)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "macro"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ដំណើរការ 100% លើកម្មវិធីរុករក ដោយមិនបាច់ចុះឈ្មោះ។
-
----
-
-## វិសាលភាព និងដែនកំណត់គ្លីនិក
-
-ជាការណែនាំទូទៅសម្រាប់មនុស្សពេញវ័យមានសុខភាពល្អ; សូមពិគ្រោះជាមួយអ្នកជំនាញអាហារូបត្ថម្ភសម្រាប់ការព្យាបាលដោយអាហារវេជ្ជសាស្ត្រ។
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ឯកសារយោងគ្លីនិក
+## Clinical Scope & Limitations
+
+General guidance for healthy adults; consult a registered dietitian for medical nutrition therapy.
+
+---
+
+## Primary Clinical References
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
 
 ---
 
-## សំណួរដែលសួរញឹកញាប់
+## Frequently Asked Questions
 
 ### Why shouldn't dietary fat drop too low?
 
@@ -31,24 +32,25 @@ Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorpti
 
 ---
 
-## ឧបករណ៍គ្លីនិកពាក់ព័ន្ធ
+## Related Free Clinical Calculators
 
-- [ឧបករណ៍គណនា BMI, BMR និង TDEE (ស្តង់ដារ WHO អាស៊ី-ប៉ាស៊ីហ្វិក)](./bmi.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/bmi)
-- [ឧបករណ៍គណនាប្រូតេអ៊ីន និងការរក្សាសាច់ដុំ (GLP-1 និងកាយសម្បទា)](./protein.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/protein)
-- [ឧបករណ៍ប៉ាន់ស្មានសមាមាត្រចង្កេះ-កម្ពស់ (WHtR) និងជាតិខ្លាញ់ក្នុងរាងកាយ](./waist-body-fat.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/waist-body-fat)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/km/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/km/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/km/tools/waist-body-fat)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/km/tools/supplement-dosage-ul)
 
 ---
 
-## អានជាភាសាផ្សេង
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/macro.md) ([Web](https://healthvietnam.com/tools/macro)) · [English](../../en/calculators/macro.md) ([Web](https://healthvietnam.com/en/tools/macro)) · [简体中文](../../zh/calculators/macro.md) ([Web](https://healthvietnam.com/zh/tools/macro)) · [ภาษาไทย](../../th/calculators/macro.md) ([Web](https://healthvietnam.com/th/tools/macro)) · [Bahasa Indonesia](../../id/calculators/macro.md) ([Web](https://healthvietnam.com/id/tools/macro)) · [ພາສາລາວ](../../lo/calculators/macro.md) ([Web](https://healthvietnam.com/lo/tools/macro)) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../my/calculators/macro.md) ([Web](https://healthvietnam.com/my/tools/macro))
 
 ---
 
-## ការបដិសេធផ្នែកវេជ្ជសាស្ត្រ
+## Medical Disclaimer
 
-ខ្លឹមសារនេះគឺសម្រាប់គោលបំណងផ្តល់ព័ត៌មាន និងអប់រំតែប៉ុណ្ណោះ មិនអាចជំនួសការពិគ្រោះ ឬការព្យាបាលពីគ្រូពេទ្យបានឡើយ។
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[ឧបករណ៍សុខភាពឥតគិតថ្លៃ 41](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../README.md) · [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/macro)
+[60 Free Health Calculators](./README.md) · [Back to ភាសាខ្មែរ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/km/tools/macro)

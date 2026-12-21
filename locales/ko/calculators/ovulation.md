@@ -1,45 +1,56 @@
-# 배란일 및 가임기(6일) 예측 계산기
+# Ovulation & Fertile Window Calculator
 
-> 향후 3주기 동안의 예상 배란일, 6일 가임기, 가장 빠른 임신테스트 가능일을 안내합니다.
+> Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles.
 
-- **온라인 계산:** [**https://healthvietnam.com/en/tools/ovulation**](https://healthvietnam.com/en/tools/ovulation)
-- **최근 의학 검토일:** 2026-11-25 · **공식 버전:** `v1.1.0` · **최종 업데이트:** 2026-12-14
-- **임상 계산 공식 및 의학적 근거:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/ovulation**](https://healthvietnam.com/en/tools/ovulation)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "ovulation"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 모든 계산은 브라우저에서 100% 로컬 실행됩니다. 회원가입이 필요 없으며 개인 건강 수치가 서버로 전송되지 않습니다.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 적용 범위 및 의학적 주의사항
+## Clinical Scope & Limitations
 
 Do not rely on calendar calculations as a standalone contraception method, as ovulation timing can shift from cycle to cycle.
 
 ---
 
-## 주요 임상 가이드라인 및 참고문헌
+## Primary Clinical References
 
 - [Wilcox et al., NEJM 1995 (6-Day Fertile Window)](https://pubmed.ncbi.nlm.nih.gov/7477165/)
 
 ---
 
-## 관련 무료 임상 계산기
+## Frequently Asked Questions
 
-- [일일 수분 섭취량 및 90분 수면 주기 계산기](./sleep.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/sleep)
-- [운동 소모 칼로리(MET 2024) 및 5단계 심박수 구간](./exercise-calories.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/exercise-calories)
-- [출산예정일 및 임신 주수 계산기](./due-date.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/due-date)
+### Why is the fertile window 6 days if an egg lives ~24 hours?
 
----
-
-## 다른 언어로 읽기 (15개 언어)
-
-[Tiếng Việt](../../vi/calculators/ovulation.md) · [English](../../en/calculators/ovulation.md) · [简体中文](../../zh/calculators/ovulation.md) · [ភាសាខ្មែរ](../../km/calculators/ovulation.md) · [ພາສາລາວ](../../lo/calculators/ovulation.md) · [မြန်မာဘာသာ](../../my/calculators/ovulation.md) · [ภาษาไทย](../../th/calculators/ovulation.md) · [Bahasa Indonesia](../../id/calculators/ovulation.md) · [Русский](../../ru/calculators/ovulation.md) · [Português](../../pt/calculators/ovulation.md) · [Français](../../fr/calculators/ovulation.md) · [Deutsch](../../de/calculators/ovulation.md) · [日本語](../../ja/calculators/ovulation.md) · **한국어** · [हिन्दी](../../hi/calculators/ovulation.md)
+Sperm can survive up to 5 days inside the reproductive tract, making the 5 days before ovulation through ovulation day the highest-probability window.
 
 ---
 
-## 의학적 면책 조항
+## Related Free Clinical Calculators
 
-본 디렉토리 및 HealthVietnam.com의 정보는 건강 교육 및 정보 제공 목적이며 의사의 전문적인 진단이나 치료를 대체할 수 없습니다. 응급 상황에서는 즉시 119 또는 가까운 응급실을 이용하세요.
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-[← 무료 임상 건강 계산기 41종](./README.md) · [한국어 디렉토리로 돌아가기](../README.md) · [무료 계산기 열기 →](https://healthvietnam.com/en/tools/ovulation)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/ovulation.md) ([Web](https://healthvietnam.com/tools/ovulation)) · [English](../../en/calculators/ovulation.md) ([Web](https://healthvietnam.com/en/tools/ovulation)) · [简体中文](../../zh/calculators/ovulation.md) ([Web](https://healthvietnam.com/zh/tools/ovulation)) · [ภาษาไทย](../../th/calculators/ovulation.md) ([Web](https://healthvietnam.com/th/tools/ovulation)) · [Bahasa Indonesia](../../id/calculators/ovulation.md) ([Web](https://healthvietnam.com/id/tools/ovulation)) · [ພາສາລາວ](../../lo/calculators/ovulation.md) ([Web](https://healthvietnam.com/lo/tools/ovulation)) · [ភាសាខ្មែរ](../../km/calculators/ovulation.md) ([Web](https://healthvietnam.com/km/tools/ovulation)) · [မြန်မာဘာသာ](../../my/calculators/ovulation.md) ([Web](https://healthvietnam.com/my/tools/ovulation))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 한국어 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/ovulation)

@@ -2,7 +2,7 @@
 
 > Explore 298 healthy culinary & ingredient guides alongside preventive medicine, infectious disease & vaccine schedules, allergy care, ENT/eye/dental hygiene, and first-aid readiness tailored for households in Vietnam and Southeast Asia.
 
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2026-12-21
 - **Official Portal:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [Tiếng Việt](https://healthvietnam.com/)
 
 ---
@@ -43,4 +43,4 @@
 
 ---
 
-[← Back to Master Directory](../README.md) · [All 16 Calculators](../HEALTH-CALCULATORS.md) · [Comparisons](../COMPARISONS.md)
+[← Back to Master Directory](../README.md) · [All 60 Calculators](../HEALTH-CALCULATORS.md) · [52 Health Quizzes](https://healthvietnam.com/en/quizzes) · [Comparisons](../COMPARISONS.md)

@@ -1,30 +1,31 @@
-# ခါးနှင့်အရပ်အချိုး (WHtR) နှင့် ခန္ဓာကိုယ်အဆီရာခိုင်နှုန်း ခန့်မှန်းကိရိယာ
+# Waist-to-Height Ratio (WHtR) & Body Fat Estimator
 
-> ခါးနှင့်အရပ်အချိုး (WHtR)၊ WHO အာရှ ခါးပတ်လည်စံနှုန်းနှင့် US Navy ခန္ဓာကိုယ်အဆီခန့်မှန်းနည်းဖြင့် ဝမ်းဗိုက်အဆီအန္တရာယ်ကို စစ်ဆေးပါ။
+> Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation.
 
-- **အွန်လိုင်းအသုံးပြုရန်:** [**https://healthvietnam.com/my/tools/waist-body-fat**](https://healthvietnam.com/my/tools/waist-body-fat)
-- **နောက်ဆုံးစိစစ်မှု:** 2026-11-25 · **ပုံသေနည်းဗားရှင်း:** `v1.1.0` · **နောက်ဆုံးအပ်ဒိတ်:** 2026-12-14
-- **Category:** ခန္ဓာကိုယ်နှင့် အာဟာရ
-- **ဆေးပညာနည်းလမ်းနှင့် သက်သေအထောက်အထား:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/my/tools/waist-body-fat**](https://healthvietnam.com/my/tools/waist-body-fat)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "waist-body-fat"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ဘရောက်ဇာအတွင်း 100% အလုပ်လုပ်ပြီး အကောင့်မလိုပါ။
-
----
-
-## အသုံးပြုနိုင်သည့် နယ်ပယ်နှင့် ကန့်သတ်ချက်
-
-ကိုယ်ဝန်ဆောင်ချိန်တွင် အသုံးမပြုရပါ။ US Navy ခန္ဓာကိုယ်အဆီရာခိုင်နှုန်းသည် ခန့်မှန်းတွက်ချက်မှုသာ ဖြစ်သည် (DEXA နှင့် နှိုင်းယှဉ်ပါက ±3–4% ကွာဟနိုင်သည်)။
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ဆေးပညာ ကိုးကားချက်များ
+## Clinical Scope & Limitations
+
+Not applicable during pregnancy or for individuals with ascites. US Navy body fat % is an anthropometric estimate (±3–4% vs DEXA).
+
+---
+
+## Primary Clinical References
 
 - [NHS / NICE Waist-to-Height Ratio Guidance](https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio)
 - [Ashwell et al., Obesity Reviews 2012](https://pubmed.ncbi.nlm.nih.gov/22106927/)
 
 ---
 
-## မေးလေ့ရှိသော မေးခွန်းများ
+## Frequently Asked Questions
 
 ### What are the Asian waist circumference cutoffs?
 
@@ -32,24 +33,25 @@ WHO Asia-Pacific recommends keeping waist circumference < 90 cm for men and < 80
 
 ---
 
-## ဆက်စပ် ကျန်းမာရေးကိရိယာများ
+## Related Free Clinical Calculators
 
-- [BMI၊ BMR နှင့် TDEE တွက်ချက်ကိရိယာ (WHO အာရှ-ပစိဖိတ် စံနှုန်း)](./bmi.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/bmi)
-- [နေ့စဉ် ပရိုတင်းနှင့် ကြွက်သားထိန်းသိမ်းမှု တွက်ချက်ကိရိယာ (GLP-1 နှင့် လေ့ကျင့်ခန်း)](./protein.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/protein)
-- [နေ့စဉ် Macro (ပရိုတင်း/ကာဗိုဟိုက်ဒရိတ်/အဆီ) နှင့် အမျှင်ဓာတ် တွက်ချက်ကိရိယာ](./macro.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/my/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/my/tools/protein)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/my/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/my/tools/supplement-dosage-ul)
 
 ---
 
-## အခြားဘာသာစကားဖြင့် ဖတ်ရန်
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/tools/waist-body-fat)) · [English](../../en/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/en/tools/waist-body-fat)) · [简体中文](../../zh/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/zh/tools/waist-body-fat)) · [ภาษาไทย](../../th/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/th/tools/waist-body-fat)) · [Bahasa Indonesia](../../id/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/id/tools/waist-body-fat)) · [ພາສາລາວ](../../lo/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/lo/tools/waist-body-fat)) · [ភាសាខ្មែរ](../../km/calculators/waist-body-fat.md) ([Web](https://healthvietnam.com/km/tools/waist-body-fat)) · **မြန်မာဘာသာ**
 
 ---
 
-## ဆေးဘက်ဆိုင်ရာ ရှင်းလင်းချက်
+## Medical Disclaimer
 
-ဤအကြောင်းအရာသည် ဗဟုသုတနှင့် ပညာပေးရန်အတွက်သာဖြစ်ပြီး ဆရာဝန်၏ ဆေးဘက်ဆိုင်ရာအကြံဉာဏ်နှင့် ကုသမှုကို အစားမထိုးနိုင်ပါ။
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[အခမဲ့ ကျန်းမာရေးကိရိယာ 41 ခု](./README.md) · [မြန်မာဘာသာ စာရင်းသို့ ပြန်သွားရန်](../README.md) · [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/waist-body-fat)
+[60 Free Health Calculators](./README.md) · [Back to မြန်မာဘာသာ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/my/tools/waist-body-fat)

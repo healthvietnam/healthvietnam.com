@@ -1,45 +1,56 @@
-# PFCバランス（マクロ栄養素）・食物繊維計算ツール
+# Daily Macro & Fiber Calculator
 
-> 目標摂取カロリーからタンパク質・炭水化物・脂質・食物繊維のグラム数を自動算出。
+> Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal.
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.1.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/macro**](https://healthvietnam.com/en/tools/macro)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "macro"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 適用範囲と医学的留意事項
+## Clinical Scope & Limitations
 
 General guidance for healthy adults; consult a registered dietitian for medical nutrition therapy.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Primary Clinical References
 
 - [NASEM / IOM Acceptable Macronutrient Distribution Ranges](https://www.nal.usda.gov/human-nutrition-and-food-safety/dri-calculator)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [BMI・基礎代謝（BMR）・TDEE計算ツール（WHOアジア太平洋基準）](./bmi.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/bmi)
-- [タンパク質・筋肉維持計算ツール（GLP-1・筋トレ対応）](./protein.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/protein)
-- [ウエスト身長比（WHtR）・体脂肪率推定ツール](./waist-body-fat.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/waist-body-fat)
+### Why shouldn't dietary fat drop too low?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/macro.md) · [English](../../en/calculators/macro.md) · [简体中文](../../zh/calculators/macro.md) · [ភាសាខ្មែរ](../../km/calculators/macro.md) · [ພາສາລາວ](../../lo/calculators/macro.md) · [မြန်မာဘာသာ](../../my/calculators/macro.md) · [ภาษาไทย](../../th/calculators/macro.md) · [Bahasa Indonesia](../../id/calculators/macro.md) · [Русский](../../ru/calculators/macro.md) · [Português](../../pt/calculators/macro.md) · [Français](../../fr/calculators/macro.md) · [Deutsch](../../de/calculators/macro.md) · **日本語** · [한국어](../../ko/calculators/macro.md) · [हिन्दी](../../hi/calculators/macro.md)
+Keeping dietary fat at ≥ 20% of calories supports fat-soluble vitamin absorption (A, D, E, K) and hormone health.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/en/tools/bmi)
+- [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) — [Open free calculator](https://healthvietnam.com/en/tools/protein)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/macro)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/macro.md) ([Web](https://healthvietnam.com/tools/macro)) · [English](../../en/calculators/macro.md) ([Web](https://healthvietnam.com/en/tools/macro)) · [简体中文](../../zh/calculators/macro.md) ([Web](https://healthvietnam.com/zh/tools/macro)) · [ภาษาไทย](../../th/calculators/macro.md) ([Web](https://healthvietnam.com/th/tools/macro)) · [Bahasa Indonesia](../../id/calculators/macro.md) ([Web](https://healthvietnam.com/id/tools/macro)) · [ພາສາລາວ](../../lo/calculators/macro.md) ([Web](https://healthvietnam.com/lo/tools/macro)) · [ភាសាខ្មែរ](../../km/calculators/macro.md) ([Web](https://healthvietnam.com/km/tools/macro)) · [မြန်မာဘာသာ](../../my/calculators/macro.md) ([Web](https://healthvietnam.com/my/tools/macro))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/macro)

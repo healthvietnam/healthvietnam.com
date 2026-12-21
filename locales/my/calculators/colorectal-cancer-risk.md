@@ -1,30 +1,31 @@
-# အူမကြီးကင်ဆာ အန္တရာယ်အကဲဖြတ်မှုနှင့် စစ်ဆေးရေးလမ်းညွှန် (APCS + NCI)
+# Colorectal Cancer Risk & Screening Guide (APCS + NCI)
 
-> အာရှ-ပစိဖိတ် အူမကြီးကင်ဆာစစ်ဆေးမှုအမှတ် (APCS Yeoh 2011) နှင့် အန္တရာယ်လက္ခဏာသတိပေးချက်ကို တွက်ချက်ပါ။
+> Assess colorectal cancer risk with the Asia-Pacific APCS score (Yeoh 2011), alarm-symptom gate, and FIT vs colonoscopy guidance.
 
-- **အွန်လိုင်းအသုံးပြုရန်:** [**https://healthvietnam.com/my/tools/colorectal-cancer-risk**](https://healthvietnam.com/my/tools/colorectal-cancer-risk)
-- **နောက်ဆုံးစိစစ်မှု:** 2026-12-14 · **ပုံသေနည်းဗားရှင်း:** `v2.0.0` · **နောက်ဆုံးအပ်ဒိတ်:** 2026-12-14
-- **Category:** ရောဂါဖြစ်နိုင်ခြေ စစ်ဆေးခြင်း
-- **ဆေးပညာနည်းလမ်းနှင့် သက်သေအထောက်အထား:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/my/tools/colorectal-cancer-risk**](https://healthvietnam.com/my/tools/colorectal-cancer-risk)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "colorectal-cancer-risk"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ဘရောက်ဇာအတွင်း 100% အလုပ်လုပ်ပြီး အကောင့်မလိုပါ။
-
----
-
-## အသုံးပြုနိုင်သည့် နယ်ပယ်နှင့် ကန့်သတ်ချက်
-
-Excludes IBD, Lynch/FAP, personal CRC history, or GI bleeding — diagnostic colonoscopy is required.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ဆေးပညာ ကိုးကားချက်များ
+## Clinical Scope & Limitations
+
+Excludes IBD, Lynch/FAP, personal CRC history, or GI bleeding; diagnostic colonoscopy is required.
+
+---
+
+## Primary Clinical References
 
 - [Yeoh et al., Gut 2011 (APCS Score)](https://pubmed.ncbi.nlm.nih.gov/21228429/)
 - [NCI Colorectal Cancer Risk Assessment Tool](https://ccrisktool.cancer.gov/)
 
 ---
 
-## မေးလေ့ရှိသော မေးခွန်းများ
+## Frequently Asked Questions
 
 ### When should CRC screening start?
 
@@ -32,26 +33,25 @@ Age 45 for average risk, or age 40 (or 10 years younger than affected relative) 
 
 ---
 
-## ဆက်စပ် ကျန်းမာရေးကိရိယာများ
+## Related Free Clinical Calculators
 
-- [အမျိုးအစား ၂ ဆီးချိုနှင့် ဆီးချိုအကြို အန္တရာယ်စစ်ဆေးမှု (အာရှ-ပစိဖိတ်)](./diabetes-risk.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/diabetes-risk)
-- [နာတာရှည်ကျောက်ကပ်ရောဂါ အန္တရာယ်စစ်ဆေးမှုနှင့် KDIGO 2024 ဇယား](./kidney-risk.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/kidney-risk)
-- [အူလမ်းကြောင်းဆိုင်ရာ IBS စစ်ဆေးကိရိယာ — Rome IV နှင့် Bristol စံနှုန်း](./ibs-screening.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/ibs-screening)
-- [အကြားအာရုံစစ်ဆေးမှု (HHIA-S / NIDCD) နှင့် ၇၂ နာရီ အရေးပေါ်သတိပေးချက်](./hearing-check.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/hearing-check)
-- [သွေးဆုံးအဆင့်မြေပုံ (STRAW+10) နှင့် သွေးဆုံးလက္ခဏာစကေး (MRS)](./menopause-map.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/menopause-map)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/my/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/my/tools/kidney-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/my/tools/ibs-screening)
+- [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/my/tools/hearing-check)
 
 ---
 
-## အခြားဘာသာစကားဖြင့် ဖတ်ရန်
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/tools/colorectal-cancer-risk)) · [English](../../en/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/en/tools/colorectal-cancer-risk)) · [简体中文](../../zh/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/zh/tools/colorectal-cancer-risk)) · [ภาษาไทย](../../th/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/th/tools/colorectal-cancer-risk)) · [Bahasa Indonesia](../../id/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/id/tools/colorectal-cancer-risk)) · [ພາສາລາວ](../../lo/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)) · [ភាសាខ្មែរ](../../km/calculators/colorectal-cancer-risk.md) ([Web](https://healthvietnam.com/km/tools/colorectal-cancer-risk)) · **မြန်မာဘာသာ**
 
 ---
 
-## ဆေးဘက်ဆိုင်ရာ ရှင်းလင်းချက်
+## Medical Disclaimer
 
-ဤအကြောင်းအရာသည် ဗဟုသုတနှင့် ပညာပေးရန်အတွက်သာဖြစ်ပြီး ဆရာဝန်၏ ဆေးဘက်ဆိုင်ရာအကြံဉာဏ်နှင့် ကုသမှုကို အစားမထိုးနိုင်ပါ။
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[အခမဲ့ ကျန်းမာရေးကိရိယာ 41 ခု](./README.md) · [မြန်မာဘာသာ စာရင်းသို့ ပြန်သွားရန်](../README.md) · [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/colorectal-cancer-risk)
+[60 Free Health Calculators](./README.md) · [Back to မြန်မာဘာသာ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/my/tools/colorectal-cancer-risk)

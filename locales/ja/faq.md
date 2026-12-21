@@ -1,9 +1,9 @@
 # よくある質問 — Health Vietnam (日本語)
 
-> Health Vietnam（healthvietnam.com）は、28の臨床診療科・健康分野、131のサブカテゴリ、961のA–Zトピック、8言語・102万ページ以上を網羅するエビデンスベースの医療健康ライブラリです。WHOアジア太平洋基準に対応した16種の無料ブラウザ完結型計算ツールと、認証不要のRemote MCPサーバー（5つのAI Agent Skills付き）を提供しています。
+> Health Vietnam（healthvietnam.com）は、28の臨床診療科・健康分野、131のサブカテゴリ、961のA–Zトピック、8言語・102万ページ以上を網羅するエビデンスベースの医療健康ライブラリです。WHOアジア太平洋基準に対応した60種の無料ブラウザ完結型計算ツールと、認証不要のRemote MCPサーバー（5つのAI Agent Skills付き）を提供しています。
 
-- **最終更新日:** 2026-12-14
-- **HealthVietnam.com で開く:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
+- **最終更新日:** 2026-12-21
+- **HealthVietnam.com で開く:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [60 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 16種の計算ツールに入力した個人データは保存されますか？
+## 60種の計算ツールに入力した個人データは保存されますか？
 
 いいえ。すべての計算はブラウザ内で100%ローカル処理され、ログイン不要・サーバー送信なしで安全にご利用いただけます。
 

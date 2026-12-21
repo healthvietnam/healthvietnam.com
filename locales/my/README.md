@@ -1,8 +1,8 @@
 # Health Vietnam ကျန်းမာရေးနှင့် ဆေးပညာ လမ်းညွှန်စာရင်း (မြန်မာဘာသာ)
 
-> Health Vietnam (healthvietnam.com) သည် ဘာသာစကား ၈ မျိုးဖြင့် ဖော်ပြထားသော သက်သေအခြေပြု ကျန်းမာရေးစာကြည့်တိုက်ဖြစ်ပြီး အထူးကုကဏ္ဍ ၂၈ ခု၊ ခေါင်းစဉ်ခွဲ ၁၃၁ ခု၊ A–Z ခေါင်းစဉ် ၉၆၀+ နှင့် WHO အာရှ-ပစိဖိတ် စံနှုန်းအခြေပြု အခမဲ့ ကျန်းမာရေးတွက်ချက်ကိရိယာ ၁၆ ခု ပါဝင်သည်။
+> Health Vietnam (`healthvietnam.com`) သည် ဘာသာစကား ၈ မျိုးဖြင့် ဖော်ပြထားသော သက်သေအခြေပြု ကျန်းမာရေးစာကြည့်တိုက်ဖြစ်ပြီး အထူးကုကဏ္ဍ ၂၈ ခု၊ ခေါင်းစဉ်ခွဲ ၁၃၁ ခု၊ A–Z ခေါင်းစဉ် ၉၆၀+၊ **အခမဲ့ ကျန်းမာရေးတွက်ချက်ကိရိယာ ၆၀ ခု**၊ **ကျန်းမာရေး ဉာဏ်စမ်း ၅၂ ခု** နှင့် **Public Remote MCP (ကိရိယာ ၁၂ ခု)** ပါဝင်သည်။
 
-- **နောက်ဆုံးပြင်ဆင်သည့်ရက်:** 2026-12-14
+- **နောက်ဆုံးပြင်ဆင်သည့်ရက်:** 2026-12-21
 - **HealthVietnam.com တွင် တိုက်ရိုက်ကြည့်ရှုရန်:** [https://healthvietnam.com/my](https://healthvietnam.com/my)
 - **အခြားဘာသာစကားဖြင့် ဖတ်ရှုရန်:** [Tiếng Việt](../vi/README.md) · [English](../en/README.md) · [简体中文](../zh/README.md) · [ภาษาไทย](../th/README.md) · [Bahasa Indonesia](../id/README.md) · [ພາສາລາວ](../lo/README.md) · [ភាសាខ្មែរ](../km/README.md) · **မြန်မာဘာသာ**
 
@@ -12,10 +12,11 @@
 
 - **ပင်မစာမျက်နှာ:** [https://healthvietnam.com/my](https://healthvietnam.com/my)
 - **ရောဂါများနှင့် ဆေးဘက်ဆိုင်ရာ အထူးကုကဏ္ဍများ:** [https://healthvietnam.com/my/conditions](https://healthvietnam.com/my/conditions)
-- **အခမဲ့ ကျန်းမာရေးတွက်ချက်ကိရိယာ ၁၆ ခု:** [https://healthvietnam.com/my/tools](https://healthvietnam.com/my/tools) · [Local Index](./calculators/README.md)
+- **အခမဲ့ ကျန်းမာရေးတွက်ချက်ကိရိယာ ၆၀ ခု:** [https://healthvietnam.com/my/tools](https://healthvietnam.com/my/tools) · [ကိရိယာ ၆၀ နည်းလမ်း](https://healthvietnam.com/my/tools/methodology) · [Local Index](./calculators/README.md)
+- **ကျန်းမာရေး ဉာဏ်စမ်း ၅၂ ခု:** [https://healthvietnam.com/my/quizzes](https://healthvietnam.com/my/quizzes) · [ဉာဏ်စမ်း ၅၂ နည်းလမ်း](https://healthvietnam.com/my/quizzes/methodology)
+- **Public Remote MCP နှင့် 5 AI Agent Skills:** [`mcp-and-skills.md`](./mcp-and-skills.md) · [AI Agent စာမျက်နှာ](https://healthvietnam.com/my/ai-agent)
 - **နောက်ဆုံးရ ကျန်းမာရေးဆောင်းပါးများ:** [https://healthvietnam.com/my/articles](https://healthvietnam.com/my/articles)
-- **တွက်ချက်မှုပုံသေနည်းနှင့် ဆေးဘက်ဆိုင်ရာ သက်သေအထောက်အထား:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
-- **တည်းဖြတ်ရေးစံနှုန်းများ:** [https://healthvietnam.com/my/pages/about](https://healthvietnam.com/my/pages/about) · **ဆေးဘက်ဆိုင်ရာ ကျွမ်းကျင်ပညာရှင်အဖွဲ့:** [https://healthvietnam.com/my/pages/medical-expert-board](https://healthvietnam.com/my/pages/medical-expert-board)
+- **အကြောင်းနှင့် ပွင့်လင်းမြင်သာမှု:** [https://healthvietnam.com/my/pages/about](https://healthvietnam.com/my/pages/about) · **ဆက်သွယ်ရန်နှင့် ပြင်ဆင်ချက်:** [https://healthvietnam.com/my/pages/contact](https://healthvietnam.com/my/pages/contact)
 
 ---
 

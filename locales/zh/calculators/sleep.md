@@ -1,30 +1,31 @@
-# 每日饮水量与 90 分钟睡眠周期规划器
+# Daily Hydration & 90-Minute Sleep Cycle Planner
 
-> 依据体重、运动量与气候估算每日补水目标，并按 90 分钟睡眠周期规划理想入睡时间与咖啡因截止时间。
+> Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/sleep**](https://healthvietnam.com/zh/tools/sleep)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 生活方式、运动与孕产
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/sleep**](https://healthvietnam.com/zh/tools/sleep)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "sleep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-心力衰竭、晚期慢性肾病或医生要求限制液体摄入的人群不应使用此饮水公式，请遵医嘱执行个体化限水方案。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
+
+People with heart failure, advanced kidney disease, or physician-ordered fluid restrictions should follow individualized medical advice.
+
+---
+
+## Primary Clinical References
 
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Why add 15 minutes to bedtime calculations?
 
@@ -32,24 +33,25 @@ Healthy adults typically take about 10–20 minutes (average 15 minutes) to fall
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [运动消耗热量（MET）与 5 级目标心率区间计算器](./exercise-calories.md) — [立即免费计算](https://healthvietnam.com/zh/tools/exercise-calories)
-- [预产期与当前孕周计算器](./due-date.md) — [立即免费计算](https://healthvietnam.com/zh/tools/due-date)
-- [排卵日与易孕窗口期预测计算器](./ovulation.md) — [立即免费计算](https://healthvietnam.com/zh/tools/ovulation)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/zh/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/zh/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/zh/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/zh/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/sleep.md) ([Web](https://healthvietnam.com/tools/sleep)) · [English](../../en/calculators/sleep.md) ([Web](https://healthvietnam.com/en/tools/sleep)) · **简体中文** · [ภาษาไทย](../../th/calculators/sleep.md) ([Web](https://healthvietnam.com/th/tools/sleep)) · [Bahasa Indonesia](../../id/calculators/sleep.md) ([Web](https://healthvietnam.com/id/tools/sleep)) · [ພາສາລາວ](../../lo/calculators/sleep.md) ([Web](https://healthvietnam.com/lo/tools/sleep)) · [ភាសាខ្មែរ](../../km/calculators/sleep.md) ([Web](https://healthvietnam.com/km/tools/sleep)) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) ([Web](https://healthvietnam.com/my/tools/sleep))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/sleep)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/sleep)

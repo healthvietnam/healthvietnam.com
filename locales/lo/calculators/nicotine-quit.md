@@ -1,30 +1,31 @@
-# ການຕິດນິໂຄຕິນ (FTND), Pack-Years ແລະ ເງິນອອມເມື່ອເຊົາສູບຢາ
+# Nicotine Addiction (FTND), Pack-Years & Quit Savings
 
-> ປະເມີນການຕິດນິໂຄຕິນ FTND, Pack-Years ສຳລັບການກວດປອດ USPSTF ແລະ ເງິນອອມເມື່ອເຊົາສູບຢາ.
+> Measure physical nicotine dependence with the 6-item Fagerström Test (0–10), compute pack-years for USPSTF lung screening eligibility, and estimate financial savings.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/nicotine-quit**](https://healthvietnam.com/lo/tools/nicotine-quit)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ສຸຂະພາບຈິດ ແລະ ພຶດຕິກຳ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/nicotine-quit**](https://healthvietnam.com/lo/tools/nicotine-quit)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Mental & Behavioral Health
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "nicotine-quit"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Validated for cigarette smokers. Pregnant individuals or those with recent cardiovascular events should consult a physician before using NRT.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [Heatherton et al., Br J Addict 1991 (FTND)](https://pubmed.ncbi.nlm.nih.gov/1932883/)
 - [USPSTF 2021 Lung Cancer Screening Guideline](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### At what FTND score should I consider NRT or cessation medication?
 
@@ -32,26 +33,25 @@ At 5/10 or higher (or smoking within 30 minutes of waking), NRT or medical suppo
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບຄັດກອງຊຶມເສົ້າ (PHQ-9), ກັງວົນ (GAD-7) ແລະ ໄບໂພລາ (MDQ)](./depression-anxiety-bipolar.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/depression-anxiety-bipolar)
-- [ຊຸດປະເມີນເຫຼົ້າ: AUDIT-C, ລະດັບເຫຼົ້າໃນເລືອດ Watson (BAC) ແລະ ໜ່ວຍດື່ມ 10g](./alcohol-suite.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/alcohol-suite)
-- [ແບບຄັດກອງຄວາມສ່ຽງອາການທາງຈິດເບື້ອງຕົ້ນ (PQ-B 21 ຂໍ້)](./psychosis-screening.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/psychosis-screening)
-- [ແບບຄັດກອງການເສບຕິດສານ ແລະ ພຶດຕິກຳແບບບໍ່ລະບຸຕົວຕົນ (DSM-5 + CAGE-AID)](./substance-addiction.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/substance-addiction)
-- [ມາດຕາສ່ວນຄວາມພູມໃຈໃນຕົນເອງຂອງໄວລຸ້ນ (Rosenberg RSES)](./teen-self-esteem.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/teen-self-esteem)
+- [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./depression-anxiety-bipolar.md) — [Open free calculator](https://healthvietnam.com/lo/tools/depression-anxiety-bipolar)
+- [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) — [Open free calculator](https://healthvietnam.com/lo/tools/alcohol-suite)
+- [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/lo/tools/psychosis-screening)
+- [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/lo/tools/substance-addiction)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/tools/nicotine-quit)) · [English](../../en/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/en/tools/nicotine-quit)) · [简体中文](../../zh/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/zh/tools/nicotine-quit)) · [ภาษาไทย](../../th/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/th/tools/nicotine-quit)) · [Bahasa Indonesia](../../id/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/id/tools/nicotine-quit)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/km/tools/nicotine-quit)) · [မြန်မာဘာသာ](../../my/calculators/nicotine-quit.md) ([Web](https://healthvietnam.com/my/tools/nicotine-quit))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/nicotine-quit)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/nicotine-quit)

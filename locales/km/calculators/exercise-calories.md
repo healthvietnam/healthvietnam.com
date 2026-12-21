@@ -1,30 +1,31 @@
-# ឧបករណ៍គណនាកាឡូរីហាត់ប្រាណ (MET) និងតំបន់ចង្វាក់បេះដូង ៥ កម្រិត
+# Exercise Calories Burned (MET) & Heart Rate Zones
 
-> ប៉ាន់ស្មានកាឡូរីដែលដុតបំផ្លាញតាមតម្លៃ MET Compendium 2024 និងតំបន់ចង្វាក់បេះដូងគោលដៅ ៥ កម្រិត (Karvonen / Tanaka)។
+> Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka).
 
-- **ប្រើប្រាស់អនឡាញ:** [**https://healthvietnam.com/km/tools/exercise-calories**](https://healthvietnam.com/km/tools/exercise-calories)
-- **ត្រួតពិនិត្យចុងក្រោយ:** 2026-11-25 · **កំណែរូបមន្ត:** `v1.1.0` · **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
-- **Category:** របៀបរស់នៅ កីឡា និងមានផ្ទៃពោះ
-- **វិធីសាស្ត្រ និងភស្តុតាងគ្លីនិក:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/km/tools/exercise-calories**](https://healthvietnam.com/km/tools/exercise-calories)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "exercise-calories"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ដំណើរការ 100% លើកម្មវិធីរុករក ដោយមិនបាច់ចុះឈ្មោះ។
-
----
-
-## វិសាលភាព និងដែនកំណត់គ្លីនិក
-
-តម្លៃទាំងនេះជាការប៉ាន់ស្មានជាមធ្យម។ ថ្នាំ Beta-blocker និងជំងឺបេះដូងផ្លាស់ប្តូរការឆ្លើយតបនៃចង្វាក់បេះដូង — សូមពិគ្រោះជាមួយគ្រូពេទ្យសម្រាប់តំបន់ហ្វឹកហាត់សុវត្ថិភាព។
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ឯកសារយោងគ្លីនិក
+## Clinical Scope & Limitations
+
+Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response; consult your physician for safe training zones.
+
+---
+
+## Primary Clinical References
 
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
 ---
 
-## សំណួរដែលសួរញឹកញាប់
+## Frequently Asked Questions
 
 ### Which heart rate zone is best for fat burning and endurance?
 
@@ -32,24 +33,25 @@ Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower i
 
 ---
 
-## ឧបករណ៍គ្លីនិកពាក់ព័ន្ធ
+## Related Free Clinical Calculators
 
-- [ឧបករណ៍រៀបចំផែនការផឹកទឹកប្រចាំថ្ងៃ និងវដ្តគេង ៩០ នាទី](./sleep.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/sleep)
-- [ឧបករណ៍គណនាកាលបរិច្ឆេទសម្រាលកូន និងអាយុគភ៌](./due-date.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/due-date)
-- [ឧបករណ៍គណនាថ្ងៃបញ្ចេញពងអូវុល និងថ្ងៃងាយមានផ្ទៃពោះ](./ovulation.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/km/tools/sleep)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/km/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/km/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/km/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## អានជាភាសាផ្សេង
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/tools/exercise-calories)) · [English](../../en/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/en/tools/exercise-calories)) · [简体中文](../../zh/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/zh/tools/exercise-calories)) · [ภาษาไทย](../../th/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/th/tools/exercise-calories)) · [Bahasa Indonesia](../../id/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/id/tools/exercise-calories)) · [ພາສາລາວ](../../lo/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/lo/tools/exercise-calories)) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../my/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/my/tools/exercise-calories))
 
 ---
 
-## ការបដិសេធផ្នែកវេជ្ជសាស្ត្រ
+## Medical Disclaimer
 
-ខ្លឹមសារនេះគឺសម្រាប់គោលបំណងផ្តល់ព័ត៌មាន និងអប់រំតែប៉ុណ្ណោះ មិនអាចជំនួសការពិគ្រោះ ឬការព្យាបាលពីគ្រូពេទ្យបានឡើយ។
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[ឧបករណ៍សុខភាពឥតគិតថ្លៃ 41](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../README.md) · [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/exercise-calories)
+[60 Free Health Calculators](./README.md) · [Back to ភាសាខ្មែរ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/km/tools/exercise-calories)

@@ -3,9 +3,10 @@
 > Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC).
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/cbc**](https://healthvietnam.com/en/tools/cbc)
-- **Last medical review:** 2026-11-25 · **Formula version:** `v1.1.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
 - **Category:** Lab Test Interpreters
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cbc"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -19,7 +20,7 @@ Reference ranges vary by laboratory, age, sex, and pregnancy. Always prioritize 
 
 ## Primary Clinical References
 
-- [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
+- [MedlinePlus / NIH: Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
 
 ---
 
@@ -36,6 +37,7 @@ Different analyzers and reagents have slightly different reference intervals; en
 - [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
 - [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
 - [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
 
 ---
 
@@ -51,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cbc)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cbc)

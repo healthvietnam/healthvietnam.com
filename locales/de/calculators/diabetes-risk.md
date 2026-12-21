@@ -3,9 +3,10 @@
 > Assess prediabetes and type 2 diabetes risk in 60 seconds using the validated ADA/CDC (Bang 2009) score adapted with WHO Asia-Pacific BMI cutoffs (≥23) and waist screening.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/diabetes-risk**](https://healthvietnam.com/en/tools/diabetes-risk)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
-- **Category:** Clinical Risk Screening
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "diabetes-risk"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -36,15 +37,14 @@ A score of 5 or higher out of 10 indicates elevated risk for prediabetes or undi
 
 - [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/en/tools/kidney-risk)
 - [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/en/tools/colorectal-cancer-risk)
-- [Irritable Bowel Syndrome (IBS) Screener — Rome IV & Bristol](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/en/tools/ibs-screening)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/en/tools/ibs-screening)
 - [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/en/tools/hearing-check)
-- [Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)](./menopause-map.md) — [Open free calculator](https://healthvietnam.com/en/tools/menopause-map)
 
 ---
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/tools/diabetes-risk)) · **English** · [简体中文](../../zh/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/zh/tools/diabetes-risk)) · [ภาษาไทย](../../th/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/th/tools/diabetes-risk)) · [Bahasa Indonesia](../../id/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/id/tools/diabetes-risk)) · [ພາສາລາວ](../../lo/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/lo/tools/diabetes-risk)) · [ភាសាខ្មែរ](../../km/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/km/tools/diabetes-risk)) · [မြန်မာဘာသာ](../../my/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/my/tools/diabetes-risk))
+[Tiếng Việt](../../vi/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/tools/diabetes-risk)) · [English](../../en/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/en/tools/diabetes-risk)) · [简体中文](../../zh/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/zh/tools/diabetes-risk)) · [ภาษาไทย](../../th/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/th/tools/diabetes-risk)) · [Bahasa Indonesia](../../id/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/id/tools/diabetes-risk)) · [ພາສາລາວ](../../lo/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/lo/tools/diabetes-risk)) · [ភាសាខ្មែរ](../../km/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/km/tools/diabetes-risk)) · [မြန်မာဘာသာ](../../my/calculators/diabetes-risk.md) ([Web](https://healthvietnam.com/my/tools/diabetes-risk))
 
 ---
 
@@ -54,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to DE Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/diabetes-risk)
+[60 Free Health Calculators](./README.md) · [Back to Deutsch Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/diabetes-risk)

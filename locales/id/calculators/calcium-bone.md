@@ -1,30 +1,31 @@
-# Kalkulator Asupan Kalsium Harian & Kesehatan Tulang (NIN / IOF)
+# Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)
 
-> Hitung asupan kalsium harian dari makanan dan suplemen elemental terhadap target harian serta batas aman UL.
+> Estimate daily calcium from Vietnamese foods, convert carbonate/citrate supplements to elemental calcium, and compare against NIN Vietnam & IOF targets.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/calcium-bone**](https://healthvietnam.com/id/tools/calcium-bone)
-- **Tinjauan medis terakhir:** 2026-12-14 · **Versi rumus:** `v2.0.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Utilitas Perawatan & Asuransi
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/calcium-bone**](https://healthvietnam.com/id/tools/calcium-bone)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "calcium-bone"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Cakupan & Batasan Klinis
+## Clinical Scope & Limitations
 
 People with kidney stones, hyperparathyroidism, or CKD should consult a clinician before taking calcium supplements.
 
 ---
 
-## Referensi Klinis Utama
+## Primary Clinical References
 
 - [Viện Dinh dưỡng Quốc gia VN (RNI 2016)](https://viendinhduong.vn/)
 - [IOF Calcium Calculator](https://www.osteoporosis.foundation/educational-hub/topic/calcium-calculator)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### How much elemental calcium is in 1000 mg Calcium Carbonate?
 
@@ -32,25 +33,25 @@ People with kidney stones, hyperparathyroidism, or CKD should consult a clinicia
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Kalkulator Iuran & Manfaat Asuransi Kesehatan BHYT Vietnam (UU 51/2024)](./bhyt-calculator.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bhyt-calculator)
-- [Perencana Piring Diabetes & Beban Glikemik Makanan Asia (GI/GL)](./diabetes-plate.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/diabetes-plate)
-- [Penyusun Pertanyaan Dokter & Lembar Ringkasan Kunjungan (AHRQ + NIA)](./doctor-visit-prep.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/doctor-visit-prep)
-- [Pengukur Kebisingan Langsung (Web Audio) & Dosis Aman NIOSH 3 dB](./noise-exposure.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/noise-exposure)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/id/tools/bhyt-calculator)
+- [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) — [Open free calculator](https://healthvietnam.com/id/tools/diabetes-plate)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/id/tools/doctor-visit-prep)
+- [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) — [Open free calculator](https://healthvietnam.com/id/tools/noise-exposure)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/tools/calcium-bone)) · [English](../../en/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/en/tools/calcium-bone)) · [简体中文](../../zh/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/zh/tools/calcium-bone)) · [ภาษาไทย](../../th/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/th/tools/calcium-bone)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/lo/tools/calcium-bone)) · [ភាសាខ្មែរ](../../km/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/km/tools/calcium-bone)) · [မြန်မာဘာသာ](../../my/calculators/calcium-bone.md) ([Web](https://healthvietnam.com/my/tools/calcium-bone))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/calcium-bone)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/calcium-bone)

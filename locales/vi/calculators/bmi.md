@@ -2,22 +2,23 @@
 
 > Tính chỉ số BMI theo ngưỡng WHO Châu Á - Thái Bình Dương (phù hợp người Việt), chuyển hóa cơ bản BMR và tổng năng lượng TDEE.
 
-- **Dùng ngay trên web:** [**https://healthvietnam.com/tools/bmi**](https://healthvietnam.com/tools/bmi)
-- **Rà soát y khoa gần nhất:** 2026-11-25 · **Phiên bản công thức:** `v1.2.0` · **Cập nhật lần cuối:** 2026-12-14
-- **Category:** Thể trạng & Dinh dưỡng
-- **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
+- **Tính trực tuyến:** [**https://healthvietnam.com/tools/bmi**](https://healthvietnam.com/tools/bmi)
+- **Rà soát y khoa gần nhất:** 2026-11-25 · **Phiên bản công thức:** `1.2.0` · **Cập nhật lần cuối:** 2026-12-21
+- **Nhóm chuyên khoa:** Thể trạng & Dinh dưỡng
+- **Phương pháp luận & Dẫn chứng Công cụ:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
+> **Privacy & Speed:** Bảo mật 100% trên trình duyệt — không cần đăng nhập và không gửi chỉ số cá nhân lên máy chủ.
 
 ---
 
-## Phạm vi áp dụng & Lưu ý y khoa
+## Phạm vi áp dụng & Giới hạn lâm sàng
 
 Chỉ áp dụng cho người trưởng thành ≥ 18 tuổi. Không dùng cho trẻ em, phụ nữ mang thai hoặc vận động viên có khối cơ quá lớn.
 
 ---
 
-## Tài liệu tham khảo & Chuẩn y khoa
+## Nguồn dẫn chứng y khoa chính
 
 - [WHO WPRO Asia-Pacific BMI Perspective (2000)](https://iris.who.int/handle/10665/206936)
 - [Mifflin et al., Am J Clin Nutr 1990](https://pubmed.ncbi.nlm.nih.gov/2305711/)
@@ -32,15 +33,16 @@ Người châu Á thường tích tụ nhiều mỡ nội tạng hơn ở cùng 
 
 ---
 
-## Công cụ tính chỉ số sức khỏe liên quan
+## Công cụ sức khỏe liên quan
 
 - [Tính nhu cầu Đạm & Giữ cơ (GLP-1 & Tập luyện)](./protein.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/protein)
 - [Tính Vòng eo / Chiều cao (WHtR) & Mỡ cơ thể](./waist-body-fat.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/waist-body-fat)
 - [Tính Macro (Đạm / Tinh bột / Chất béo) & Chất xơ](./macro.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/macro)
+- [Kiểm tra Quá liều Vitamin & Khoáng chất (RDA vs Trần An toàn UL)](./supplement-dosage-ul.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/supplement-dosage-ul)
 
 ---
 
-## Xem bằng ngôn ngữ khác
+## Đọc bằng ngôn ngữ khác
 
 **Tiếng Việt** · [English](../../en/calculators/bmi.md) ([Web](https://healthvietnam.com/en/tools/bmi)) · [简体中文](../../zh/calculators/bmi.md) ([Web](https://healthvietnam.com/zh/tools/bmi)) · [ภาษาไทย](../../th/calculators/bmi.md) ([Web](https://healthvietnam.com/th/tools/bmi)) · [Bahasa Indonesia](../../id/calculators/bmi.md) ([Web](https://healthvietnam.com/id/tools/bmi)) · [ພາສາລາວ](../../lo/calculators/bmi.md) ([Web](https://healthvietnam.com/lo/tools/bmi)) · [ភាសាខ្មែរ](../../km/calculators/bmi.md) ([Web](https://healthvietnam.com/km/tools/bmi)) · [မြန်မာဘာသာ](../../my/calculators/bmi.md) ([Web](https://healthvietnam.com/my/tools/bmi))
 
@@ -48,8 +50,8 @@ Người châu Á thường tích tụ nhiều mỡ nội tạng hơn ở cùng 
 
 ## Lưu ý miễn trừ trách nhiệm y khoa
 
-Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ mục đích cung cấp kiến thức và giáo dục sức khỏe, không thay thế cho tư vấn, chẩn đoán hay điều trị của bác sĩ chuyên khoa. Trong trường hợp khẩn cấp tại Việt Nam, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.
+Nội dung trong danh bạ này và trên HealthVietnam.com chỉ phục vụ mục đích cung cấp thông tin và giáo dục sức khỏe, không thay thế tư vấn, chẩn đoán hoặc điều trị của bác sĩ chuyên khoa.
 
 ---
 
-[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/bmi)
+[60 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại Danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/bmi)

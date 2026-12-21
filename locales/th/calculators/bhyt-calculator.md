@@ -1,29 +1,30 @@
-# เครื่องคำนวณเบี้ยประกันและสิทธิประโยชน์ประกันสุขภาพ BHYT เวียดนาม (กฎหมาย 51/2024)
+# Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator
 
-> ประมาณการเบี้ยประกันสุขภาพครอบครัวและอัตราความคุ้มครอง BHYT เวียดนามตามกฎหมายฉบับแก้ไข 51/2024/QH15
+> Estimate Vietnam household BHYT contributions with progressive discounts and check 3-tier hospital reimbursement, direct rare-disease routing, and 5-year co-pay caps.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/bhyt-calculator**](https://healthvietnam.com/th/tools/bhyt-calculator)
-- **ตรวจสอบล่าสุด:** 2026-12-14 · **เวอร์ชันสูตร:** `v2.0.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** เครื่องมือดูแลสุขภาพและสิทธิการรักษา
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/bhyt-calculator**](https://healthvietnam.com/th/tools/bhyt-calculator)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "bhyt-calculator"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัด
+## Clinical Scope & Limitations
 
 Applies specifically to Vietnam's statutory BHYT framework (Law 51/2024/QH15). Actual hospital billing depends on covered drug/service formularies.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Primary Clinical References
 
-- [BHXH Việt Nam — Công văn 302/CSYT-CĐ (2026): quyền lợi BHYT và lương cơ sở 2.530.000 đ từ 01/07/2026 (Luật BHYT sửa đổi 51/2024/QH15, NĐ 188/2025, NĐ 161/2026)](https://baohiemxahoi.gov.vn/content/tintuc/Lists/News/Attachments/26621/CV%20302.pdf)
+- [BHXH Việt Nam, Công văn 302/CSYT-CĐ (2026): quyền lợi BHYT và lương cơ sở 2.530.000 đ từ 01/07/2026 (Luật BHYT sửa đổi 51/2024/QH15, NĐ 188/2025, NĐ 161/2026)](https://baohiemxahoi.gov.vn/content/tintuc/Lists/News/Attachments/26621/CV%20302.pdf)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### How do household BHYT discounts work?
 
@@ -31,25 +32,25 @@ Member 1 pays 4.5% of the statutory reference level; subsequent household member
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [เครื่องคำนวณปริมาณแคลเซียมต่อวันและสุขภาพกระดูก (NIN / IOF)](./calcium-bone.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/calcium-bone)
-- [เครื่องมือจัดจานอาหารเบาหวานและคำนวณภาระน้ำตาล (GI/GL)](./diabetes-plate.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/diabetes-plate)
-- [เครื่องมือเตรียมคำถามและใบสรุปสำหรับพบแพทย์ (AHRQ + NIA)](./doctor-visit-prep.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/doctor-visit-prep)
-- [เครื่องประมาณระดับเสียงสด (Web Audio) และคำนวณขีดจำกัดเสียงปลอดภัย NIOSH 3 dB](./noise-exposure.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/noise-exposure)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/th/tools/calcium-bone)
+- [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) — [Open free calculator](https://healthvietnam.com/th/tools/diabetes-plate)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/th/tools/doctor-visit-prep)
+- [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) — [Open free calculator](https://healthvietnam.com/th/tools/noise-exposure)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/tools/bhyt-calculator)) · [English](../../en/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/en/tools/bhyt-calculator)) · [简体中文](../../zh/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/zh/tools/bhyt-calculator)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/id/tools/bhyt-calculator)) · [ພາສາລາວ](../../lo/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/lo/tools/bhyt-calculator)) · [ភាសាខ្មែរ](../../km/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/km/tools/bhyt-calculator)) · [မြန်မာဘာသာ](../../my/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/my/tools/bhyt-calculator))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/bhyt-calculator)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/bhyt-calculator)

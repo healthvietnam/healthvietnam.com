@@ -2,22 +2,23 @@
 
 > Tính độ lọc cầu thận ước tính eGFR theo công thức CKD-EPI 2021 không phân biệt chủng tộc, hỗ trợ Creatinine µmol/L (VN) & mg/dL kèm phân độ KDIGO.
 
-- **Dùng ngay trên web:** [**https://healthvietnam.com/tools/egfr**](https://healthvietnam.com/tools/egfr)
-- **Rà soát y khoa gần nhất:** 2026-11-25 · **Phiên bản công thức:** `v1.1.0` · **Cập nhật lần cuối:** 2026-12-14
-- **Category:** Đọc phiếu Xét nghiệm
-- **Phương pháp luận & Bằng chứng lâm sàng:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
+- **Tính trực tuyến:** [**https://healthvietnam.com/tools/egfr**](https://healthvietnam.com/tools/egfr)
+- **Rà soát y khoa gần nhất:** 2026-11-25 · **Phiên bản công thức:** `1.1.0` · **Cập nhật lần cuối:** 2026-12-21
+- **Nhóm chuyên khoa:** Đọc phiếu Xét nghiệm
+- **Phương pháp luận & Dẫn chứng Công cụ:** [https://healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "egfr"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% tính toán trực tiếp trên trình duyệt — không cần đăng nhập, bảo vệ quyền riêng tư tối đa.
+> **Privacy & Speed:** Bảo mật 100% trên trình duyệt — không cần đăng nhập và không gửi chỉ số cá nhân lên máy chủ.
 
 ---
 
-## Phạm vi áp dụng & Lưu ý y khoa
+## Phạm vi áp dụng & Giới hạn lâm sàng
 
 Chỉ dùng cho người trưởng thành ≥ 18 tuổi có Creatinine ổn định. Không chính xác trong tổn thương thận cấp, thai kỳ hoặc khối cơ quá bất thường. Một kết quả thấp không đủ kết luận suy thận mạn.
 
 ---
 
-## Tài liệu tham khảo & Chuẩn y khoa
+## Nguồn dẫn chứng y khoa chính
 
 - [Inker et al., NEJM 2021 (CKD-EPI 2021)](https://pubmed.ncbi.nlm.nih.gov/34554658/)
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
@@ -32,15 +33,16 @@ Chưa đủ để kết luận ngay. Theo KDIGO, chẩn đoán bệnh thận m�
 
 ---
 
-## Công cụ tính chỉ số sức khỏe liên quan
+## Công cụ sức khỏe liên quan
 
 - [Đổi đơn vị Xét nghiệm (mmol/L ↔ mg/dL, µmol/L)](./lab-units.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/lab-units)
 - [Tính Chỉ số Xơ hóa Gan FIB-4 & Tỷ lệ AST/ALT](./fib4.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/fib4)
 - [Đọc chỉ số Công thức máu cơ bản (CBC & ANC)](./cbc.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/cbc)
+- [Đọc Phiếu Xét Nghiệm Tuyến Giáp (TSH · FT4 · Mẫu hình ATA & Biotin)](./thyroid-lab-interpreter.md) — [Mở công cụ miễn phí](https://healthvietnam.com/tools/thyroid-lab-interpreter)
 
 ---
 
-## Xem bằng ngôn ngữ khác
+## Đọc bằng ngôn ngữ khác
 
 **Tiếng Việt** · [English](../../en/calculators/egfr.md) ([Web](https://healthvietnam.com/en/tools/egfr)) · [简体中文](../../zh/calculators/egfr.md) ([Web](https://healthvietnam.com/zh/tools/egfr)) · [ภาษาไทย](../../th/calculators/egfr.md) ([Web](https://healthvietnam.com/th/tools/egfr)) · [Bahasa Indonesia](../../id/calculators/egfr.md) ([Web](https://healthvietnam.com/id/tools/egfr)) · [ພາສາລາວ](../../lo/calculators/egfr.md) ([Web](https://healthvietnam.com/lo/tools/egfr)) · [ភាសាខ្មែរ](../../km/calculators/egfr.md) ([Web](https://healthvietnam.com/km/tools/egfr)) · [မြန်မာဘာသာ](../../my/calculators/egfr.md) ([Web](https://healthvietnam.com/my/tools/egfr))
 
@@ -48,8 +50,8 @@ Chưa đủ để kết luận ngay. Theo KDIGO, chẩn đoán bệnh thận m�
 
 ## Lưu ý miễn trừ trách nhiệm y khoa
 
-Thông tin trong danh bạ này và trên HealthVietnam.com chỉ phục vụ mục đích cung cấp kiến thức và giáo dục sức khỏe, không thay thế cho tư vấn, chẩn đoán hay điều trị của bác sĩ chuyên khoa. Trong trường hợp khẩn cấp tại Việt Nam, hãy gọi 115 hoặc đến cơ sở y tế gần nhất.
+Nội dung trong danh bạ này và trên HealthVietnam.com chỉ phục vụ mục đích cung cấp thông tin và giáo dục sức khỏe, không thay thế tư vấn, chẩn đoán hoặc điều trị của bác sĩ chuyên khoa.
 
 ---
 
-[41 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/egfr)
+[60 Công cụ Sức khỏe Miễn phí](./README.md) · [Quay lại Danh bạ Tiếng Việt](../README.md) · [Mở công cụ miễn phí](https://healthvietnam.com/tools/egfr)

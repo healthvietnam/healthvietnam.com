@@ -3,9 +3,10 @@
 > Estimate Vietnam household BHYT contributions with progressive discounts and check 3-tier hospital reimbursement, direct rare-disease routing, and 5-year co-pay caps.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/bhyt-calculator**](https://healthvietnam.com/en/tools/bhyt-calculator)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
-- **Category:** Care Utilities & Insurance
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "bhyt-calculator"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -19,7 +20,7 @@ Applies specifically to Vietnam's statutory BHYT framework (Law 51/2024/QH15). A
 
 ## Primary Clinical References
 
-- [BHXH Việt Nam — Công văn 302/CSYT-CĐ (2026): quyền lợi BHYT và lương cơ sở 2.530.000 đ từ 01/07/2026 (Luật BHYT sửa đổi 51/2024/QH15, NĐ 188/2025, NĐ 161/2026)](https://baohiemxahoi.gov.vn/content/tintuc/Lists/News/Attachments/26621/CV%20302.pdf)
+- [BHXH Việt Nam, Công văn 302/CSYT-CĐ (2026): quyền lợi BHYT và lương cơ sở 2.530.000 đ từ 01/07/2026 (Luật BHYT sửa đổi 51/2024/QH15, NĐ 188/2025, NĐ 161/2026)](https://baohiemxahoi.gov.vn/content/tintuc/Lists/News/Attachments/26621/CV%20302.pdf)
 
 ---
 
@@ -42,7 +43,7 @@ Member 1 pays 4.5% of the statutory reference level; subsequent household member
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/tools/bhyt-calculator)) · **English** · [简体中文](../../zh/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/zh/tools/bhyt-calculator)) · [ภาษาไทย](../../th/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/th/tools/bhyt-calculator)) · [Bahasa Indonesia](../../id/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/id/tools/bhyt-calculator)) · [ພາສາລາວ](../../lo/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/lo/tools/bhyt-calculator)) · [ភាសាខ្មែរ](../../km/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/km/tools/bhyt-calculator)) · [မြန်မာဘာသာ](../../my/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/my/tools/bhyt-calculator))
+[Tiếng Việt](../../vi/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/tools/bhyt-calculator)) · [English](../../en/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/en/tools/bhyt-calculator)) · [简体中文](../../zh/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/zh/tools/bhyt-calculator)) · [ภาษาไทย](../../th/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/th/tools/bhyt-calculator)) · [Bahasa Indonesia](../../id/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/id/tools/bhyt-calculator)) · [ພາສາລາວ](../../lo/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/lo/tools/bhyt-calculator)) · [ភាសាខ្មែរ](../../km/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/km/tools/bhyt-calculator)) · [မြန်မာဘာသာ](../../my/calculators/bhyt-calculator.md) ([Web](https://healthvietnam.com/my/tools/bhyt-calculator))
 
 ---
 
@@ -52,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to JA Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/bhyt-calculator)
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/bhyt-calculator)

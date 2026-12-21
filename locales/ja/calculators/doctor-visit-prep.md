@@ -1,11 +1,12 @@
 # Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)
 
-> Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists — 100% private in browser.
+> Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists, kept 100% private in your browser.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/doctor-visit-prep**](https://healthvietnam.com/en/tools/doctor-visit-prep)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
-- **Category:** Care Utilities & Insurance
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "doctor-visit-prep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -20,7 +21,7 @@ All entries stay strictly on your device. Use the 1-click clear button on shared
 ## Primary Clinical References
 
 - [AHRQ QuestionBuilder](https://www.ahrq.gov/questions/question-builder/index.html)
-- [NIA — How to Prepare for a Doctor's Appointment](https://www.nia.nih.gov/health/medical-care-and-appointments/how-prepare-doctors-appointment)
+- [NIA: How to Prepare for a Doctor's Appointment](https://www.nia.nih.gov/health/medical-care-and-appointments/how-prepare-doctors-appointment)
 
 ---
 
@@ -28,7 +29,7 @@ All entries stay strictly on your device. Use the 1-click clear button on shared
 
 ### Do I need to install an app?
 
-No — runs instantly in any browser with A4 print and clipboard copy.
+No. It runs directly in any browser with A4 print and clipboard copy.
 
 ---
 
@@ -43,7 +44,7 @@ No — runs instantly in any browser with A4 print and clipboard copy.
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/tools/doctor-visit-prep)) · **English** · [简体中文](../../zh/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/zh/tools/doctor-visit-prep)) · [ภาษาไทย](../../th/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/th/tools/doctor-visit-prep)) · [Bahasa Indonesia](../../id/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/id/tools/doctor-visit-prep)) · [ພາສາລາວ](../../lo/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/lo/tools/doctor-visit-prep)) · [ភាសាខ្មែរ](../../km/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/km/tools/doctor-visit-prep)) · [မြန်မာဘာသာ](../../my/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/my/tools/doctor-visit-prep))
+[Tiếng Việt](../../vi/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/tools/doctor-visit-prep)) · [English](../../en/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/en/tools/doctor-visit-prep)) · [简体中文](../../zh/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/zh/tools/doctor-visit-prep)) · [ภาษาไทย](../../th/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/th/tools/doctor-visit-prep)) · [Bahasa Indonesia](../../id/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/id/tools/doctor-visit-prep)) · [ພາສາລາວ](../../lo/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/lo/tools/doctor-visit-prep)) · [ភាសាខ្មែរ](../../km/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/km/tools/doctor-visit-prep)) · [မြန်မာဘာသာ](../../my/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/my/tools/doctor-visit-prep))
 
 ---
 
@@ -53,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to JA Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/doctor-visit-prep)
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/doctor-visit-prep)

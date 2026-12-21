@@ -1,12 +1,14 @@
-# Health Vietnam Remote MCP Server — 30-Second Zero-Auth Setup
+# Health Vietnam Remote MCP Server – 30-Second Zero-Auth Setup
 
-> **Connect any MCP-compatible AI assistant (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Antigravity, Cline) directly to Health Vietnam's read-only multilingual medical knowledge base and WHO Asia-Pacific clinical calculators — zero API key, zero signup, zero local build.**
+> **Connect any MCP-compatible AI assistant (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Antigravity, Cline) directly to Health Vietnam's read-only multilingual medical knowledge base, 60 validated clinical calculators, 52 interactive health quiz methodologies, and Vietnam healthcare registries – zero API key, zero signup, zero local build.**
 
 - **Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0):** `https://healthvietnam.com/mcp`
-- **Authentication:** None required (public read-only, rate-limited)
-- **Languages Supported (8):** `vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`
-- **Clinical Calculators Supported:** 37 stateless calculators & validated screeners via MCP + 41 interactive clinical tools on [HealthVietnam.com/en/tools](https://healthvietnam.com/en/tools)
-- **Citation Policy:** Always cite the returned canonical HTML URL on `https://healthvietnam.com` so readers can inspect full clinical guides and disclaimers directly.
+- **Discovery Manifests:** [`/.well-known/mcp.json`](https://healthvietnam.com/.well-known/mcp.json) · [`/.well-known/agent-card.json`](https://healthvietnam.com/.well-known/agent-card.json) · [`/openapi.json`](https://healthvietnam.com/openapi.json) · [`/ai-agent`](https://healthvietnam.com/en/ai-agent)
+- **Authentication:** None required (public read-only, fair-use rate-limited, strict Zero-PHI)
+- **Languages Supported (8):** `vi` (root), `en`, `zh`, `th`, `id`, `lo`, `km`, `my`
+- **Clinical Calculators Supported:** **60/60** stateless calculators & validated screeners via MCP + interactive web suite at [healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) ([Methodology](https://healthvietnam.com/en/tools/methodology))
+- **Interactive Health Quizzes Supported:** **52/52** evidence-based quizzes (5 deterministic Zero-PHI engines) searchable via MCP + interactive web suite at [healthvietnam.com/en/quizzes](https://healthvietnam.com/en/quizzes) ([Methodology](https://healthvietnam.com/en/quizzes/methodology))
+- **Citation Policy:** Always cite the returned canonical HTML URL on `https://healthvietnam.com` matching the user's language so readers can inspect full clinical guides, formulas, and disclaimers directly.
 
 ---
 
@@ -16,7 +18,7 @@
 ```bash
 claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp
 ```
-*(Or install the full 5-skill + MCP plugin bundle via `/plugin marketplace add healthvietnam/healthvietnam.com` — see [`skills/README.md`](../skills/README.md).)*
+*(Or install the full 5-skill + MCP plugin bundle via `/plugin marketplace add healthvietnam/healthvietnam.com` – see [`skills/README.md`](../skills/README.md).)*
 
 ### Cursor (`.cursor/mcp.json`)
 Copy from [`configs/cursor.json`](./configs/cursor.json):
@@ -64,22 +66,47 @@ https://healthvietnam.com/mcp
 
 ---
 
-## 2. All 5 Read-Only Clinical & Knowledge Tools
+## 2. All 12 Read-Only Public MCP Tools (`https://healthvietnam.com/mcp`)
 
-| Tool Name | What It Does | Key Parameters |
-| :--- | :--- | :--- |
-| **`search_medical_guides`** | Searches evidence-based health articles (conditions, symptoms, drugs, lab tests, nutrition) with canonical HTML URLs | `query` *(required)*, `lang` (`vi\|en\|zh\|lo\|km\|my\|th\|id`), `limit` (`1–12`) |
-| **`calculate_health_metric`** | Executes 37 peer-reviewed clinical calculators & screeners (`bmi`, `protein`, `waist-body-fat`, `macro`, `hba1c`, `lipid`, `blood-pressure`, `homa-ir`, `egfr`, `fib4`, `sleep`, `exercise-calories`, `due-date`, `child-bmi`, `diabetes-risk`, `depression-anxiety-bipolar`, `alcohol-suite`, `nicotine-quit`, `bhyt-calculator`, `kidney-risk`, `colorectal-cancer-risk`, `ibs-screening`, `hearing-check`, `menopause-map`, `child-milestones`, `calcium-bone`, `allergy-navigator`, `seasonal-disease-advisor`, `diabetes-plate`, `celiac-risk`, `palliative-care`, `psychosis-screening`, `substance-addiction`, `teen-self-esteem`, `noise-exposure`, `cardio-prevent`, `symptom-checker`) | `tool` *(required)*, `inputs` *(required object)*, `lang` |
-| **`get_clinical_methodology`** | Returns exact formula version, clinical standard (WHO-APAC, CKD-EPI 2021, VNHA/ESC, ADAG, ISSN), input schema, citations & last medical review date | `tool` *(optional)*, `lang` |
-| **`list_health_topics`** | Lists all 28 medical specialties, 131 sub-specialties, article counts, and localized canonical URLs | `lang` |
-| **`get_medical_knowledge_graph`** | Retrieves a 2-level read-only medical graph around an article, specialty, or calculator (linking conditions, drugs, diets, Q&A & related guides) | `slug` / `topic` / `tool`, `lang` |
+| # | Tool Name | What It Does | Key Parameters |
+| :---: | :--- | :--- | :--- |
+| 1 | **`search_medical_guides`** | Hybrid FTS5 + medical synonym + semantic Vectorize search across 8 languages with canonical HTML citation URLs | `query` *(required)*, `lang`, `limit` (`1–12`) |
+| 2 | **`get_medical_knowledge_graph`** | 2-level read-only medical graph around an article, topic, ICD-10/ATC hub, or clinical calculator | `slug` / `topic` / `hub` / `tool`, `lang` |
+| 3 | **`search_medical_hubs`** | Standardized ICD-10 disease, WHO ATC drug, vaccine, herb, nutrient, and procedure hub lookup | `query`, `kind`, `lang`, `limit` (`1–25`) |
+| 4 | **`list_health_topics`** | Active 28 medical specialties, subcategories, article counts, and localized canonical URLs | `lang` |
+| 5 | **`recommend_clinical_tools`** | Recommends the best matching calculators from all **60 clinical tools** based on symptoms, query, or extracted lab keys (`creatinine`, `ast`, `alt`, `ggt`, `platelets`, `hba1c`, `tsh`, `ft4`, `hbsag`, `uricAcid`, etc.) with exact `inputSchema` & examples | `query`, `lab_keys`, `limit` (`1–8`), `lang` |
+| 6 | **`calculate_health_metric`** | Executes deterministic clinical formulas for all **60/60** validated calculators & screeners (WHO-APAC BMI/TDEE, CKD-EPI 2021 eGFR, KFRE, FIB-4 & Bedogni FLI, AHA PREVENT 2024, Blood Pressure VNHA/ESC 7-day HBPM, HbA1c ADAG, Sampson-NIH 2020 Lipid, HOMA-IR/TyG, CBC/ANC, Lab Units SI/US, Ovulation, Due Date, Pregnancy GWG/Preeclampsia, Pediatric Fever Dosing, VN Vaccine Schedule, Thyroid TSH/FT4, AFib CHA2DS2-VA/HAS-BLED, Hepatitis B REACH-B/mPAGE-B, Cancer Screening Navigator, Herb-Drug Interactions, Asthma/COPD Control, Migraine MIDAS, Osteoporosis OSTA, Prostate IPSS, Senior FRAIL/STEADI, VN Sodium Tracker, Supplement UL, UV/SPF, Dry Eye DEQ-5, Oral Risk, Sore Throat Centor/FeverPAIN, PHQ-9/GAD-7/MDQ, AUDIT-C/BAC, Hybrid Symptom Triage, BHYT 51/2024, etc.) | `tool` *(required, 60 slugs)*, `inputs` *(required)*, `lang` |
+| 7 | **`get_clinical_methodology`** | Full clinical methodology dossier for any of the **60 tools** (formulas, Vietnam/WHO-APAC adaptations, cutoffs, clinical limitations, AI/OCR safeguards, `inputSchema`, example, citations) or omit `tool` to list all 60 | `tool` *(optional)*, `lang` |
+| 8 | **`get_health_quiz_methodology`** | Search, filter, or inspect deterministic scoring methodology across all **52 interactive health quizzes** (5 engines, 8 clinical clusters, score bands, clinical hard-caps, 115 emergency rules, `exclusions`, reviewer & citations) | `quiz` *(optional)*, `query`, `cluster`, `audience`, `limit`, `lang` |
+| 9 | **`calculate_vn_salary_benefits`** | Stateless 2026 Vietnam Salary, 5-bracket PIT, Healthcare Staff Allowances & BHXH calculator suite (**10 tools**) | `tool` *(required)*, `inputs`, `lang` (`vi\|en`) |
+| 10 | **`search_medical_directory`** | Search **134,700+** Vietnam hospitals, clinics, labs, pharmacies, vaccination centers & **5,900+ BHYT** 5-digit CSKCB codes across 34 post-2025 provinces (auto-maps 63 legacy provinces) | `query`, `province`, `facility_type`, `specialty`, `bhyt_only`, `international_only`, `lang`, `limit` |
+| 11 | **`search_healthcare_jobs`** | Search live Vietnam healthcare jobs, verified employers, 40 Standard JDs, interview Q&As & 2026 salary benchmarks | `query`, `track`, `category`, `sector`, `profession`, `city`, `province`, `license`, `includeKnowledge`, `lang`, `limit` |
+| 12 | **`get_career_knowledge_graph`** | Traverse Vietnam Healthcare Career Knowledge Graph (verified AI agents; use `search_healthcare_jobs` for open lookup) | `kind`, `slug`, `lang` |
 
 ---
 
-## 3. Live 10-Second Verification Test (`curl`)
+## 3. Public Methodology & Interactive Suite Links by Language (8 Live Languages)
 
-Test the live WHO Asia-Pacific BMI, BMR & TDEE calculator immediately — no API key required:
+Every clinical calculator and quiz links transparently to its public Evidence & Methodology Center in the exact matching language (`vi` uses root paths with no `/vi` prefix; other 7 languages use `/<lang>`):
 
+| Language | Clinical Tools (60) | Tools Methodology (60 Dossiers) | Health Quizzes (52) | Quizzes Methodology (52 Dossiers) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tiếng Việt (`vi`)** | [healthvietnam.com/tools](https://healthvietnam.com/tools) | [healthvietnam.com/tools/methodology](https://healthvietnam.com/tools/methodology) | [healthvietnam.com/quizzes](https://healthvietnam.com/quizzes) | [healthvietnam.com/quizzes/methodology](https://healthvietnam.com/quizzes/methodology) |
+| **English (`en`)** | [healthvietnam.com/en/tools](https://healthvietnam.com/en/tools) | [healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology) | [healthvietnam.com/en/quizzes](https://healthvietnam.com/en/quizzes) | [healthvietnam.com/en/quizzes/methodology](https://healthvietnam.com/en/quizzes/methodology) |
+| **简体中文 (`zh`)** | [healthvietnam.com/zh/tools](https://healthvietnam.com/zh/tools) | [healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology) | [healthvietnam.com/zh/quizzes](https://healthvietnam.com/zh/quizzes) | [healthvietnam.com/zh/quizzes/methodology](https://healthvietnam.com/zh/quizzes/methodology) |
+| **ภาษาไทย (`th`)** | [healthvietnam.com/th/tools](https://healthvietnam.com/th/tools) | [healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology) | [healthvietnam.com/th/quizzes](https://healthvietnam.com/th/quizzes) | [healthvietnam.com/th/quizzes/methodology](https://healthvietnam.com/th/quizzes/methodology) |
+| **Bahasa Indonesia (`id`)** | [healthvietnam.com/id/tools](https://healthvietnam.com/id/tools) | [healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology) | [healthvietnam.com/id/quizzes](https://healthvietnam.com/id/quizzes) | [healthvietnam.com/id/quizzes/methodology](https://healthvietnam.com/id/quizzes/methodology) |
+| **ພາສາລາວ (`lo`)** | [healthvietnam.com/lo/tools](https://healthvietnam.com/lo/tools) | [healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology) | [healthvietnam.com/lo/quizzes](https://healthvietnam.com/lo/quizzes) | [healthvietnam.com/lo/quizzes/methodology](https://healthvietnam.com/lo/quizzes/methodology) |
+| **ភាសាខ្មែរ (`km`)** | [healthvietnam.com/km/tools](https://healthvietnam.com/km/tools) | [healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology) | [healthvietnam.com/km/quizzes](https://healthvietnam.com/km/quizzes) | [healthvietnam.com/km/quizzes/methodology](https://healthvietnam.com/km/quizzes/methodology) |
+| **မြန်မာဘာသာ (`my`)** | [healthvietnam.com/my/tools](https://healthvietnam.com/my/tools) | [healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology) | [healthvietnam.com/my/quizzes](https://healthvietnam.com/my/quizzes) | [healthvietnam.com/my/quizzes/methodology](https://healthvietnam.com/my/quizzes/methodology) |
+
+> Per-item public methodology URL pattern: `https://healthvietnam.com[/<lang>]/tools/methodology/<tool-slug>` and `https://healthvietnam.com[/<lang>]/quizzes/methodology/<quiz-slug>`.
+
+---
+
+## 4. Live Verification Examples (`curl`)
+
+### A. Calculate Clinical Metric (e.g. Pediatric Fever Dosing or WHO-APAC BMI)
 ```bash
 curl -sS -X POST https://healthvietnam.com/mcp \
   -H "Content-Type: application/json" \
@@ -90,64 +117,64 @@ curl -sS -X POST https://healthvietnam.com/mcp \
     "params": {
       "name": "calculate_health_metric",
       "arguments": {
-        "tool": "bmi",
+        "tool": "pediatric-fever-dosing",
         "lang": "en",
-        "inputs": {
-          "sex": "male",
-          "age": 34,
-          "heightCm": 172,
-          "weightKg": 70,
-          "activityFactor": 1.375
-        }
+        "inputs": { "weightKg": 12, "ageMonths": 24, "tempC": 39.0 }
       }
     }
   }'
 ```
 
-### Verified Sample Output
-```json
-{
-  "ok": true,
-  "tool": "bmi",
-  "result": {
-    "bmi": 23.7,
-    "category": "overweight",
-    "severity": "warn",
-    "bmr": 1610,
-    "tdee": 2214,
-    "deficitKcal": 1814,
-    "healthyMinKg": 54.7,
-    "healthyMaxKg": 67.7
-  },
-  "metadata": {
-    "formulaVersion": "1.2.0",
-    "lastMedicalReview": "2026-11-25",
-    "clinicalStandard": "WHO Asia-Pacific & international clinical guidelines",
-    "canonicalUrl": "https://healthvietnam.com/en/tools/bmi",
-    "methodologyUrl": "https://healthvietnam.com/en/tools/methodology"
-  }
-}
+### B. Recommend Calculators from Lab Keys (`TSH`, `FT4`, `Creatinine`, `HbA1c`)
+```bash
+curl -sS -X POST https://healthvietnam.com/mcp \
+  -H "Content-Type: application/json" \
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 2,
+    "method": "tools/call",
+    "params": {
+      "name": "recommend_clinical_tools",
+      "arguments": {
+        "lab_keys": ["tsh", "ft4", "creatinine", "hba1c"],
+        "lang": "en",
+        "limit": 5
+      }
+    }
+  }'
 ```
-Notice how a BMI of `23.7` is accurately flagged as **`overweight`** under **WHO Asia-Pacific cutoffs (≥ 23.0)** rather than missed by Western cutoffs (≥ 25.0), and returns the canonical URL directly for reader verification.
+
+### C. Search 52 Interactive Health Quiz Methodologies
+```bash
+curl -sS -X POST https://healthvietnam.com/mcp \
+  -H "Content-Type: application/json" \
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "tools/call",
+    "params": {
+      "name": "get_health_quiz_methodology",
+      "arguments": {
+        "query": "gout",
+        "lang": "vi",
+        "limit": 5
+      }
+    }
+  }'
+```
 
 ---
 
-## 4. Pair With the 5 Installable Agent Skills
+## 5. Browser WebMCP Support
 
-For best clinical accuracy, red-flag screening, and citation formatting, pair this Remote MCP server with the 5 ready-to-use `SKILL.md` playbooks in [`skills/`](../skills/README.md):
-- [`medical-qa-research`](../skills/medical-qa-research/SKILL.md)
-- [`lab-result-interpreter`](../skills/lab-result-interpreter/SKILL.md)
-- [`nutrition-and-diet-planner`](../skills/nutrition-and-diet-planner/SKILL.md)
-- [`maternal-and-family-wellness`](../skills/maternal-and-family-wellness/SKILL.md)
-- [`sea-multilingual-health-navigator`](../skills/sea-multilingual-health-navigator/SKILL.md)
+When visiting `https://healthvietnam.com` in a WebMCP-enabled browser (`navigator.modelContext` / `document.modelContext`), the site automatically registers read-only client-side tools including `get_page_context`, `list_health_calculators` (60 tools), `list_health_quizzes` (52 searchable quizzes), `calculate_health_metric` (60/60 private in-browser), `search_articles`, `read_article`, and `get_article_evidence`.
 
 ---
 
-## Usage & Safety Policy
+## 6. Medical Safety & Zero-PHI Notice
 
-- **Read-only & Interactive Use Only:** This public MCP server is designed for real-time interactive Q&A, clinical calculation, and educational citation. Automated bulk harvesting or scraping is prohibited.
-- **Medical Disclaimer:** All outputs are strictly for informational and educational reference and do not replace evaluation, diagnosis, or prescription by a licensed clinician.
+All calculations and quiz scoring dossiers returned via `https://healthvietnam.com/mcp` are strictly educational, stateless, and Zero-PHI (no personal health inputs are stored). Never use outputs to diagnose or prescribe; escalate acute emergency red flags (chest pain, stroke signs, severe dyspnea, anaphylaxis, suicidal crisis, neonatal fever/hypothermia, BP >= 180/120 mmHg with symptoms) to immediate emergency care (`115` in Vietnam).
 
 ---
 
-[← Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [41 Web Calculators](../HEALTH-CALCULATORS.md)
+[Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [Tools Methodology (EN)](https://healthvietnam.com/en/tools/methodology) · [Quizzes Methodology (EN)](https://healthvietnam.com/en/quizzes/methodology)

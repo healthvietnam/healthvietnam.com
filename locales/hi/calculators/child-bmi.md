@@ -3,9 +3,10 @@
 > Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/child-bmi**](https://healthvietnam.com/en/tools/child-bmi)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Pediatrics & Child Growth
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -35,12 +36,14 @@ WHO 2006 sets a prescriptive international standard based on breastfed infants a
 ## Related Free Clinical Calculators
 
 - [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) — [Open free calculator](https://healthvietnam.com/en/tools/child-milestones)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/en/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/en/tools/pediatric-fever-dosing)
 
 ---
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/child-bmi.md) ([Web](https://healthvietnam.com/tools/child-bmi)) · **English** · [简体中文](../../zh/calculators/child-bmi.md) ([Web](https://healthvietnam.com/zh/tools/child-bmi)) · [ภาษาไทย](../../th/calculators/child-bmi.md) ([Web](https://healthvietnam.com/th/tools/child-bmi)) · [Bahasa Indonesia](../../id/calculators/child-bmi.md) ([Web](https://healthvietnam.com/id/tools/child-bmi)) · [ພາສາລາວ](../../lo/calculators/child-bmi.md) ([Web](https://healthvietnam.com/lo/tools/child-bmi)) · [ភាសាខ្មែរ](../../km/calculators/child-bmi.md) ([Web](https://healthvietnam.com/km/tools/child-bmi)) · [မြန်မာဘာသာ](../../my/calculators/child-bmi.md) ([Web](https://healthvietnam.com/my/tools/child-bmi))
+[Tiếng Việt](../../vi/calculators/child-bmi.md) ([Web](https://healthvietnam.com/tools/child-bmi)) · [English](../../en/calculators/child-bmi.md) ([Web](https://healthvietnam.com/en/tools/child-bmi)) · [简体中文](../../zh/calculators/child-bmi.md) ([Web](https://healthvietnam.com/zh/tools/child-bmi)) · [ภาษาไทย](../../th/calculators/child-bmi.md) ([Web](https://healthvietnam.com/th/tools/child-bmi)) · [Bahasa Indonesia](../../id/calculators/child-bmi.md) ([Web](https://healthvietnam.com/id/tools/child-bmi)) · [ພາສາລາວ](../../lo/calculators/child-bmi.md) ([Web](https://healthvietnam.com/lo/tools/child-bmi)) · [ភាសាខ្មែរ](../../km/calculators/child-bmi.md) ([Web](https://healthvietnam.com/km/tools/child-bmi)) · [မြန်မာဘာသာ](../../my/calculators/child-bmi.md) ([Web](https://healthvietnam.com/my/tools/child-bmi))
 
 ---
 
@@ -50,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to HI Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-bmi)
+[60 Free Health Calculators](./README.md) · [Back to हिन्दी Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-bmi)

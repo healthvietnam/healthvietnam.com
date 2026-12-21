@@ -1,54 +1,57 @@
-# ເຄື່ອງມືກວດອາການ ແລະ ແຍກລະດັບຄວາມຮີບດ່ວນ 4 ລະດັບ (16 ເສັ້ນທາງ)
+# Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)
 
-> 16 ເສັ້ນທາງແຍກອາການເດັກ ແລະ ຜູ້ໃຫຍ່ ເພື່ອກວດຈັບສັນຍານສຸກເສີນ ແລະ ແນວທາງດູແລຢູ່ເຮືອນ.
+> 16 formally verified pediatric & adult symptom triage pathways with step-1 emergency red-flag gating and safety-netting return precautions.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/symptom-checker**](https://healthvietnam.com/lo/tools/symptom-checker)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຈັດລະດັບອາການ ແລະ ການປ້ອງກັນ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/symptom-checker**](https://healthvietnam.com/lo/tools/symptom-checker)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Symptoms & Allergy Triage
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "symptom-checker"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-Educational triage support only — not a medical diagnosis. Call emergency services immediately for severe or rapidly worsening symptoms.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
+
+Educational triage support only, not a medical diagnosis. Call emergency services immediately for severe or rapidly worsening symptoms.
+
+---
+
+## Primary Clinical References
 
 - [AAFP FamilyDoctor Symptom Flowcharts](https://familydoctor.org/your-health-resources/health-tools/symptom-checker/)
-- [Bộ Y tế Việt Nam — Phác đồ Chẩn đoán & Điều trị](https://moh.gov.vn/)
+- [Bộ Y tế Việt Nam: Phác đồ Chẩn đoán & Điều trị](https://moh.gov.vn/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Does this replace a doctor?
 
-No — it identifies emergency red flags and guides when to seek care.
+No. It identifies emergency red flags and guides when to seek care.
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແຜນທີ່ອາການແພ້ 7 ລະບົບ ແລະ ກວດຈັບພາວະແພ້ຮຸນແຮງ (WAO 2020)](./allergy-navigator.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/allergy-navigator)
-- [ທີ່ປຶກສາພະຍາດຕາມລະດູການຫວຽດນາມ (ໄຂ້ຫວັດໃຫຍ່ · ໄຂ້ຍຸງລາຍ · RSV · HFMD)](./seasonal-disease-advisor.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/seasonal-disease-advisor)
+- [7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)](./allergy-navigator.md) — [Open free calculator](https://healthvietnam.com/lo/tools/allergy-navigator)
+- [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./seasonal-disease-advisor.md) — [Open free calculator](https://healthvietnam.com/lo/tools/seasonal-disease-advisor)
+- [Migraine & Headache Triage (ICHD-3, SNOOP10 & MOH Counter)](./migraine-headache-triage.md) — [Open free calculator](https://healthvietnam.com/lo/tools/migraine-headache-triage)
+- [Sore Throat Strep Probability (Modified Centor / McIsaac Score)](./sore-throat-centor.md) — [Open free calculator](https://healthvietnam.com/lo/tools/sore-throat-centor)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/tools/symptom-checker)) · [English](../../en/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/en/tools/symptom-checker)) · [简体中文](../../zh/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/zh/tools/symptom-checker)) · [ภาษาไทย](../../th/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/th/tools/symptom-checker)) · [Bahasa Indonesia](../../id/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/id/tools/symptom-checker)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/km/tools/symptom-checker)) · [မြန်မာဘာသာ](../../my/calculators/symptom-checker.md) ([Web](https://healthvietnam.com/my/tools/symptom-checker))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/symptom-checker)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/symptom-checker)

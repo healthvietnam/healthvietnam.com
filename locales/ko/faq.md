@@ -1,9 +1,9 @@
 # 자주 묻는 질문 — Health Vietnam (한국어)
 
-> Health Vietnam(healthvietnam.com)은 28개 임상 진료과·건강 분야, 131개 하위 주제, 961개 A–Z 색인, 8개 언어 102만 페이지 이상을 제공하는 근거 기반 건강 정보 라이브러리입니다. WHO 아시아-태평양 기준을 반영한 16종 무료 브라우저 전용 계산기와 무인증 Remote MCP 서버(5개 AI Agent Skills 포함)를 제공합니다.
+> Health Vietnam(healthvietnam.com)은 28개 임상 진료과·건강 분야, 131개 하위 주제, 961개 A–Z 색인, 8개 언어 102만 페이지 이상을 제공하는 근거 기반 건강 정보 라이브러리입니다. WHO 아시아-태평양 기준을 반영한 60종 무료 브라우저 전용 계산기와 무인증 Remote MCP 서버(5개 AI Agent Skills 포함)를 제공합니다.
 
-- **최종 업데이트:** 2026-12-14
-- **HealthVietnam.com에서 보기:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
+- **최종 업데이트:** 2026-12-21
+- **HealthVietnam.com에서 보기:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [60 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 16종 계산기에 입력한 건강 수치가 서버에 저장되나요?
+## 60종 계산기에 입력한 건강 수치가 서버에 저장되나요?
 
 아니요. 모든 계산기는 로그인 없이 브라우저에서 100% 로컬 처리되며 개인 수치가 외부 서버로 전송되지 않습니다.
 

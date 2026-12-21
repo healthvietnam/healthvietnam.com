@@ -1,30 +1,31 @@
-# 糖化血红蛋白 HbA1c ↔ 平均血糖（eAG）换算器
+# HbA1c ↔ Average Blood Glucose (eAG) Converter
 
-> 依据临床 ADAG 公式，在糖化血红蛋白 HbA1c（%）、IFCC（mmol/mol）、mg/dL 与 mmol/L 之间即时双向换算。
+> Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/hba1c**](https://healthvietnam.com/zh/tools/hba1c)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.2.0` · **最后更新:** 2026-12-14
-- **Category:** 心血管与代谢评估
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/hba1c**](https://healthvietnam.com/zh/tools/hba1c)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "hba1c"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-贫血、近期失血或输血、血红蛋白病（如地中海贫血）、晚期慢性肾病或妊娠期可能导致 HbA1c 结果不准确，不可用于自我诊断。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
+
+HbA1c may be unreliable in anemia, recent transfusion, hemoglobinopathies (e.g. thalassemia), advanced CKD, or pregnancy.
+
+---
+
+## Primary Clinical References
 
 - [ADA ADAG Study (Nathan et al., Diabetes Care 2008)](https://pubmed.ncbi.nlm.nih.gov/18540046/)
 - [CDC A1C Test Reference Ranges](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Does a single HbA1c ≥ 6.5% diagnose diabetes?
 
@@ -32,25 +33,25 @@ No single test should be used for self-diagnosis; physicians typically confirm w
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [血脂四项解读器（Non-HDL、TC/HDL 与 Friedewald LDL）](./lipid.md) — [立即免费计算](https://healthvietnam.com/zh/tools/lipid)
-- [血压分级、平均动脉压（MAP）与脉压评估器](./blood-pressure.md) — [立即免费计算](https://healthvietnam.com/zh/tools/blood-pressure)
-- [10 年心血管风险计算器（AHA PREVENT™ 2024）](./cardio-prevent.md) — [立即免费计算](https://healthvietnam.com/zh/tools/cardio-prevent)
-- [胰岛素抵抗指数计算器（HOMA-IR 与 TyG 指数）](./homa-ir.md) — [立即免费计算](https://healthvietnam.com/zh/tools/homa-ir)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/zh/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/zh/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/zh/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/zh/tools/homa-ir)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/hba1c.md) ([Web](https://healthvietnam.com/tools/hba1c)) · [English](../../en/calculators/hba1c.md) ([Web](https://healthvietnam.com/en/tools/hba1c)) · **简体中文** · [ภาษาไทย](../../th/calculators/hba1c.md) ([Web](https://healthvietnam.com/th/tools/hba1c)) · [Bahasa Indonesia](../../id/calculators/hba1c.md) ([Web](https://healthvietnam.com/id/tools/hba1c)) · [ພາສາລາວ](../../lo/calculators/hba1c.md) ([Web](https://healthvietnam.com/lo/tools/hba1c)) · [ភាសាខ្មែរ](../../km/calculators/hba1c.md) ([Web](https://healthvietnam.com/km/tools/hba1c)) · [မြန်မာဘာသာ](../../my/calculators/hba1c.md) ([Web](https://healthvietnam.com/my/tools/hba1c))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/hba1c)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/hba1c)

@@ -1,46 +1,57 @@
-# दैनिक जल आवश्यकता और 90-मिनट स्लीप साइकिल प्लानर
+# Daily Hydration & 90-Minute Sleep Cycle Planner
 
-> वजन, गतिविधि और मौसम के अनुसार पानी की मात्रा व 90-मिनट नींद चक्र के अनुसार सोने-जागने का सही समय।
+> Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles.
 
-- **ऑनलाइन गणना करें:** [**https://healthvietnam.com/en/tools/sleep**](https://healthvietnam.com/en/tools/sleep)
-- **अंतिम चिकित्सा समीक्षा:** 2026-11-25 · **फॉर्मूला संस्करण:** `v1.1.0` · **अंतिम अपडेट:** 2026-12-14
-- **क्लिनिकल सूत्र और प्रमाण:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/sleep**](https://healthvietnam.com/en/tools/sleep)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "sleep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% आपके ब्राउज़र में गणना — कोई लॉगिन आवश्यक नहीं और कोई व्यक्तिगत स्वास्थ्य डेटा सर्वर पर नहीं भेजा जाता।
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## चिकित्सीय सीमा और सावधानियां
+## Clinical Scope & Limitations
 
 People with heart failure, advanced kidney disease, or physician-ordered fluid restrictions should follow individualized medical advice.
 
 ---
 
-## प्राथमिक चिकित्सा दिशानिर्देश और संदर्भ
+## Primary Clinical References
 
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
 ---
 
-## संबंधित निःशुल्क स्वास्थ्य कैलकुलेटर
+## Frequently Asked Questions
 
-- [व्यायाम कैलोरी (MET 2024) और 5 हार्ट रेट ज़ोन](./exercise-calories.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/exercise-calories)
-- [प्रसव की संभावित तिथि (Due Date) और गर्भावस्था सप्ताह](./due-date.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/due-date)
-- [ओव्यूलेशन और फर्टाइल विंडो (6 दिन) कैलकुलेटर](./ovulation.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/ovulation)
+### Why add 15 minutes to bedtime calculations?
 
----
-
-## अन्य भाषाओं में पढ़ें (15 भाषाएं)
-
-[Tiếng Việt](../../vi/calculators/sleep.md) · [English](../../en/calculators/sleep.md) · [简体中文](../../zh/calculators/sleep.md) · [ភាសាខ្មែរ](../../km/calculators/sleep.md) · [ພາສາລາວ](../../lo/calculators/sleep.md) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) · [ภาษาไทย](../../th/calculators/sleep.md) · [Bahasa Indonesia](../../id/calculators/sleep.md) · [Русский](../../ru/calculators/sleep.md) · [Português](../../pt/calculators/sleep.md) · [Français](../../fr/calculators/sleep.md) · [Deutsch](../../de/calculators/sleep.md) · [日本語](../../ja/calculators/sleep.md) · [한국어](../../ko/calculators/sleep.md) · **हिन्दी**
+Healthy adults typically take about 10–20 minutes (average 15 minutes) to fall asleep after getting into bed.
 
 ---
 
-## चिकित्सा अस्वीकरण
+## Related Free Clinical Calculators
 
-इस निर्देशिका और HealthVietnam.com पर दी गई जानकारी केवल स्वास्थ्य शिक्षा और सामान्य संदर्भ के लिए है। यह किसी योग्य डॉक्टर की सलाह, निदान या उपचार का विकल्प नहीं है। आपातकालीन स्थिति में तुरंत चिकित्सा सहायता लें।
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-[← 41 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/sleep)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/sleep.md) ([Web](https://healthvietnam.com/tools/sleep)) · [English](../../en/calculators/sleep.md) ([Web](https://healthvietnam.com/en/tools/sleep)) · [简体中文](../../zh/calculators/sleep.md) ([Web](https://healthvietnam.com/zh/tools/sleep)) · [ภาษาไทย](../../th/calculators/sleep.md) ([Web](https://healthvietnam.com/th/tools/sleep)) · [Bahasa Indonesia](../../id/calculators/sleep.md) ([Web](https://healthvietnam.com/id/tools/sleep)) · [ພາສາລາວ](../../lo/calculators/sleep.md) ([Web](https://healthvietnam.com/lo/tools/sleep)) · [ភាសាខ្មែរ](../../km/calculators/sleep.md) ([Web](https://healthvietnam.com/km/tools/sleep)) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) ([Web](https://healthvietnam.com/my/tools/sleep))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to हिन्दी Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/sleep)

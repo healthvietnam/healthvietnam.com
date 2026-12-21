@@ -1,30 +1,31 @@
-# 7 大部位过敏症状导航与过敏性休克识别器（WAO 2020）
+# 7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)
 
-> 跨 7 大部位多症状过敏排查，依据 WAO 2020 标准即时识别危及生命的过敏性休克风险。
+> Select multiple symptoms across 7 body zones with automatic WAO 2020 multi-organ anaphylaxis alerting and condition matching.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/allergy-navigator**](https://healthvietnam.com/zh/tools/allergy-navigator)
-- **最近医学审校:** 2026-12-14 · **公式版本:** `v2.0.0` · **最后更新:** 2026-12-14
-- **Category:** 症状分诊与季节性防护
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/allergy-navigator**](https://healthvietnam.com/zh/tools/allergy-navigator)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Symptoms & Allergy Triage
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "allergy-navigator"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 适用范围与临床局限
+## Clinical Scope & Limitations
 
 For suspected anaphylaxis, administer intramuscular epinephrine and call emergency services immediately.
 
 ---
 
-## 主要临床参考文献
+## Primary Clinical References
 
 - [WAO 2020 Anaphylaxis Guidance](https://pubmed.ncbi.nlm.nih.gov/33204386/)
 - [AAAAI Virtual Allergist](https://allergist.aaaai.org/virtual-allergist/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### When is an allergic reaction anaphylaxis?
 
@@ -32,23 +33,25 @@ Airway/shock involvement or acute involvement of ≥2 organ systems.
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [临床症状自查与 4 级安全分诊器（16 条儿科与成人路径）](./symptom-checker.md) — [立即免费计算](https://healthvietnam.com/zh/tools/symptom-checker)
-- [越南季节性疾病鉴别顾问（流感 · 登革热 · RSV · 手足口病）](./seasonal-disease-advisor.md) — [立即免费计算](https://healthvietnam.com/zh/tools/seasonal-disease-advisor)
+- [Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)](./symptom-checker.md) — [Open free calculator](https://healthvietnam.com/zh/tools/symptom-checker)
+- [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./seasonal-disease-advisor.md) — [Open free calculator](https://healthvietnam.com/zh/tools/seasonal-disease-advisor)
+- [Migraine & Headache Triage (ICHD-3, SNOOP10 & MOH Counter)](./migraine-headache-triage.md) — [Open free calculator](https://healthvietnam.com/zh/tools/migraine-headache-triage)
+- [Sore Throat Strep Probability (Modified Centor / McIsaac Score)](./sore-throat-centor.md) — [Open free calculator](https://healthvietnam.com/zh/tools/sore-throat-centor)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/tools/allergy-navigator)) · [English](../../en/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/en/tools/allergy-navigator)) · **简体中文** · [ภาษาไทย](../../th/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/th/tools/allergy-navigator)) · [Bahasa Indonesia](../../id/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/id/tools/allergy-navigator)) · [ພາສາລາວ](../../lo/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/lo/tools/allergy-navigator)) · [ភាសាខ្មែរ](../../km/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/km/tools/allergy-navigator)) · [မြန်မာဘာသာ](../../my/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/my/tools/allergy-navigator))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/allergy-navigator)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/allergy-navigator)

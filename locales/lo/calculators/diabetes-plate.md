@@ -1,30 +1,31 @@
-# ເຄື່ອງມືຈັດຈານອາຫານເບົາຫວານ ແລະ ຄິດໄລ່ພາລະນ້ຳຕານ (GI/GL)
+# Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder
 
-> ຄິດໄລ່ພາລະນ້ຳຕານ (GL), ຄາໂບໄຮເດຣດສຸດທິ ແລະ ຄວາມສົມດຸນຈານອາຫານ 50/25/25 ພ້ອມຄຳແນະນຳປ່ຽນເມນູ.
+> Build balanced 50/25/25 meals with Vietnamese staples & tropical fruits, calculate exact Net Carb & Glycemic Load (GL), and get practical Smart Swaps, with no login required.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/diabetes-plate**](https://healthvietnam.com/lo/tools/diabetes-plate)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ເຄື່ອງມືດູແລສຸຂະພາບ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/diabetes-plate**](https://healthvietnam.com/lo/tools/diabetes-plate)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "diabetes-plate"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Individual glycemic response varies; insulin users should follow clinician-prescribed carb counting.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [Atkinson et al., Am J Clin Nutr 2021 (GI/GL Tables)](https://pubmed.ncbi.nlm.nih.gov/34258626/)
 - [ADA Diabetes Plate Method](https://diabetesfoodhub.org/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### What is a good Meal GL target?
 
@@ -32,25 +33,25 @@ Aiming for ≤25 GL per main meal alongside non-starchy vegetables and lean prot
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ຄ່າປະກັນສຸຂະພາບ ແລະ ສິດທິປະໂຫຍດ BHYT ຫວຽດນາມ](./bhyt-calculator.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/bhyt-calculator)
-- [ເຄື່ອງຄິດໄລ່ປະລິມານແຄລຊຽມ ແລະ ສຸຂະພາບກະດູກ (NIN / IOF)](./calcium-bone.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/calcium-bone)
-- [ເຄື່ອງມືກະກຽມຄຳຖາມ ແລະ ໃບສະຫຼຸບສຳລັບພົບແພດ (AHRQ + NIA)](./doctor-visit-prep.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/doctor-visit-prep)
-- [ເຄື່ອງປະເມີນສຽງສົດ (Web Audio) ແລະ ຄິດໄລ່ລະດັບສຽງປອດໄພ NIOSH 3 dB](./noise-exposure.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/noise-exposure)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/lo/tools/bhyt-calculator)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/lo/tools/calcium-bone)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/lo/tools/doctor-visit-prep)
+- [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) — [Open free calculator](https://healthvietnam.com/lo/tools/noise-exposure)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/tools/diabetes-plate)) · [English](../../en/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/en/tools/diabetes-plate)) · [简体中文](../../zh/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/zh/tools/diabetes-plate)) · [ภาษาไทย](../../th/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/th/tools/diabetes-plate)) · [Bahasa Indonesia](../../id/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/id/tools/diabetes-plate)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/km/tools/diabetes-plate)) · [မြန်မာဘာသာ](../../my/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/my/tools/diabetes-plate))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-plate)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-plate)

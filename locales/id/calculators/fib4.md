@@ -1,30 +1,32 @@
-# Kalkulator Indeks Fibrosis Hati FIB-4 & Rasio AST/ALT
+# FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator
 
-> Hitung skor fibrosis hati non-invasif FIB-4 dan rasio AST/ALT dari usia, AST, ALT, dan jumlah trombosit.
+> Calculate non-invasive FIB-4 liver fibrosis score (Sterling 2006), AST/ALT ratio, and Fatty Liver Index (FLI, Bedogni 2006) from age, AST, ALT, platelets, BMI, waist, GGT, and triglycerides.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/fib4**](https://healthvietnam.com/id/tools/fib4)
-- **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Analisis Hasil Lab
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/fib4**](https://healthvietnam.com/id/tools/fib4)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "fib4"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Paling tervalidasi untuk usia 35–65 tahun (batas risiko rendah bergeser ke < 2,0 untuk usia ≥ 65 tahun). Tidak menggantikan elastografi (FibroScan) atau evaluasi dokter spesialis.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
+
+Best validated for ages 35–65 (cutoff shifts to < 2.0 for age ≥ 65). Does not replace elastography (FibroScan) or specialist evaluation.
+
+---
+
+## Primary Clinical References
 
 - [Sterling et al., Hepatology 2006 (FIB-4)](https://pubmed.ncbi.nlm.nih.gov/16729309/)
+- [Bedogni et al., BMC Gastroenterology 2006 (Fatty Liver Index - FLI)](https://pubmed.ncbi.nlm.nih.gov/17081293/)
 - [EASL–EASD–EASO MASLD Guidelines (2024)](https://pubmed.ncbi.nlm.nih.gov/38851997/)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### Which unit should I enter for Platelets (PLT)?
 
@@ -32,24 +34,25 @@ Enter platelets in 10⁹/L (G/L, e.g. 220). If your report lists 220,000 /µL, d
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Konverter Satuan Lab Medis (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/lab-units)
-- [Kalkulator Fungsi Ginjal eGFR (CKD-EPI 2021)](./egfr.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/egfr)
-- [Interpretasi Darah Lengkap (CBC) Dasar & Kalkulator ANC](./cbc.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/cbc)
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/id/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/id/tools/egfr)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/id/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/id/tools/thyroid-lab-interpreter)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/fib4.md) ([Web](https://healthvietnam.com/tools/fib4)) · [English](../../en/calculators/fib4.md) ([Web](https://healthvietnam.com/en/tools/fib4)) · [简体中文](../../zh/calculators/fib4.md) ([Web](https://healthvietnam.com/zh/tools/fib4)) · [ภาษาไทย](../../th/calculators/fib4.md) ([Web](https://healthvietnam.com/th/tools/fib4)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/fib4.md) ([Web](https://healthvietnam.com/lo/tools/fib4)) · [ភាសាខ្មែរ](../../km/calculators/fib4.md) ([Web](https://healthvietnam.com/km/tools/fib4)) · [မြန်မာဘာသာ](../../my/calculators/fib4.md) ([Web](https://healthvietnam.com/my/tools/fib4))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/fib4)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/fib4)

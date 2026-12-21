@@ -1,29 +1,30 @@
-# Kalkulator Hari Perkiraan Lahir (HPL) & Usia Kehamilan
+# Pregnancy Due Date & Gestational Age Calculator
 
-> Perkirakan hari perkiraan lahir (HPL), usia kehamilan saat ini (minggu + hari), trimester, dan jadwal kontrol lewat HPHT, IVF, atau USG.
+> Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/due-date**](https://healthvietnam.com/id/tools/due-date)
-- **Tinjauan medis terakhir:** 2026-11-25 · **Versi rumus:** `v1.1.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Gaya Hidup, Kebugaran & Kehamilan
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/due-date**](https://healthvietnam.com/id/tools/due-date)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "due-date"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Hanya perkiraan. Menurut ACOG, USG trimester pertama (panjang kepala-bokong/CRL) adalah metode paling akurat untuk menetapkan hari perkiraan lahir.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
 
-- [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the most accurate method for establishing due date.
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Primary Clinical References
+
+- [ACOG Committee Opinion No. 700: Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+
+---
+
+## Frequently Asked Questions
 
 ### Does a cycle shorter or longer than 28 days affect my due date?
 
@@ -31,24 +32,25 @@ Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Perencana Hidrasi Harian & Siklus Tidur 90 Menit](./sleep.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/sleep)
-- [Kalkulator Kalori Olahraga (MET) & 5 Zona Detak Jantung](./exercise-calories.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/exercise-calories)
-- [Kalkulator Ovulasi & Masa Subur](./ovulation.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/id/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/id/tools/exercise-calories)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/id/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/id/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/due-date.md) ([Web](https://healthvietnam.com/tools/due-date)) · [English](../../en/calculators/due-date.md) ([Web](https://healthvietnam.com/en/tools/due-date)) · [简体中文](../../zh/calculators/due-date.md) ([Web](https://healthvietnam.com/zh/tools/due-date)) · [ภาษาไทย](../../th/calculators/due-date.md) ([Web](https://healthvietnam.com/th/tools/due-date)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/due-date.md) ([Web](https://healthvietnam.com/lo/tools/due-date)) · [ភាសាខ្មែរ](../../km/calculators/due-date.md) ([Web](https://healthvietnam.com/km/tools/due-date)) · [မြန်မာဘာသာ](../../my/calculators/due-date.md) ([Web](https://healthvietnam.com/my/tools/due-date))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/due-date)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/due-date)

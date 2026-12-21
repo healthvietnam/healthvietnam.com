@@ -1,45 +1,56 @@
-# CBC ब्लड रिपोर्ट व्याख्या और ANC कैलकुलेटर
+# Basic CBC Marker Interpreter & ANC Calculator
 
-> आपकी लैब रिपोर्ट की संदर्भ सीमा को प्राथमिकता देते हुए CBC मानकों की समझ और ANC गणना।
+> Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC).
 
-- **ऑनलाइन गणना करें:** [**https://healthvietnam.com/en/tools/cbc**](https://healthvietnam.com/en/tools/cbc)
-- **अंतिम चिकित्सा समीक्षा:** 2026-11-25 · **फॉर्मूला संस्करण:** `v1.1.0` · **अंतिम अपडेट:** 2026-12-14
-- **क्लिनिकल सूत्र और प्रमाण:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/cbc**](https://healthvietnam.com/en/tools/cbc)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cbc"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% आपके ब्राउज़र में गणना — कोई लॉगिन आवश्यक नहीं और कोई व्यक्तिगत स्वास्थ्य डेटा सर्वर पर नहीं भेजा जाता।
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## चिकित्सीय सीमा और सावधानियां
+## Clinical Scope & Limitations
 
 Reference ranges vary by laboratory, age, sex, and pregnancy. Always prioritize your lab report's range and review results as a full panel with your doctor.
 
 ---
 
-## प्राथमिक चिकित्सा दिशानिर्देश और संदर्भ
+## Primary Clinical References
 
-- [MedlinePlus / NIH — Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
-
----
-
-## संबंधित निःशुल्क स्वास्थ्य कैलकुलेटर
-
-- [लैब यूनिट कनवर्टर (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/lab-units)
-- [किडनी फंक्शन eGFR कैलकुलेटर (CKD-EPI 2021)](./egfr.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/egfr)
-- [लिवर फाइब्रोसिस FIB-4 और AST/ALT अनुपात कैलकुलेटर](./fib4.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/fib4)
+- [MedlinePlus / NIH: Complete Blood Count (CBC)](https://medlineplus.gov/lab-tests/complete-blood-count-cbc/)
 
 ---
 
-## अन्य भाषाओं में पढ़ें (15 भाषाएं)
+## Frequently Asked Questions
 
-[Tiếng Việt](../../vi/calculators/cbc.md) · [English](../../en/calculators/cbc.md) · [简体中文](../../zh/calculators/cbc.md) · [ភាសាខ្មែរ](../../km/calculators/cbc.md) · [ພາສາລາວ](../../lo/calculators/cbc.md) · [မြန်မာဘာသာ](../../my/calculators/cbc.md) · [ภาษาไทย](../../th/calculators/cbc.md) · [Bahasa Indonesia](../../id/calculators/cbc.md) · [Русский](../../ru/calculators/cbc.md) · [Português](../../pt/calculators/cbc.md) · [Français](../../fr/calculators/cbc.md) · [Deutsch](../../de/calculators/cbc.md) · [日本語](../../ja/calculators/cbc.md) · [한국어](../../ko/calculators/cbc.md) · **हिन्दी**
+### Why can I enter my own lab's reference range?
 
----
-
-## चिकित्सा अस्वीकरण
-
-इस निर्देशिका और HealthVietnam.com पर दी गई जानकारी केवल स्वास्थ्य शिक्षा और सामान्य संदर्भ के लिए है। यह किसी योग्य डॉक्टर की सलाह, निदान या उपचार का विकल्प नहीं है। आपातकालीन स्थिति में तुरंत चिकित्सा सहायता लें।
+Different analyzers and reagents have slightly different reference intervals; entering your lab's printed range ensures accurate comparison.
 
 ---
 
-[← 41 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/cbc)
+## Related Free Clinical Calculators
+
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
+
+---
+
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/cbc.md) ([Web](https://healthvietnam.com/tools/cbc)) · [English](../../en/calculators/cbc.md) ([Web](https://healthvietnam.com/en/tools/cbc)) · [简体中文](../../zh/calculators/cbc.md) ([Web](https://healthvietnam.com/zh/tools/cbc)) · [ภาษาไทย](../../th/calculators/cbc.md) ([Web](https://healthvietnam.com/th/tools/cbc)) · [Bahasa Indonesia](../../id/calculators/cbc.md) ([Web](https://healthvietnam.com/id/tools/cbc)) · [ພາສາລາວ](../../lo/calculators/cbc.md) ([Web](https://healthvietnam.com/lo/tools/cbc)) · [ភាសាខ្មែរ](../../km/calculators/cbc.md) ([Web](https://healthvietnam.com/km/tools/cbc)) · [မြန်မာဘာသာ](../../my/calculators/cbc.md) ([Web](https://healthvietnam.com/my/tools/cbc))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to हिन्दी Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cbc)

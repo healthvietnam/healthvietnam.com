@@ -1,46 +1,57 @@
-# 1日水分摂取量・90分睡眠サイクル計算ツール
+# Daily Hydration & 90-Minute Sleep Cycle Planner
 
-> 体重・活動量・気候に応じた水分目安と、90分周期に基づく最適な就寝・起床時刻を提案。
+> Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles.
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/sleep**](https://healthvietnam.com/en/tools/sleep)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.1.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/sleep**](https://healthvietnam.com/en/tools/sleep)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "sleep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 適用範囲と医学的留意事項
+## Clinical Scope & Limitations
 
 People with heart failure, advanced kidney disease, or physician-ordered fluid restrictions should follow individualized medical advice.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Primary Clinical References
 
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [運動消費カロリー（MET 2024）・5段階目標心拍数ゾーン](./exercise-calories.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/exercise-calories)
-- [出産予定日・妊娠週数計算ツール](./due-date.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/due-date)
-- [排卵日・妊娠しやすい期間（6日間）予測ツール](./ovulation.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/ovulation)
+### Why add 15 minutes to bedtime calculations?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/sleep.md) · [English](../../en/calculators/sleep.md) · [简体中文](../../zh/calculators/sleep.md) · [ភាសាខ្មែរ](../../km/calculators/sleep.md) · [ພາສາລາວ](../../lo/calculators/sleep.md) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) · [ภาษาไทย](../../th/calculators/sleep.md) · [Bahasa Indonesia](../../id/calculators/sleep.md) · [Русский](../../ru/calculators/sleep.md) · [Português](../../pt/calculators/sleep.md) · [Français](../../fr/calculators/sleep.md) · [Deutsch](../../de/calculators/sleep.md) · **日本語** · [한국어](../../ko/calculators/sleep.md) · [हिन्दी](../../hi/calculators/sleep.md)
+Healthy adults typically take about 10–20 minutes (average 15 minutes) to fall asleep after getting into bed.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/sleep)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/sleep.md) ([Web](https://healthvietnam.com/tools/sleep)) · [English](../../en/calculators/sleep.md) ([Web](https://healthvietnam.com/en/tools/sleep)) · [简体中文](../../zh/calculators/sleep.md) ([Web](https://healthvietnam.com/zh/tools/sleep)) · [ภาษาไทย](../../th/calculators/sleep.md) ([Web](https://healthvietnam.com/th/tools/sleep)) · [Bahasa Indonesia](../../id/calculators/sleep.md) ([Web](https://healthvietnam.com/id/tools/sleep)) · [ພາສາລາວ](../../lo/calculators/sleep.md) ([Web](https://healthvietnam.com/lo/tools/sleep)) · [ភាសាខ្មែរ](../../km/calculators/sleep.md) ([Web](https://healthvietnam.com/km/tools/sleep)) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) ([Web](https://healthvietnam.com/my/tools/sleep))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/sleep)

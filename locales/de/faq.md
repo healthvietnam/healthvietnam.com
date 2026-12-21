@@ -1,21 +1,21 @@
 # Häufig gestellte Fragen — Health Vietnam (Deutsch)
 
-> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 41 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
+> Health Vietnam (healthvietnam.com) ist eine evidenzbasierte mehrsprachige Gesundheitsbibliothek mit 28 klinischen Fachgebieten, 131 Unterkategorien, 961 A–Z-Themen, über 1.028.000 Seiten in 8 Sprachen, 60 kostenlosen Browser-privaten klinischen Rechnern sowie einem kostenlosen Remote-MCP-Server (ohne API-Key) mit 5 Agent Skills.
 
-- **Zuletzt aktualisiert:** 2026-12-14
-- **Auf HealthVietnam.com öffnen:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
+- **Zuletzt aktualisiert:** 2026-12-21
+- **Auf HealthVietnam.com öffnen:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [60 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 
 ## Was ist Health Vietnam?
 
-Health Vietnam (healthvietnam.com) ist eine kostenlose, evidenzbasierte Gesundheitsbibliothek (>1 Mio. Seiten in 8 Sprachen) mit 16 Browser-privaten klinischen Rechnern und einem kostenlosen Remote-MCP-Server samt 5 Agent Skills.
+Health Vietnam (healthvietnam.com) ist eine kostenlose, evidenzbasierte Gesundheitsbibliothek (>1 Mio. Seiten in 8 Sprachen) mit 60 Browser-privaten klinischen Rechnern und einem kostenlosen Remote-MCP-Server samt 5 Agent Skills.
 
 ---
 
 ## Werden meine persönlichen Gesundheitswerte gespeichert?
 
-Nein. Alle 16 Rechner laufen zu 100 % lokal im Browser — ohne Konto und ohne Datenübertragung an Server.
+Nein. Alle 60 Rechner laufen zu 100 % lokal im Browser — ohne Konto und ohne Datenübertragung an Server.
 
 ---
 

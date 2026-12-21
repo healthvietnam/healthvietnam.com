@@ -1,11 +1,12 @@
-# Irritable Bowel Syndrome (IBS) Screener — Rome IV & Bristol
+# Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)
 
 > Screen IBS via Rome IV criteria, classify IBS-C/D/M/U by Bristol stool proportions, and flag 7 GI alarm features.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/ibs-screening**](https://healthvietnam.com/en/tools/ibs-screening)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
-- **Category:** Clinical Risk Screening
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "ibs-screening"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -38,13 +39,12 @@ No, though alarm symptoms must always be ruled out.
 - [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/en/tools/kidney-risk)
 - [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/en/tools/colorectal-cancer-risk)
 - [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/en/tools/hearing-check)
-- [Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)](./menopause-map.md) — [Open free calculator](https://healthvietnam.com/en/tools/menopause-map)
 
 ---
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/tools/ibs-screening)) · **English** · [简体中文](../../zh/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/zh/tools/ibs-screening)) · [ภาษาไทย](../../th/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/th/tools/ibs-screening)) · [Bahasa Indonesia](../../id/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/id/tools/ibs-screening)) · [ພາສາລາວ](../../lo/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/lo/tools/ibs-screening)) · [ភាសាខ្មែរ](../../km/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/km/tools/ibs-screening)) · [မြန်မာဘာသာ](../../my/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/my/tools/ibs-screening))
+[Tiếng Việt](../../vi/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/tools/ibs-screening)) · [English](../../en/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/en/tools/ibs-screening)) · [简体中文](../../zh/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/zh/tools/ibs-screening)) · [ภาษาไทย](../../th/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/th/tools/ibs-screening)) · [Bahasa Indonesia](../../id/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/id/tools/ibs-screening)) · [ພາສາລາວ](../../lo/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/lo/tools/ibs-screening)) · [ភាសាខ្មែរ](../../km/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/km/tools/ibs-screening)) · [မြန်မာဘာသာ](../../my/calculators/ibs-screening.md) ([Web](https://healthvietnam.com/my/tools/ibs-screening))
 
 ---
 
@@ -54,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to DE Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/ibs-screening)
+[60 Free Health Calculators](./README.md) · [Back to Deutsch Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/ibs-screening)

@@ -1,30 +1,31 @@
-# 运动消耗热量（MET）与 5 级目标心率区间计算器
+# Exercise Calories Burned (MET) & Heart Rate Zones
 
-> 基于 2024 年身体活动 MET 指南估算跑步、羽毛球、游泳等运动热量消耗，并计算个性化 5 级目标心率区间。
+> Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka).
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/exercise-calories**](https://healthvietnam.com/zh/tools/exercise-calories)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 生活方式、运动与孕产
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/exercise-calories**](https://healthvietnam.com/zh/tools/exercise-calories)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "exercise-calories"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-结果为人群平均估算值。服用 β 受体阻滞剂或患有心脏疾病会影响心率反应，请咨询医生确定安全的训练心率区间。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
+
+Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response; consult your physician for safe training zones.
+
+---
+
+## Primary Clinical References
 
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### Which heart rate zone is best for fat burning and endurance?
 
@@ -32,24 +33,25 @@ Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower i
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [每日饮水量与 90 分钟睡眠周期规划器](./sleep.md) — [立即免费计算](https://healthvietnam.com/zh/tools/sleep)
-- [预产期与当前孕周计算器](./due-date.md) — [立即免费计算](https://healthvietnam.com/zh/tools/due-date)
-- [排卵日与易孕窗口期预测计算器](./ovulation.md) — [立即免费计算](https://healthvietnam.com/zh/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/zh/tools/sleep)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/zh/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/zh/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/zh/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/tools/exercise-calories)) · [English](../../en/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/en/tools/exercise-calories)) · **简体中文** · [ภาษาไทย](../../th/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/th/tools/exercise-calories)) · [Bahasa Indonesia](../../id/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/id/tools/exercise-calories)) · [ພາສາລາວ](../../lo/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/lo/tools/exercise-calories)) · [ភាសាខ្មែរ](../../km/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/km/tools/exercise-calories)) · [မြန်မာဘာသာ](../../my/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/my/tools/exercise-calories))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/exercise-calories)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/exercise-calories)

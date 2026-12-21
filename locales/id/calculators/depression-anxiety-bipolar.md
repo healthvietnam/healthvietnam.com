@@ -1,23 +1,24 @@
-# Skrining Depresi (PHQ-9), Kecemasan (GAD-7) & Bipolar (MDQ)
+# Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener
 
-> Skrining kesehatan mental 100% anonim menggunakan PHQ-9 (deteksi krisis Q9), GAD-7, dan MDQ.
+> Validated PHQ-9, GAD-7, and MDQ mental health screeners running 100% privately in your browser with immediate crisis support guidance.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/depression-anxiety-bipolar**](https://healthvietnam.com/id/tools/depression-anxiety-bipolar)
-- **Tinjauan medis terakhir:** 2026-12-14 · **Versi rumus:** `v2.0.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Kesehatan Mental & Perilaku
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/depression-anxiety-bipolar**](https://healthvietnam.com/id/tools/depression-anxiety-bipolar)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Mental & Behavioral Health
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "depression-anxiety-bipolar"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
-
----
-
-## Cakupan & Batasan Klinis
-
-Self-report screening tool only — not a psychiatric diagnosis. If you have thoughts of self-harm, call emergency services or your local crisis line immediately.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Referensi Klinis Utama
+## Clinical Scope & Limitations
+
+Self-report screening tool only, not a psychiatric diagnosis. If you have thoughts of self-harm, call emergency services or your local crisis line immediately.
+
+---
+
+## Primary Clinical References
 
 - [Kroenke et al., J Gen Intern Med 2001 (PHQ-9)](https://pubmed.ncbi.nlm.nih.gov/11556941/)
 - [Spitzer et al., Arch Intern Med 2006 (GAD-7)](https://pubmed.ncbi.nlm.nih.gov/16717171/)
@@ -25,7 +26,7 @@ Self-report screening tool only — not a psychiatric diagnosis. If you have tho
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### Does this mental health tool collect any personal data?
 
@@ -33,26 +34,25 @@ No. Every response is evaluated locally in browser RAM with zero server transmis
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Paket Alkohol: AUDIT-C, Kadar Alkohol Darah Watson (BAC) & Unit 10g](./alcohol-suite.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/alcohol-suite)
-- [Ketergantungan Nikotin (FTND), Pack-Years & Penghematan Berhenti Merokok](./nicotine-quit.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/nicotine-quit)
-- [Skrining Risiko Psikosis Dini (Kuesioner PQ-B 21 Butir)](./psychosis-screening.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/psychosis-screening)
-- [Skrining Adiksi Zat & Perilaku Anonim (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/substance-addiction)
-- [Skala Harga Diri Remaja & Dewasa Muda (Rosenberg RSES)](./teen-self-esteem.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/teen-self-esteem)
+- [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) — [Open free calculator](https://healthvietnam.com/id/tools/alcohol-suite)
+- [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/id/tools/nicotine-quit)
+- [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/id/tools/psychosis-screening)
+- [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/id/tools/substance-addiction)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/tools/depression-anxiety-bipolar)) · [English](../../en/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/en/tools/depression-anxiety-bipolar)) · [简体中文](../../zh/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/zh/tools/depression-anxiety-bipolar)) · [ภาษาไทย](../../th/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/th/tools/depression-anxiety-bipolar)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/lo/tools/depression-anxiety-bipolar)) · [ភាសាខ្មែរ](../../km/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/km/tools/depression-anxiety-bipolar)) · [မြန်မာဘာသာ](../../my/calculators/depression-anxiety-bipolar.md) ([Web](https://healthvietnam.com/my/tools/depression-anxiety-bipolar))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/depression-anxiety-bipolar)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/depression-anxiety-bipolar)

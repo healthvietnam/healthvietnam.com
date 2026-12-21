@@ -1,29 +1,30 @@
-# เครื่องคำนวณวันตกไข่และช่วงเวลาที่มีโอกาสตั้งครรภ์สูง
+# Ovulation & Fertile Window Calculator
 
-> ประเมินวันตกไข่ ช่วงเวลาที่มีโอกาสตั้งครรภ์สูง 6 วัน และวันที่ตรวจการตั้งครรภ์ได้เร็วที่สุด สำหรับรอบประจำเดือน 3 รอบถัดไป
+> Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/ovulation**](https://healthvietnam.com/th/tools/ovulation)
-- **ตรวจสอบล่าสุด:** 2026-11-25 · **เวอร์ชันสูตร:** `v1.1.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** ไลฟ์สไตล์ การออกกำลังกาย และตั้งครรภ์
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/ovulation**](https://healthvietnam.com/th/tools/ovulation)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "ovulation"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
-
----
-
-## ขอบเขตการใช้งานและข้อจำกัด
-
-ไม่ควรใช้การนับวันตามปฏิทินเป็นวิธีคุมกำเนิดเพียงวิธีเดียว เพราะวันตกไข่อาจเปลี่ยนแปลงไปในแต่ละรอบเดือน
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Clinical Scope & Limitations
+
+Do not rely on calendar calculations as a standalone contraception method, as ovulation timing can shift from cycle to cycle.
+
+---
+
+## Primary Clinical References
 
 - [Wilcox et al., NEJM 1995 (6-Day Fertile Window)](https://pubmed.ncbi.nlm.nih.gov/7477165/)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### Why is the fertile window 6 days if an egg lives ~24 hours?
 
@@ -31,24 +32,25 @@ Sperm can survive up to 5 days inside the reproductive tract, making the 5 days 
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [เครื่องวางแผนการดื่มน้ำต่อวันและรอบการนอนหลับ 90 นาที](./sleep.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/sleep)
-- [เครื่องคำนวณแคลอรีที่เผาผลาญจากการออกกำลังกาย (MET) และโซนอัตราการเต้นของหัวใจ 5 ระดับ](./exercise-calories.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/exercise-calories)
-- [เครื่องคำนวณวันกำหนดคลอดและอายุครรภ์](./due-date.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/due-date)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/th/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/th/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/th/tools/due-date)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/th/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/ovulation.md) ([Web](https://healthvietnam.com/tools/ovulation)) · [English](../../en/calculators/ovulation.md) ([Web](https://healthvietnam.com/en/tools/ovulation)) · [简体中文](../../zh/calculators/ovulation.md) ([Web](https://healthvietnam.com/zh/tools/ovulation)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/ovulation.md) ([Web](https://healthvietnam.com/id/tools/ovulation)) · [ພາສາລາວ](../../lo/calculators/ovulation.md) ([Web](https://healthvietnam.com/lo/tools/ovulation)) · [ភាសាខ្មែរ](../../km/calculators/ovulation.md) ([Web](https://healthvietnam.com/km/tools/ovulation)) · [မြန်မာဘာသာ](../../my/calculators/ovulation.md) ([Web](https://healthvietnam.com/my/tools/ovulation))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/ovulation)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/ovulation)

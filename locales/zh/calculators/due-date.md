@@ -1,29 +1,30 @@
-# 预产期与当前孕周计算器
+# Pregnancy Due Date & Gestational Age Calculator
 
-> 支持末次月经（LMP）、受孕/IVF 日期或早期超声，计算预产期、当前孕周（周+天）、孕期阶段及关键产检节点。
+> Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/due-date**](https://healthvietnam.com/zh/tools/due-date)
-- **最近医学审校:** 2026-11-25 · **公式版本:** `v1.1.0` · **最后更新:** 2026-12-14
-- **Category:** 生活方式、运动与孕产
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/due-date**](https://healthvietnam.com/zh/tools/due-date)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "due-date"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
-
----
-
-## 适用范围与临床局限
-
-仅供参考估算。根据 ACOG 指南，孕早期超声测量头臀长（CRL）是临床确定预产期最准确的标准。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 主要临床参考文献
+## Clinical Scope & Limitations
 
-- [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the most accurate method for establishing due date.
 
 ---
 
-## 常见问题
+## Primary Clinical References
+
+- [ACOG Committee Opinion No. 700: Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
+
+---
+
+## Frequently Asked Questions
 
 ### Does a cycle shorter or longer than 28 days affect my due date?
 
@@ -31,24 +32,25 @@ Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [每日饮水量与 90 分钟睡眠周期规划器](./sleep.md) — [立即免费计算](https://healthvietnam.com/zh/tools/sleep)
-- [运动消耗热量（MET）与 5 级目标心率区间计算器](./exercise-calories.md) — [立即免费计算](https://healthvietnam.com/zh/tools/exercise-calories)
-- [排卵日与易孕窗口期预测计算器](./ovulation.md) — [立即免费计算](https://healthvietnam.com/zh/tools/ovulation)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/zh/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/zh/tools/exercise-calories)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/zh/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/zh/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/due-date.md) ([Web](https://healthvietnam.com/tools/due-date)) · [English](../../en/calculators/due-date.md) ([Web](https://healthvietnam.com/en/tools/due-date)) · **简体中文** · [ภาษาไทย](../../th/calculators/due-date.md) ([Web](https://healthvietnam.com/th/tools/due-date)) · [Bahasa Indonesia](../../id/calculators/due-date.md) ([Web](https://healthvietnam.com/id/tools/due-date)) · [ພາສາລາວ](../../lo/calculators/due-date.md) ([Web](https://healthvietnam.com/lo/tools/due-date)) · [ភាសាខ្មែរ](../../km/calculators/due-date.md) ([Web](https://healthvietnam.com/km/tools/due-date)) · [မြန်မာဘာသာ](../../my/calculators/due-date.md) ([Web](https://healthvietnam.com/my/tools/due-date))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/due-date)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/due-date)

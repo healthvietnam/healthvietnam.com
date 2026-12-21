@@ -1,30 +1,31 @@
-# แผนที่อาการแพ้ 7 ระบบร่างกายและตรวจจับภาวะแพ้รุนแรง (WAO 2020)
+# 7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)
 
-> วิเคราะห์อาการแพ้ 7 ระบบร่างกายพร้อมระบบตรวจจับภาวะแพ้รุนแรง (Anaphylaxis) ตามเกณฑ์ WAO 2020
+> Select multiple symptoms across 7 body zones with automatic WAO 2020 multi-organ anaphylaxis alerting and condition matching.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/allergy-navigator**](https://healthvietnam.com/th/tools/allergy-navigator)
-- **ตรวจสอบล่าสุด:** 2026-12-14 · **เวอร์ชันสูตร:** `v2.0.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** คัดกรองอาการและการดูแลตามฤดูกาล
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/allergy-navigator**](https://healthvietnam.com/th/tools/allergy-navigator)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Symptoms & Allergy Triage
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "allergy-navigator"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัด
+## Clinical Scope & Limitations
 
 For suspected anaphylaxis, administer intramuscular epinephrine and call emergency services immediately.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Primary Clinical References
 
 - [WAO 2020 Anaphylaxis Guidance](https://pubmed.ncbi.nlm.nih.gov/33204386/)
 - [AAAAI Virtual Allergist](https://allergist.aaaai.org/virtual-allergist/)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### When is an allergic reaction anaphylaxis?
 
@@ -32,23 +33,25 @@ Airway/shock involvement or acute involvement of ≥2 organ systems.
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [เครื่องมือตรวจอาการและคัดแยกความเร่งด่วน 4 ระดับ (16 เส้นทางเด็กและผู้ใหญ่)](./symptom-checker.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/symptom-checker)
-- [ที่ปรึกษาแยกโรคตามฤดูกาลเวียดนาม (ไข้หวัดใหญ่ · ไข้เลือดออก · RSV · มือเท้าปาก)](./seasonal-disease-advisor.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/seasonal-disease-advisor)
+- [Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)](./symptom-checker.md) — [Open free calculator](https://healthvietnam.com/th/tools/symptom-checker)
+- [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./seasonal-disease-advisor.md) — [Open free calculator](https://healthvietnam.com/th/tools/seasonal-disease-advisor)
+- [Migraine & Headache Triage (ICHD-3, SNOOP10 & MOH Counter)](./migraine-headache-triage.md) — [Open free calculator](https://healthvietnam.com/th/tools/migraine-headache-triage)
+- [Sore Throat Strep Probability (Modified Centor / McIsaac Score)](./sore-throat-centor.md) — [Open free calculator](https://healthvietnam.com/th/tools/sore-throat-centor)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/tools/allergy-navigator)) · [English](../../en/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/en/tools/allergy-navigator)) · [简体中文](../../zh/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/zh/tools/allergy-navigator)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/id/tools/allergy-navigator)) · [ພາສາລາວ](../../lo/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/lo/tools/allergy-navigator)) · [ភាសាខ្មែរ](../../km/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/km/tools/allergy-navigator)) · [မြန်မာဘာသာ](../../my/calculators/allergy-navigator.md) ([Web](https://healthvietnam.com/my/tools/allergy-navigator))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/allergy-navigator)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/allergy-navigator)

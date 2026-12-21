@@ -1,29 +1,30 @@
-# ເຄື່ອງຄິດໄລ່ຄວາມຕ້ອງການໂປຣຕີນ ແລະ ຮັກສາກ້າມຊີ້ນ (GLP-1 & ອອກກຳລັງກາຍ)
+# Protein & Muscle Retention Calculator (GLP-1 & Fitness)
 
-> ປະເມີນເປົ້າໝາຍໂປຣຕີນປະຈຳວັນ ແລະ ຕໍ່ຄາບ ເພື່ອປົກປ້ອງມວນກ້າມຊີ້ນລະຫວ່າງການໃຊ້ GLP-1, ຫຼຸດນ້ຳໜັກ ຫຼື ຝຶກກ້າມຊີ້ນ.
+> Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/protein**](https://healthvietnam.com/lo/tools/protein)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-11-25 · **ເວີຊັນສູດ:** `v1.1.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຮ່າງກາຍ ແລະ ໂພຊະນາການ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/protein**](https://healthvietnam.com/lo/tools/protein)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Body & Nutrition
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "protein"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-ຜູ້ທີ່ເປັນພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ (CKD) ຄວນປຶກສາທ່ານໝໍກ່ອນເພີ່ມປະລິມານໂປຣຕີນປະຈຳວັນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
+
+Individuals with chronic kidney disease (CKD) should consult a physician before increasing daily protein intake.
+
+---
+
+## Primary Clinical References
 
 - [ISSN Position Stand: Protein and Exercise (2017)](https://pubmed.ncbi.nlm.nih.gov/28642676/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Why split protein across 3–4 meals?
 
@@ -31,24 +32,25 @@ Hitting ~25–35g of protein per meal supports muscle protein synthesis and is e
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ BMI, BMR ແລະ TDEE (ມາດຕະຖານ WHO ອາຊີ-ປາຊີຟິກ)](./bmi.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/bmi)
-- [ເຄື່ອງປະເມີນອັດຕາສ່ວນແອວຕໍ່ລວງສູງ (WHtR) ແລະ ໄຂມັນໃນຮ່າງກາຍ](./waist-body-fat.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/waist-body-fat)
-- [ເຄື່ອງຄິດໄລ່ສານອາຫານ Macro ແລະ ໄຍອາຫານປະຈຳວັນ](./macro.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/macro)
+- [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) — [Open free calculator](https://healthvietnam.com/lo/tools/bmi)
+- [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) — [Open free calculator](https://healthvietnam.com/lo/tools/waist-body-fat)
+- [Daily Macro & Fiber Calculator](./macro.md) — [Open free calculator](https://healthvietnam.com/lo/tools/macro)
+- [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) — [Open free calculator](https://healthvietnam.com/lo/tools/supplement-dosage-ul)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/protein.md) ([Web](https://healthvietnam.com/tools/protein)) · [English](../../en/calculators/protein.md) ([Web](https://healthvietnam.com/en/tools/protein)) · [简体中文](../../zh/calculators/protein.md) ([Web](https://healthvietnam.com/zh/tools/protein)) · [ภาษาไทย](../../th/calculators/protein.md) ([Web](https://healthvietnam.com/th/tools/protein)) · [Bahasa Indonesia](../../id/calculators/protein.md) ([Web](https://healthvietnam.com/id/tools/protein)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/protein.md) ([Web](https://healthvietnam.com/km/tools/protein)) · [မြန်မာဘာသာ](../../my/calculators/protein.md) ([Web](https://healthvietnam.com/my/tools/protein))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/protein)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/protein)

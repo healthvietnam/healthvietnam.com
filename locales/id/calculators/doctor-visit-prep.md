@@ -1,56 +1,57 @@
-# Penyusun Pertanyaan Dokter & Lembar Ringkasan Kunjungan (AHRQ + NIA)
+# Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)
 
-> Susun ringkasan gejala, daftar obat, dan pertanyaan kunci AHRQ/NIA secara privat di perangkat Anda untuk dibawa ke dokter.
+> Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists, kept 100% private in your browser.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/doctor-visit-prep**](https://healthvietnam.com/id/tools/doctor-visit-prep)
-- **Tinjauan medis terakhir:** 2026-12-14 · **Versi rumus:** `v2.0.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Utilitas Perawatan & Asuransi
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/doctor-visit-prep**](https://healthvietnam.com/id/tools/doctor-visit-prep)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "doctor-visit-prep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Cakupan & Batasan Klinis
+## Clinical Scope & Limitations
 
 All entries stay strictly on your device. Use the 1-click clear button on shared computers.
 
 ---
 
-## Referensi Klinis Utama
+## Primary Clinical References
 
 - [AHRQ QuestionBuilder](https://www.ahrq.gov/questions/question-builder/index.html)
-- [NIA — How to Prepare for a Doctor's Appointment](https://www.nia.nih.gov/health/medical-care-and-appointments/how-prepare-doctors-appointment)
+- [NIA: How to Prepare for a Doctor's Appointment](https://www.nia.nih.gov/health/medical-care-and-appointments/how-prepare-doctors-appointment)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### Do I need to install an app?
 
-No — runs instantly in any browser with A4 print and clipboard copy.
+No. It runs directly in any browser with A4 print and clipboard copy.
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Kalkulator Iuran & Manfaat Asuransi Kesehatan BHYT Vietnam (UU 51/2024)](./bhyt-calculator.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bhyt-calculator)
-- [Kalkulator Asupan Kalsium Harian & Kesehatan Tulang (NIN / IOF)](./calcium-bone.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/calcium-bone)
-- [Perencana Piring Diabetes & Beban Glikemik Makanan Asia (GI/GL)](./diabetes-plate.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/diabetes-plate)
-- [Pengukur Kebisingan Langsung (Web Audio) & Dosis Aman NIOSH 3 dB](./noise-exposure.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/noise-exposure)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/id/tools/bhyt-calculator)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/id/tools/calcium-bone)
+- [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) — [Open free calculator](https://healthvietnam.com/id/tools/diabetes-plate)
+- [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) — [Open free calculator](https://healthvietnam.com/id/tools/noise-exposure)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/tools/doctor-visit-prep)) · [English](../../en/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/en/tools/doctor-visit-prep)) · [简体中文](../../zh/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/zh/tools/doctor-visit-prep)) · [ภาษาไทย](../../th/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/th/tools/doctor-visit-prep)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/lo/tools/doctor-visit-prep)) · [ភាសាខ្មែរ](../../km/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/km/tools/doctor-visit-prep)) · [မြန်မာဘာသာ](../../my/calculators/doctor-visit-prep.md) ([Web](https://healthvietnam.com/my/tools/doctor-visit-prep))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/doctor-visit-prep)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/doctor-visit-prep)

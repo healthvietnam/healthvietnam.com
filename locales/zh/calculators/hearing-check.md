@@ -1,30 +1,31 @@
-# 听力自测筛查（HHIA-S / NIDCD）与 72 小时突发性耳聋警示
+# Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag
 
-> 采用 HHIA-S（0–40）与 NIDCD 清单筛查听力困扰，并内置 72 小时突发性耳聋急诊警示。
+> Auto-scored HHIA-S (0–40) and NIDCD hearing check with an urgent 72-hour sudden hearing loss red-flag alert.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/hearing-check**](https://healthvietnam.com/zh/tools/hearing-check)
-- **最近医学审校:** 2026-12-14 · **公式版本:** `v2.0.0` · **最后更新:** 2026-12-14
-- **Category:** 临床疾病风险筛查
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/hearing-check**](https://healthvietnam.com/zh/tools/hearing-check)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "hearing-check"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 适用范围与临床局限
+## Clinical Scope & Limitations
 
 Does not replace pure-tone audiometry. Sudden unilateral hearing loss is a 72-hour ENT emergency.
 
 ---
 
-## 主要临床参考文献
+## Primary Clinical References
 
 - [Newman et al., Ear Hear 1991 (HHIA-S)](https://pubmed.ncbi.nlm.nih.gov/1783240/)
 - [NIDCD Hearing Test](https://www.nidcd.nih.gov/health/do-you-need-hearing-test)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### What score suggests formal audiometry?
 
@@ -32,26 +33,25 @@ HHIA-S ≥ 10 or ≥ 3 positive NIDCD items.
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [2 型糖尿病与糖尿病前期风险测试（亚太标准）](./diabetes-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/diabetes-risk)
-- [慢性肾脏病风险筛查与 KDIGO 2024 风险矩阵](./kidney-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/kidney-risk)
-- [结直肠癌风险评估与筛查指南（APCS 亚太评分 + NCI）](./colorectal-cancer-risk.md) — [立即免费计算](https://healthvietnam.com/zh/tools/colorectal-cancer-risk)
-- [肠易激综合征（IBS）筛查器——罗马 IV 标准与布里斯托分型](./ibs-screening.md) — [立即免费计算](https://healthvietnam.com/zh/tools/ibs-screening)
-- [更年期分期图谱（STRAW+10）与更年期症状评定量表（MRS）](./menopause-map.md) — [立即免费计算](https://healthvietnam.com/zh/tools/menopause-map)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/zh/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/zh/tools/ibs-screening)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/hearing-check.md) ([Web](https://healthvietnam.com/tools/hearing-check)) · [English](../../en/calculators/hearing-check.md) ([Web](https://healthvietnam.com/en/tools/hearing-check)) · **简体中文** · [ภาษาไทย](../../th/calculators/hearing-check.md) ([Web](https://healthvietnam.com/th/tools/hearing-check)) · [Bahasa Indonesia](../../id/calculators/hearing-check.md) ([Web](https://healthvietnam.com/id/tools/hearing-check)) · [ພາສາລາວ](../../lo/calculators/hearing-check.md) ([Web](https://healthvietnam.com/lo/tools/hearing-check)) · [ភាសាខ្មែរ](../../km/calculators/hearing-check.md) ([Web](https://healthvietnam.com/km/tools/hearing-check)) · [မြန်မာဘာသာ](../../my/calculators/hearing-check.md) ([Web](https://healthvietnam.com/my/tools/hearing-check))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/hearing-check)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/hearing-check)

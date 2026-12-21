@@ -6,20 +6,22 @@
     "url": "https://healthvietnam.com"
   },
   "metadata": {
-    "description": "Evidence-based multilingual health Q&A, lab result interpretation, WHO Asia-Pacific nutrition planning, and Southeast Asia health navigation skills powered by Health Vietnam's zero-auth Remote MCP server.",
-    "version": "1.0.0"
+    "description": "Evidence-based multilingual health Q&A, 60 clinical calculators, 52 interactive health quiz methodologies, lab result interpretation, WHO Asia-Pacific nutrition planning, and Southeast Asia health navigation skills powered by Health Vietnam's zero-auth Remote MCP server (12 read-only tools).",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "health-vietnam",
       "source": "./",
-      "description": "5 evidence-based medical, lab interpretation, WHO Asia-Pacific nutrition, maternal/sleep wellness, and 8-language Southeast Asia health skills with zero-auth Remote MCP integration.",
-      "version": "1.0.0",
+      "description": "5 evidence-based medical, lab interpretation, WHO Asia-Pacific nutrition, maternal/family wellness, and 8-language Southeast Asia health skills with zero-auth Remote MCP integration (60 calculators, 52 quiz methodologies, 12 MCP tools).",
+      "version": "1.2.0",
       "category": "health",
       "tags": [
         "health",
         "medical",
         "clinical-calculators",
+        "health-quizzes",
+        "methodology",
         "nutrition",
         "lab-tests",
         "multilingual",

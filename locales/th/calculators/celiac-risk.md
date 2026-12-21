@@ -1,57 +1,57 @@
-# แบบประเมินความเสี่ยงโรคเซลิแอคและการตรวจเลือด (NICE NG20)
+# Celiac Disease Risk Assessment (NICE NG20)
 
-> ประเมินข้อบ่งชี้การตรวจเลือดโรคเซลิแอคตามเกณฑ์ NICE NG20 พร้อมคำเตือนผลลบลวงจากการงดกลูเตน
+> Screen GI, systemic, and autoimmune celiac indicators per NICE NG20 with an automatic false-negative gluten-free diet guard.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/celiac-risk**](https://healthvietnam.com/th/tools/celiac-risk)
-- **ตรวจสอบล่าสุด:** 2026-12-14 · **เวอร์ชันสูตร:** `v2.0.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** คัดกรองความเสี่ยงโรคทางคลินิก
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/celiac-risk**](https://healthvietnam.com/th/tools/celiac-risk)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "celiac-risk"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัด
+## Clinical Scope & Limitations
 
 Do not eliminate gluten prior to tTG-IgA serology as this causes false-negative results.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Primary Clinical References
 
-- [NICE Guideline NG20 — Coeliac Disease](https://www.nice.org.uk/guidance/ng20)
+- [NICE Guideline NG20: Coeliac Disease](https://www.nice.org.uk/guidance/ng20)
 - [Celiac Disease Foundation Symptoms Assessment](https://celiac.org/about-celiac-disease/symptoms-assessment-tool/)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### Does Vietnamese rice contain gluten?
 
-No — rice is naturally gluten-free; gluten is found in wheat and barley.
+No. Rice is naturally gluten-free; gluten is found in wheat and barley.
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [แบบทดสอบความเสี่ยงเบาหวานชนิดที่ 2 และภาวะก่อนเบาหวาน (เอเชีย-แปซิฟิก)](./diabetes-risk.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/diabetes-risk)
-- [แบบคัดกรองความเสี่ยงโรคไตเรื้อรังและตารางประเมินความเสี่ยง KDIGO 2024](./kidney-risk.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/kidney-risk)
-- [แบบประเมินความเสี่ยงและแนวทางคัดกรองมะเร็งลำไส้ใหญ่ (APCS + NCI)](./colorectal-cancer-risk.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/colorectal-cancer-risk)
-- [แบบคัดกรองกลุ่มอาการลำไส้แปรปรวน (IBS) ตามเกณฑ์ Rome IV และ Bristol](./ibs-screening.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/ibs-screening)
-- [แบบคัดกรองการได้ยิน (HHIA-S / NIDCD) พร้อมแจ้งเตือนหูดับเฉียบพลัน 72 ชม.](./hearing-check.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/hearing-check)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/th/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/th/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/th/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/th/tools/ibs-screening)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/tools/celiac-risk)) · [English](../../en/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/en/tools/celiac-risk)) · [简体中文](../../zh/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/zh/tools/celiac-risk)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/id/tools/celiac-risk)) · [ພາສາລາວ](../../lo/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/lo/tools/celiac-risk)) · [ភាសាខ្មែរ](../../km/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/km/tools/celiac-risk)) · [မြန်မာဘာသာ](../../my/calculators/celiac-risk.md) ([Web](https://healthvietnam.com/my/tools/celiac-risk))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/celiac-risk)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/celiac-risk)

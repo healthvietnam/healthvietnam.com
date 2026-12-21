@@ -3,9 +3,10 @@
 > Screen drinking patterns with AUDIT-C, convert drinks to WHO 10g units, estimate Watson (1980) TBW BAC with conservative clearance bands, and tally weekly calories & spending.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/alcohol-suite**](https://healthvietnam.com/en/tools/alcohol-suite)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Mental & Behavioral Health
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "alcohol-suite"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -38,13 +39,12 @@ Approximately 1.30 standard drinks (13 g pure ethanol), since WHO and Vietnam de
 - [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/en/tools/nicotine-quit)
 - [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening)
 - [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/en/tools/substance-addiction)
-- [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./teen-self-esteem.md) — [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem)
 
 ---
 
 ## Read in other languages
 
-[Tiếng Việt](../../vi/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/tools/alcohol-suite)) · **English** · [简体中文](../../zh/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/zh/tools/alcohol-suite)) · [ภาษาไทย](../../th/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/th/tools/alcohol-suite)) · [Bahasa Indonesia](../../id/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/id/tools/alcohol-suite)) · [ພາສາລາວ](../../lo/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/lo/tools/alcohol-suite)) · [ភាសាខ្មែរ](../../km/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/km/tools/alcohol-suite)) · [မြန်မာဘာသာ](../../my/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/my/tools/alcohol-suite))
+[Tiếng Việt](../../vi/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/tools/alcohol-suite)) · [English](../../en/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/en/tools/alcohol-suite)) · [简体中文](../../zh/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/zh/tools/alcohol-suite)) · [ภาษาไทย](../../th/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/th/tools/alcohol-suite)) · [Bahasa Indonesia](../../id/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/id/tools/alcohol-suite)) · [ພາສາລາວ](../../lo/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/lo/tools/alcohol-suite)) · [ភាសាខ្មែរ](../../km/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/km/tools/alcohol-suite)) · [မြန်မာဘာသာ](../../my/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/my/tools/alcohol-suite))
 
 ---
 
@@ -54,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to JA Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/alcohol-suite)
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/alcohol-suite)

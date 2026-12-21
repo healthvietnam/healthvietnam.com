@@ -1,30 +1,31 @@
-# ເຄື່ອງວາງແຜນດື່ມນ້ຳປະຈຳວັນ ແລະ ຮອບການນອນ 90 ນາທີ
+# Daily Hydration & 90-Minute Sleep Cycle Planner
 
-> ປະເມີນປະລິມານນ້ຳດື່ມຕໍ່ມື້ຕາມນ້ຳໜັກ, ການອອກກຳລັງກາຍ ແລະ ສະພາບອາກາດ ພ້ອມເວລານອນທີ່ເໝາະສົມຕາມຮອບ 90 ນາທີ.
+> Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/sleep**](https://healthvietnam.com/lo/tools/sleep)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-11-25 · **ເວີຊັນສູດ:** `v1.1.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ການດຳລົງຊີວິດ, ອອກກຳລັງກາຍ ແລະ ຖືພາ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/sleep**](https://healthvietnam.com/lo/tools/sleep)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "sleep"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
-
----
-
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
-
-ຜູ້ເປັນພະຍາດຫົວໃຈຊຸດໂຊມ, ພະຍາດໝາກໄຂ່ຫຼັງຂັ້ນຮຸນແຮງ ຫຼື ຜູ້ທີ່ທ່ານໝໍສັ່ງຈຳກັດນ້ຳ ຄວນປະຕິບັດຕາມຄຳແນະນຳທາງການແພດສະເພາະບຸກຄົນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Clinical Scope & Limitations
+
+People with heart failure, advanced kidney disease, or physician-ordered fluid restrictions should follow individualized medical advice.
+
+---
+
+## Primary Clinical References
 
 - [AASM / SRS consensus on adult sleep duration](https://pubmed.ncbi.nlm.nih.gov/26039963/)
 - [Drake et al., J Clin Sleep Med 2013 (Caffeine Timing)](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Why add 15 minutes to bedtime calculations?
 
@@ -32,24 +33,25 @@ Healthy adults typically take about 10–20 minutes (average 15 minutes) to fall
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ເຄື່ອງຄິດໄລ່ແຄລໍຣີອອກກຳລັງກາຍ (MET) ແລະ 5 ໂຊນອັດຕາເຕັ້ນຫົວໃຈ](./exercise-calories.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/exercise-calories)
-- [ເຄື່ອງຄິດໄລ່ວັນກຳນົດເກີດລູກ ແລະ ອາຍຸຄັນ](./due-date.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/due-date)
-- [ເຄື່ອງຄິດໄລ່ວັນໄຂ່ຕົກ ແລະ ຊ່ວງມີໂອກາດຖືພາສູງ](./ovulation.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ovulation)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/lo/tools/exercise-calories)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/lo/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/lo/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/lo/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/sleep.md) ([Web](https://healthvietnam.com/tools/sleep)) · [English](../../en/calculators/sleep.md) ([Web](https://healthvietnam.com/en/tools/sleep)) · [简体中文](../../zh/calculators/sleep.md) ([Web](https://healthvietnam.com/zh/tools/sleep)) · [ภาษาไทย](../../th/calculators/sleep.md) ([Web](https://healthvietnam.com/th/tools/sleep)) · [Bahasa Indonesia](../../id/calculators/sleep.md) ([Web](https://healthvietnam.com/id/tools/sleep)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/sleep.md) ([Web](https://healthvietnam.com/km/tools/sleep)) · [မြန်မာဘာသာ](../../my/calculators/sleep.md) ([Web](https://healthvietnam.com/my/tools/sleep))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/sleep)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/sleep)

@@ -3,9 +3,10 @@
 > Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/child-bmi**](https://healthvietnam.com/en/tools/child-bmi)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Pediatrics & Child Growth
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -35,6 +36,8 @@ WHO 2006 sets a prescriptive international standard based on breastfed infants a
 ## Related Free Clinical Calculators
 
 - [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) — [Open free calculator](https://healthvietnam.com/en/tools/child-milestones)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/en/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/en/tools/pediatric-fever-dosing)
 
 ---
 
@@ -50,4 +53,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-bmi)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/child-bmi)

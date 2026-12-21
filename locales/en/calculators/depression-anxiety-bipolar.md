@@ -3,9 +3,10 @@
 > Validated PHQ-9, GAD-7, and MDQ mental health screeners running 100% privately in your browser with immediate crisis support guidance.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/depression-anxiety-bipolar**](https://healthvietnam.com/en/tools/depression-anxiety-bipolar)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v2.0.0` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
 - **Category:** Mental & Behavioral Health
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "depression-anxiety-bipolar"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -13,7 +14,7 @@
 
 ## Clinical Scope & Limitations
 
-Self-report screening tool only — not a psychiatric diagnosis. If you have thoughts of self-harm, call emergency services or your local crisis line immediately.
+Self-report screening tool only, not a psychiatric diagnosis. If you have thoughts of self-harm, call emergency services or your local crisis line immediately.
 
 ---
 
@@ -39,7 +40,6 @@ No. Every response is evaluated locally in browser RAM with zero server transmis
 - [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/en/tools/nicotine-quit)
 - [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening)
 - [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/en/tools/substance-addiction)
-- [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./teen-self-esteem.md) — [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem)
 
 ---
 
@@ -55,4 +55,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/depression-anxiety-bipolar)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/depression-anxiety-bipolar)

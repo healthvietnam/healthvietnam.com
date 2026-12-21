@@ -1,30 +1,31 @@
-# 0–19 岁儿童与青少年 BMI 及生长曲线计算器（WHO 标准）
+# Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)
 
-> 依据 WHO 2006/2007 官方 LMS 标准评估 0–19 岁儿童与青少年 BMI、身高及体重 Z 评分与百分位，支持早产矫正月龄。
+> Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve.
 
-- **在线计算:** [**https://healthvietnam.com/zh/tools/child-bmi**](https://healthvietnam.com/zh/tools/child-bmi)
-- **最近医学审校:** 2026-12-14 · **公式版本:** `v2.0.0` · **最后更新:** 2026-12-14
-- **Category:** 儿科与儿童发育
-- **临床公式与循证依据:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/zh/tools/child-bmi**](https://healthvietnam.com/zh/tools/child-bmi)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Pediatrics & Child Growth
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/zh/tools/methodology](https://healthvietnam.com/zh/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "child-bmi"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% 浏览器本地运行 — 无需注册或登录，保护个人健康隐私。
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 适用范围与临床局限
+## Clinical Scope & Limitations
 
 For ages 0–19 years (0–228 months). Preterm corrected age applies up to 24 months. Does not replace clinical pediatric evaluation.
 
 ---
 
-## 主要临床参考文献
+## Primary Clinical References
 
 - [WHO Child Growth Standards (2006, 0–5y)](https://www.who.int/tools/child-growth-standards)
 - [WHO Growth Reference (2007, 5–19y)](https://www.who.int/tools/growth-reference-data-for-5to19-years)
 
 ---
 
-## 常见问题
+## Frequently Asked Questions
 
 ### How do WHO and CDC pediatric growth charts differ?
 
@@ -32,22 +33,24 @@ WHO 2006 sets a prescriptive international standard based on breastfed infants a
 
 ---
 
-## 相关免费临床计算器
+## Related Free Clinical Calculators
 
-- [儿童发育里程碑（CDC 2022）与 M-CHAT-R 孤独症初筛](./child-milestones.md) — [立即免费计算](https://healthvietnam.com/zh/tools/child-milestones)
+- [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) — [Open free calculator](https://healthvietnam.com/zh/tools/child-milestones)
+- [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) — [Open free calculator](https://healthvietnam.com/zh/tools/vn-vaccine-schedule)
+- [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) — [Open free calculator](https://healthvietnam.com/zh/tools/pediatric-fever-dosing)
 
 ---
 
-## 切换其他语言阅读
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/child-bmi.md) ([Web](https://healthvietnam.com/tools/child-bmi)) · [English](../../en/calculators/child-bmi.md) ([Web](https://healthvietnam.com/en/tools/child-bmi)) · **简体中文** · [ภาษาไทย](../../th/calculators/child-bmi.md) ([Web](https://healthvietnam.com/th/tools/child-bmi)) · [Bahasa Indonesia](../../id/calculators/child-bmi.md) ([Web](https://healthvietnam.com/id/tools/child-bmi)) · [ພາສາລາວ](../../lo/calculators/child-bmi.md) ([Web](https://healthvietnam.com/lo/tools/child-bmi)) · [ភាសាខ្មែរ](../../km/calculators/child-bmi.md) ([Web](https://healthvietnam.com/km/tools/child-bmi)) · [မြန်မာဘာသာ](../../my/calculators/child-bmi.md) ([Web](https://healthvietnam.com/my/tools/child-bmi))
 
 ---
 
-## 医学免责声明
+## Medical Disclaimer
 
-本目录与 HealthVietnam.com 内容仅供健康教育与科普参考，不能替代执业医师的专业诊断或治疗建议。
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 款免费临床健康计算器](./README.md) · [返回中文目录](../README.md) · [立即免费计算](https://healthvietnam.com/zh/tools/child-bmi)
+[60 Free Health Calculators](./README.md) · [Back to 简体中文 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/zh/tools/child-bmi)

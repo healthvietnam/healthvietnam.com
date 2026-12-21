@@ -3,9 +3,10 @@
 > Estimate 10-year Total CVD and ASCVD risk for adults 30–79 using the race-free AHA PREVENT™ 2024 base equations, incorporating eGFR and CKM syndrome staging.
 
 - **Calculate Online:** [**https://healthvietnam.com/en/tools/cardio-prevent**](https://healthvietnam.com/en/tools/cardio-prevent)
-- **Last medical review:** 2026-12-14 · **Formula version:** `v3.0.0-aha-prevent-2024` · **Last updated:** 2026-12-14
+- **Last medical review:** 2026-12-14 · **Formula version:** `3.0.0-aha-prevent-2024` · **Last updated:** 2026-12-21
 - **Category:** Heart & Metabolism
-- **Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "cardio-prevent"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
 > **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
@@ -13,7 +14,7 @@
 
 ## Clinical Scope & Limitations
 
-Primary prevention only for adults 30–79 without prior MI, stroke, or heart failure. Derived in US cohorts (~6.6M adults); not validated in Vietnamese/East Asian populations, so absolute risk may be over- or under-estimated — always confirm statin/BP decisions with a clinician.
+Primary prevention only for adults 30–79 without prior MI, stroke, or heart failure. Derived in US cohorts (~6.6M adults); not validated in Vietnamese/East Asian populations, so absolute risk may be over- or under-estimated; always confirm statin/BP decisions with a clinician.
 
 ---
 
@@ -53,4 +54,4 @@ Content in this directory and on HealthVietnam.com is for informational and educ
 
 ---
 
-[41 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+[60 Free Health Calculators](./README.md) · [Back to English Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)

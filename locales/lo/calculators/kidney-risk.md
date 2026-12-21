@@ -1,30 +1,31 @@
-# ແບບຄັດກອງຄວາມສ່ຽງພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ ແລະ ຕາຕະລາງ KDIGO 2024
+# Chronic Kidney Disease Risk & KDIGO 2024 Matrix
 
-> ປະເມີນຄວາມສ່ຽງພະຍາດໝາກໄຂ່ຫຼັງຊຳເຮື້ອ (NKF) ແລະ ຕາຕະລາງ KDIGO 2024 6×3 ຈາກຄ່າ eGFR ແລະ uACR.
+> Screen chronic kidney disease risk factors (NKF) and map eGFR & uACR onto the KDIGO 2024 CGA prognosis matrix.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/kidney-risk**](https://healthvietnam.com/lo/tools/kidney-risk)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ຄັດກອງຄວາມສ່ຽງພະຍາດ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/kidney-risk**](https://healthvietnam.com/lo/tools/kidney-risk)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "kidney-risk"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 Does not replace eGFR and uACR testing. Rapid edema or oliguria requires prompt medical care.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 - [NKF Kidney Risk Quiz](https://www.kidney.org/kidney-quiz/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### Which tests detect early CKD?
 
@@ -32,26 +33,25 @@ Serum creatinine (eGFR) and urine albumin-to-creatinine ratio (uACR).
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບທົດສອບຄວາມສ່ຽງເບົາຫວານປະເພດ 2 ແລະ ກ່ອນເບົາຫວານ (ອາຊີ-ປາຊີຟິກ)](./diabetes-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/diabetes-risk)
-- [ການປະເມີນຄວາມສ່ຽງ ແລະ ຄຳແນະນຳຄັດກອງມະເຮັງລຳໄສ້ໃຫຍ່ (APCS + NCI)](./colorectal-cancer-risk.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
-- [ແບບຄັດກອງກຸ່ມອາການລຳໄສ້ແປປວນ (IBS) — ເກນ Rome IV ແລະ Bristol](./ibs-screening.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/ibs-screening)
-- [ແບບຄັດກອງການໄດ້ຍິນ (HHIA-S / NIDCD) ແລະ ແຈ້ງເຕືອນຫູດັບ 72 ຊົ່ວໂມງ](./hearing-check.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/hearing-check)
-- [ແຜນທີ່ໄລຍະໝົດປະຈຳເດືອນ (STRAW+10) ແລະ ມາດຕາສ່ວນອາການ (MRS)](./menopause-map.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/menopause-map)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/diabetes-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/lo/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/lo/tools/ibs-screening)
+- [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) — [Open free calculator](https://healthvietnam.com/lo/tools/hearing-check)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/tools/kidney-risk)) · [English](../../en/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/en/tools/kidney-risk)) · [简体中文](../../zh/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/zh/tools/kidney-risk)) · [ภาษาไทย](../../th/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/th/tools/kidney-risk)) · [Bahasa Indonesia](../../id/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/id/tools/kidney-risk)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/km/tools/kidney-risk)) · [မြန်မာဘာသာ](../../my/calculators/kidney-risk.md) ([Web](https://healthvietnam.com/my/tools/kidney-risk))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/kidney-risk)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/kidney-risk)

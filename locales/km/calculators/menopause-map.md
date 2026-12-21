@@ -1,30 +1,31 @@
-# ផែនទីដំណាក់កាលអស់រដូវ (STRAW+10) និងមាត្រដ្ឋានរោគសញ្ញា (MRS)
+# Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)
 
-> កំណត់ដំណាក់កាលអស់រដូវ STRAW+10 និងពិន្ទុរោគសញ្ញា MRS ១១ ចំណុចព្រមទាំងការព្រមានហូរឈាមក្រោយអស់រដូវ។
+> Stage reproductive aging per STRAW+10, score 11 MRS symptoms across 3 domains, and screen postmenopausal bleeding red flags.
 
-- **ប្រើប្រាស់អនឡាញ:** [**https://healthvietnam.com/km/tools/menopause-map**](https://healthvietnam.com/km/tools/menopause-map)
-- **ត្រួតពិនិត្យចុងក្រោយ:** 2026-12-14 · **កំណែរូបមន្ត:** `v2.0.0` · **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
-- **Category:** ការពិនិត្យហានិភ័យជំងឺ
-- **វិធីសាស្ត្រ និងភស្តុតាងគ្លីនិក:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/km/tools/menopause-map**](https://healthvietnam.com/km/tools/menopause-map)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Chronic Disease & Cancer Screening
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "menopause-map"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ដំណើរការ 100% លើកម្មវិធីរុករក ដោយមិនបាច់ចុះឈ្មោះ។
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## វិសាលភាព និងដែនកំណត់គ្លីនិក
+## Clinical Scope & Limitations
 
 Hormonal contraception masks natural cycles. Any postmenopausal bleeding requires prompt gynecologic evaluation.
 
 ---
 
-## ឯកសារយោងគ្លីនិក
+## Primary Clinical References
 
 - [Harlow et al., JCEM 2012 (STRAW+10)](https://pubmed.ncbi.nlm.nih.gov/22344196/)
 - [Heinemann et al., 2003 (MRS)](https://pubmed.ncbi.nlm.nih.gov/12914663/)
 
 ---
 
-## សំណួរដែលសួរញឹកញាប់
+## Frequently Asked Questions
 
 ### What MRS score indicates severe symptoms?
 
@@ -32,26 +33,25 @@ Total MRS ≥ 17/44 indicates severe symptom burden.
 
 ---
 
-## ឧបករណ៍គ្លីនិកពាក់ព័ន្ធ
+## Related Free Clinical Calculators
 
-- [តេស្តវាយតម្លៃហានិភ័យជំងឺទឹកនោមផ្អែមប្រភេទ ២ (អាស៊ី-ប៉ាស៊ីហ្វិក)](./diabetes-risk.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/diabetes-risk)
-- [ឧបករណ៍ពិនិត្យហានិភ័យជំងឺតម្រងនោមរ៉ាំរ៉ៃ និងតារាង KDIGO 2024](./kidney-risk.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/kidney-risk)
-- [ការវាយតម្លៃហានិភ័យ និងការណែនាំពិនិត្យមហារីកពោះវៀនធំ (APCS + NCI)](./colorectal-cancer-risk.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/colorectal-cancer-risk)
-- [ឧបករណ៍ពិនិត្យជំងឺរលាកពោះវៀនប្រតិកម្ម (IBS) — Rome IV និង Bristol](./ibs-screening.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/ibs-screening)
-- [តេស្តពិនិត្យសមត្ថភាពស្តាប់ (HHIA-S / NIDCD) និងការព្រមានបន្ទាន់ ៧២ ម៉ោង](./hearing-check.md) — [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/hearing-check)
+- [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) — [Open free calculator](https://healthvietnam.com/km/tools/diabetes-risk)
+- [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) — [Open free calculator](https://healthvietnam.com/km/tools/kidney-risk)
+- [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) — [Open free calculator](https://healthvietnam.com/km/tools/colorectal-cancer-risk)
+- [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) — [Open free calculator](https://healthvietnam.com/km/tools/ibs-screening)
 
 ---
 
-## អានជាភាសាផ្សេង
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/menopause-map.md) ([Web](https://healthvietnam.com/tools/menopause-map)) · [English](../../en/calculators/menopause-map.md) ([Web](https://healthvietnam.com/en/tools/menopause-map)) · [简体中文](../../zh/calculators/menopause-map.md) ([Web](https://healthvietnam.com/zh/tools/menopause-map)) · [ภาษาไทย](../../th/calculators/menopause-map.md) ([Web](https://healthvietnam.com/th/tools/menopause-map)) · [Bahasa Indonesia](../../id/calculators/menopause-map.md) ([Web](https://healthvietnam.com/id/tools/menopause-map)) · [ພາສາລາວ](../../lo/calculators/menopause-map.md) ([Web](https://healthvietnam.com/lo/tools/menopause-map)) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../../my/calculators/menopause-map.md) ([Web](https://healthvietnam.com/my/tools/menopause-map))
 
 ---
 
-## ការបដិសេធផ្នែកវេជ្ជសាស្ត្រ
+## Medical Disclaimer
 
-ខ្លឹមសារនេះគឺសម្រាប់គោលបំណងផ្តល់ព័ត៌មាន និងអប់រំតែប៉ុណ្ណោះ មិនអាចជំនួសការពិគ្រោះ ឬការព្យាបាលពីគ្រូពេទ្យបានឡើយ។
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[ឧបករណ៍សុខភាពឥតគិតថ្លៃ 41](./README.md) · [ត្រឡប់ទៅបញ្ជីភាសាខ្មែរ](../README.md) · [បើកឧបករណ៍ឥតគិតថ្លៃ](https://healthvietnam.com/km/tools/menopause-map)
+[60 Free Health Calculators](./README.md) · [Back to ភាសាខ្មែរ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/km/tools/menopause-map)

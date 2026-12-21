@@ -1,19 +1,21 @@
 {
   "name": "health-vietnam",
-  "version": "1.1.0",
-  "description": "Evidence-based multilingual health Q&A, 41 clinical calculators & screeners (37 stateless MCP APIs), lab interpretation, WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia health navigation skills connected to Health Vietnam's zero-auth Remote MCP server.",
+  "version": "1.2.0",
+  "description": "Evidence-based multilingual health Q&A, 60 clinical calculators & screeners (60/60 stateless MCP APIs), 52 interactive health quiz methodologies, Vietnam Medical Facility & BHYT Registry, lab interpretation, WHO Asia-Pacific nutrition planning, and 8-language Southeast Asia health navigation skills connected to Health Vietnam's zero-auth Remote MCP server (12 read-only tools).",
   "author": {
     "name": "Health Vietnam",
     "email": "editorial@healthvietnam.com",
     "url": "https://healthvietnam.com"
   },
-  "homepage": "https://healthvietnam.com/en/tools",
+  "homepage": "https://healthvietnam.com/en/tools/methodology",
   "repository": "https://github.com/healthvietnam/healthvietnam.com",
   "license": "CC-BY-4.0",
   "keywords": [
     "health",
     "medical-qa",
     "clinical-calculators",
+    "health-quizzes",
+    "methodology",
     "lab-results",
     "nutrition",
     "who-asia-pacific",

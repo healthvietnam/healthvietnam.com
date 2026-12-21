@@ -1,30 +1,31 @@
-# Perencana Piring Diabetes & Beban Glikemik Makanan Asia (GI/GL)
+# Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder
 
-> Hitung beban glikemik (GL), karbohidrat bersih, dan keseimbangan piring 50/25/25 makanan Asia beserta saran pengganti.
+> Build balanced 50/25/25 meals with Vietnamese staples & tropical fruits, calculate exact Net Carb & Glycemic Load (GL), and get practical Smart Swaps, with no login required.
 
-- **Gunakan Online:** [**https://healthvietnam.com/id/tools/diabetes-plate**](https://healthvietnam.com/id/tools/diabetes-plate)
-- **Tinjauan medis terakhir:** 2026-12-14 · **Versi rumus:** `v2.0.0` · **Terakhir diperbarui:** 2026-12-14
-- **Category:** Utilitas Perawatan & Asuransi
-- **Metodologi & Bukti Klinis:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/id/tools/diabetes-plate**](https://healthvietnam.com/id/tools/diabetes-plate)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Clinical Nutrition & Care Utilities
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/id/tools/methodology](https://healthvietnam.com/id/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "diabetes-plate"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** 100% berjalan lokal di browser tanpa akun atau penyimpanan data pribadi.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Cakupan & Batasan Klinis
+## Clinical Scope & Limitations
 
 Individual glycemic response varies; insulin users should follow clinician-prescribed carb counting.
 
 ---
 
-## Referensi Klinis Utama
+## Primary Clinical References
 
 - [Atkinson et al., Am J Clin Nutr 2021 (GI/GL Tables)](https://pubmed.ncbi.nlm.nih.gov/34258626/)
 - [ADA Diabetes Plate Method](https://diabetesfoodhub.org/)
 
 ---
 
-## Pertanyaan yang Sering Diajukan
+## Frequently Asked Questions
 
 ### What is a good Meal GL target?
 
@@ -32,25 +33,25 @@ Aiming for ≤25 GL per main meal alongside non-starchy vegetables and lean prot
 
 ---
 
-## Alat Klinis Terkait
+## Related Free Clinical Calculators
 
-- [Kalkulator Iuran & Manfaat Asuransi Kesehatan BHYT Vietnam (UU 51/2024)](./bhyt-calculator.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/bhyt-calculator)
-- [Kalkulator Asupan Kalsium Harian & Kesehatan Tulang (NIN / IOF)](./calcium-bone.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/calcium-bone)
-- [Penyusun Pertanyaan Dokter & Lembar Ringkasan Kunjungan (AHRQ + NIA)](./doctor-visit-prep.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/doctor-visit-prep)
-- [Pengukur Kebisingan Langsung (Web Audio) & Dosis Aman NIOSH 3 dB](./noise-exposure.md) — [Buka alat gratis](https://healthvietnam.com/id/tools/noise-exposure)
+- [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) — [Open free calculator](https://healthvietnam.com/id/tools/bhyt-calculator)
+- [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) — [Open free calculator](https://healthvietnam.com/id/tools/calcium-bone)
+- [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) — [Open free calculator](https://healthvietnam.com/id/tools/doctor-visit-prep)
+- [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) — [Open free calculator](https://healthvietnam.com/id/tools/noise-exposure)
 
 ---
 
-## Baca dalam bahasa lain
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/tools/diabetes-plate)) · [English](../../en/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/en/tools/diabetes-plate)) · [简体中文](../../zh/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/zh/tools/diabetes-plate)) · [ภาษาไทย](../../th/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/th/tools/diabetes-plate)) · **Bahasa Indonesia** · [ພາສາລາວ](../../lo/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/lo/tools/diabetes-plate)) · [ភាសាខ្មែរ](../../km/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/km/tools/diabetes-plate)) · [မြန်မာဘာသာ](../../my/calculators/diabetes-plate.md) ([Web](https://healthvietnam.com/my/tools/diabetes-plate))
 
 ---
 
-## Penafian Medis
+## Medical Disclaimer
 
-Konten di direktori ini dan di HealthVietnam.com hanya untuk informasi dan edukasi, bukan pengganti nasihat, diagnosis, atau perawatan dokter.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 Kalkulator Kesehatan Gratis](./README.md) · [Kembali ke Direktori Indonesia](../README.md) · [Buka alat gratis](https://healthvietnam.com/id/tools/diabetes-plate)
+[60 Free Health Calculators](./README.md) · [Back to Bahasa Indonesia Directory](../README.md) · [Open free calculator](https://healthvietnam.com/id/tools/diabetes-plate)

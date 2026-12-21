@@ -1,30 +1,31 @@
-# แบบประเมินความภาคภูมิใจในตนเองของวัยรุ่นและผู้ใหญ่ตอนต้น (Rosenberg RSES)
+# Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)
 
-> ประเมินความภาคภูมิใจในตนเองของวัยรุ่นด้วยแบบวัด Rosenberg RSES 10 ข้อพร้อมการกลับคะแนนอัตโนมัติ
+> Validated 10-item Rosenberg Self-Esteem Scale (0–30 with exact reverse scoring) for teens and young adults, 100% browser-private.
 
-- **ใช้งานออนไลน์:** [**https://healthvietnam.com/th/tools/teen-self-esteem**](https://healthvietnam.com/th/tools/teen-self-esteem)
-- **ตรวจสอบล่าสุด:** 2026-12-14 · **เวอร์ชันสูตร:** `v2.0.0` · **อัปเดตล่าสุด:** 2026-12-14
-- **Category:** สุขภาพจิตและพฤติกรรม
-- **ระเบียบวิธีทางคลินิกและหลักฐานอ้างอิง:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/th/tools/teen-self-esteem**](https://healthvietnam.com/th/tools/teen-self-esteem)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Mental & Behavioral Health
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/th/tools/methodology](https://healthvietnam.com/th/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "teen-self-esteem"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ประมวลผลบนเบราว์เซอร์ 100% ไม่ต้องเข้าสู่ระบบและไม่เก็บข้อมูลสุขภาพส่วนตัว
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ขอบเขตการใช้งานและข้อจำกัด
+## Clinical Scope & Limitations
 
 Reflects current self-worth perceptions, not a clinical psychiatric diagnosis.
 
 ---
 
-## เอกสารอ้างอิงทางคลินิก
+## Primary Clinical References
 
 - [Rosenberg Self-Esteem Scale (1965)](https://fetzer.org/sites/default/files/images/stories/pdf/selfmeasures/Self_Measures_for_Self-Esteem_ROSENBERG_SELF-ESTEEM.pdf)
 - [Nemours TeensHealth Self-Esteem](https://kidshealth.org/en/teens/self-esteem-quiz.html)
 
 ---
 
-## คำถามที่พบบ่อย
+## Frequently Asked Questions
 
 ### What is the normal RSES range?
 
@@ -32,26 +33,25 @@ Reflects current self-worth perceptions, not a clinical psychiatric diagnosis.
 
 ---
 
-## เครื่องมือที่เกี่ยวข้อง
+## Related Free Clinical Calculators
 
-- [แบบคัดกรองภาวะซึมเศร้า (PHQ-9) วิตกกังวล (GAD-7) และไบโพลาร์ (MDQ)](./depression-anxiety-bipolar.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/depression-anxiety-bipolar)
-- [ชุดประเมินแอลกอฮอล์: AUDIT-C, ระดับแอลกอฮอล์ในเลือด Watson (BAC) และหน่วยดื่ม 10 กรัม](./alcohol-suite.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/alcohol-suite)
-- [แบบประเมินภาวะติดนิโคติน (FTND), Pack-Years และเงินออมเมื่อเลิกบุหรี่](./nicotine-quit.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/nicotine-quit)
-- [แบบคัดกรองความเสี่ยงประสบการณ์ทางจิตเบื้องต้น (PQ-B 21 ข้อ)](./psychosis-screening.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/psychosis-screening)
-- [แบบคัดกรองการเสพติดสารและพฤติกรรมแบบไม่ระบุตัวตน (DSM-5 + CAGE-AID)](./substance-addiction.md) — [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/substance-addiction)
+- [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./depression-anxiety-bipolar.md) — [Open free calculator](https://healthvietnam.com/th/tools/depression-anxiety-bipolar)
+- [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) — [Open free calculator](https://healthvietnam.com/th/tools/alcohol-suite)
+- [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/th/tools/nicotine-quit)
+- [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/th/tools/psychosis-screening)
 
 ---
 
-## อ่านในภาษาอื่น
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/tools/teen-self-esteem)) · [English](../../en/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/en/tools/teen-self-esteem)) · [简体中文](../../zh/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/zh/tools/teen-self-esteem)) · **ภาษาไทย** · [Bahasa Indonesia](../../id/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/id/tools/teen-self-esteem)) · [ພາສາລາວ](../../lo/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/lo/tools/teen-self-esteem)) · [ភាសាខ្មែរ](../../km/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/km/tools/teen-self-esteem)) · [မြန်မာဘာသာ](../../my/calculators/teen-self-esteem.md) ([Web](https://healthvietnam.com/my/tools/teen-self-esteem))
 
 ---
 
-## ข้อจำกัดความรับผิดชอบทางการแพทย์
+## Medical Disclaimer
 
-เนื้อหานี้จัดทำขึ้นเพื่อการศึกษาและข้อมูลทั่วไปเท่านั้น ไม่สามารถใช้แทนการวินิจฉัยหรือการรักษาจากแพทย์ผู้เชี่ยวชาญได้
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[เครื่องมือสุขภาพฟรี 41 รายการ](./README.md) · [กลับสู่สารบัญภาษาไทย](../README.md) · [เปิดเครื่องมือฟรี](https://healthvietnam.com/th/tools/teen-self-esteem)
+[60 Free Health Calculators](./README.md) · [Back to ภาษาไทย Directory](../README.md) · [Open free calculator](https://healthvietnam.com/th/tools/teen-self-esteem)

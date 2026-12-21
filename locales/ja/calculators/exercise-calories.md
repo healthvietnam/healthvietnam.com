@@ -1,46 +1,57 @@
-# 運動消費カロリー（MET 2024）・5段階目標心拍数ゾーン
+# Exercise Calories Burned (MET) & Heart Rate Zones
 
-> 2024年MET基準による消費カロリーとカルボーネン/田中式による5段階心拍ゾーンを算出。
+> Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka).
 
-- **オンライン計算:** [**https://healthvietnam.com/en/tools/exercise-calories**](https://healthvietnam.com/en/tools/exercise-calories)
-- **最終医療レビュー:** 2026-11-25 · **計算式バージョン:** `v1.1.0` · **最終更新日:** 2026-12-14
-- **計算式と臨床エビデンス:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/exercise-calories**](https://healthvietnam.com/en/tools/exercise-calories)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "exercise-calories"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 計算はすべてブラウザ内で100%完結します。ログイン不要で、個人の検査値や測定値がサーバーへ送信されることはありません。
-
----
-
-## 適用範囲と医学的留意事項
-
-Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response — consult your physician for safe training zones.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 一次臨床ガイドライン・参考文献
+## Clinical Scope & Limitations
+
+Values are population estimates. Beta-blockers and cardiac conditions alter heart rate response; consult your physician for safe training zones.
+
+---
+
+## Primary Clinical References
 
 - [2024 Adult Compendium of Physical Activities](https://pacompendium.com/adult-compendium/)
 - [Tanaka et al., JACC 2001 (HRmax = 208 − 0.7 × age)](https://pubmed.ncbi.nlm.nih.gov/11153730/)
 
 ---
 
-## 関連する無料臨床計算ツール
+## Frequently Asked Questions
 
-- [1日水分摂取量・90分睡眠サイクル計算ツール](./sleep.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/sleep)
-- [出産予定日・妊娠週数計算ツール](./due-date.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/due-date)
-- [排卵日・妊娠しやすい期間（6日間）予測ツール](./ovulation.md) — [無料ツールで計算する →](https://healthvietnam.com/en/tools/ovulation)
+### Which heart rate zone is best for fat burning and endurance?
 
----
-
-## 他の言語で読む（全15言語）
-
-[Tiếng Việt](../../vi/calculators/exercise-calories.md) · [English](../../en/calculators/exercise-calories.md) · [简体中文](../../zh/calculators/exercise-calories.md) · [ភាសាខ្មែរ](../../km/calculators/exercise-calories.md) · [ພາສາລາວ](../../lo/calculators/exercise-calories.md) · [မြန်မာဘာသာ](../../my/calculators/exercise-calories.md) · [ภาษาไทย](../../th/calculators/exercise-calories.md) · [Bahasa Indonesia](../../id/calculators/exercise-calories.md) · [Русский](../../ru/calculators/exercise-calories.md) · [Português](../../pt/calculators/exercise-calories.md) · [Français](../../fr/calculators/exercise-calories.md) · [Deutsch](../../de/calculators/exercise-calories.md) · **日本語** · [한국어](../../ko/calculators/exercise-calories.md) · [हिन्दी](../../hi/calculators/exercise-calories.md)
+Zone 2 (60–70%) builds aerobic base and fat oxidation sustainably with lower injury risk.
 
 ---
 
-## 医療免責事項
+## Related Free Clinical Calculators
 
-本ディレクトリおよびHealthVietnam.comの情報は教育・情報提供のみを目的としており、医師による診断・治療・医療アドバイスに代わるものではありません。緊急時は直ちに医療機関または救急サービスへご連絡ください。
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) — [Open free calculator](https://healthvietnam.com/en/tools/due-date)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
 
 ---
 
-[← 41種の無料臨床計算ツール](./README.md) · [日本語ディレクトリへ戻る](../README.md) · [無料ツールで計算する →](https://healthvietnam.com/en/tools/exercise-calories)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/tools/exercise-calories)) · [English](../../en/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/en/tools/exercise-calories)) · [简体中文](../../zh/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/zh/tools/exercise-calories)) · [ภาษาไทย](../../th/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/th/tools/exercise-calories)) · [Bahasa Indonesia](../../id/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/id/tools/exercise-calories)) · [ພາສາລາວ](../../lo/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/lo/tools/exercise-calories)) · [ភាសាខ្មែរ](../../km/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/km/tools/exercise-calories)) · [မြန်မာဘာသာ](../../my/calculators/exercise-calories.md) ([Web](https://healthvietnam.com/my/tools/exercise-calories))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 日本語 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)

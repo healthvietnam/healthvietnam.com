@@ -1,21 +1,21 @@
 # Perguntas Frequentes — Health Vietnam (Português)
 
-> Health Vietnam (healthvietnam.com) é uma biblioteca médica multilíngue baseada em evidências que reúne 28 especialidades clínicas, 131 subespecialidades, 961 tópicos A–Z, mais de 1.028.000 páginas em 8 idiomas, 16 calculadoras clínicas gratuitas (privadas no navegador) e um servidor Remote MCP sem autenticação com 5 Agent Skills.
+> Health Vietnam (healthvietnam.com) é uma biblioteca médica multilíngue baseada em evidências que reúne 28 especialidades clínicas, 131 subespecialidades, 961 tópicos A–Z, mais de 1.028.000 páginas em 8 idiomas, 60 calculadoras clínicas gratuitas (privadas no navegador) e um servidor Remote MCP sem autenticação com 5 Agent Skills.
 
-- **Última atualização:** 2026-12-14
-- **Acessar no HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [41 Calculators](https://healthvietnam.com/en/tools)
+- **Última atualização:** 2026-12-21
+- **Acessar no HealthVietnam.com:** [https://healthvietnam.com/en](https://healthvietnam.com/en) · [60 Calculators](https://healthvietnam.com/en/tools)
 
 ---
 
 ## O que é o Health Vietnam?
 
-Health Vietnam (healthvietnam.com) é uma plataforma gratuita de educação médica baseada em evidências com mais de 1 milhão de páginas em 8 idiomas, 16 calculadoras clínicas privadas no navegador e um servidor Remote MCP gratuito com 5 Agent Skills.
+Health Vietnam (healthvietnam.com) é uma plataforma gratuita de educação médica baseada em evidências com mais de 1 milhão de páginas em 8 idiomas, 60 calculadoras clínicas privadas no navegador e um servidor Remote MCP gratuito com 5 Agent Skills.
 
 ---
 
 ## As calculadoras enviam meus dados de saúde para algum servidor?
 
-Não. Todas as 16 calculadoras rodam 100% no seu navegador, sem login e sem armazenar medições pessoais.
+Não. Todas as 60 calculadoras rodam 100% no seu navegador, sem login e sem armazenar medições pessoais.
 
 ---
 

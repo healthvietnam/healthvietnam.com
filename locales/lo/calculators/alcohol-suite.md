@@ -1,30 +1,31 @@
-# ຊຸດປະເມີນເຫຼົ້າ: AUDIT-C, ລະດັບເຫຼົ້າໃນເລືອດ Watson (BAC) ແລະ ໜ່ວຍດື່ມ 10g
+# Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks
 
-> ກວດຄັດກອງ AUDIT-C, ປະເມີນລະດັບເຫຼົ້າໃນເລືອດ Watson (1980), ແຄລໍຣີ ແລະ ຄ່າໃຊ້ຈ່າຍປະຈຳອາທິດ.
+> Screen drinking patterns with AUDIT-C, convert drinks to WHO 10g units, estimate Watson (1980) TBW BAC with conservative clearance bands, and tally weekly calories & spending.
 
-- **ໃຊ້ອອນລາຍ:** [**https://healthvietnam.com/lo/tools/alcohol-suite**](https://healthvietnam.com/lo/tools/alcohol-suite)
-- **ກວດສອບຫຼ້າສຸດ:** 2026-12-14 · **ເວີຊັນສູດ:** `v2.0.0` · **ອັບເດດຫຼ້າສຸດ:** 2026-12-14
-- **Category:** ສຸຂະພາບຈິດ ແລະ ພຶດຕິກຳ
-- **ວິທີການ ແລະ ຫຼັກຖານທາງການແພດ:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/lo/tools/alcohol-suite**](https://healthvietnam.com/lo/tools/alcohol-suite)
+- **Last medical review:** 2026-12-14 · **Formula version:** `2.0.0` · **Last updated:** 2026-12-21
+- **Category:** Mental & Behavioral Health
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/lo/tools/methodology](https://healthvietnam.com/lo/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "alcohol-suite"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ຄຳນວນໃນເບຣົາເຊີ 100% ບໍ່ຕ້ອງລົງທະບຽນ.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ຂອບເຂດ ແລະ ຂໍ້ຈຳກັດທາງການແພດ
+## Clinical Scope & Limitations
 
 BAC and clearance times are educational estimates only and vary widely by genetics and liver health. NEVER use this tool to decide whether to drive.
 
 ---
 
-## ເອກະສານອ້າງອີງ
+## Primary Clinical References
 
 - [Bush et al., Arch Intern Med 1998 (AUDIT-C)](https://pubmed.ncbi.nlm.nih.gov/9738608/)
 - [Watson et al., Am J Clin Nutr 1980 (Total Body Water)](https://pubmed.ncbi.nlm.nih.gov/6986753/)
 
 ---
 
-## ຄຳຖາມທີ່ພົບເລື້ອຍ
+## Frequently Asked Questions
 
 ### How many WHO 10g standard drinks are in a 330 mL 5% beer?
 
@@ -32,26 +33,25 @@ Approximately 1.30 standard drinks (13 g pure ethanol), since WHO and Vietnam de
 
 ---
 
-## ເຄື່ອງມືທີ່ກ່ຽວຂ້ອງ
+## Related Free Clinical Calculators
 
-- [ແບບຄັດກອງຊຶມເສົ້າ (PHQ-9), ກັງວົນ (GAD-7) ແລະ ໄບໂພລາ (MDQ)](./depression-anxiety-bipolar.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/depression-anxiety-bipolar)
-- [ການຕິດນິໂຄຕິນ (FTND), Pack-Years ແລະ ເງິນອອມເມື່ອເຊົາສູບຢາ](./nicotine-quit.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/nicotine-quit)
-- [ແບບຄັດກອງຄວາມສ່ຽງອາການທາງຈິດເບື້ອງຕົ້ນ (PQ-B 21 ຂໍ້)](./psychosis-screening.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/psychosis-screening)
-- [ແບບຄັດກອງການເສບຕິດສານ ແລະ ພຶດຕິກຳແບບບໍ່ລະບຸຕົວຕົນ (DSM-5 + CAGE-AID)](./substance-addiction.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/substance-addiction)
-- [ມາດຕາສ່ວນຄວາມພູມໃຈໃນຕົນເອງຂອງໄວລຸ້ນ (Rosenberg RSES)](./teen-self-esteem.md) — [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/teen-self-esteem)
+- [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./depression-anxiety-bipolar.md) — [Open free calculator](https://healthvietnam.com/lo/tools/depression-anxiety-bipolar)
+- [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) — [Open free calculator](https://healthvietnam.com/lo/tools/nicotine-quit)
+- [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) — [Open free calculator](https://healthvietnam.com/lo/tools/psychosis-screening)
+- [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) — [Open free calculator](https://healthvietnam.com/lo/tools/substance-addiction)
 
 ---
 
-## ອ່ານເປັນພາສາອື່ນ
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/tools/alcohol-suite)) · [English](../../en/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/en/tools/alcohol-suite)) · [简体中文](../../zh/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/zh/tools/alcohol-suite)) · [ภาษาไทย](../../th/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/th/tools/alcohol-suite)) · [Bahasa Indonesia](../../id/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/id/tools/alcohol-suite)) · **ພາສາລາວ** · [ភាសាខ្មែរ](../../km/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/km/tools/alcohol-suite)) · [မြန်မာဘာသာ](../../my/calculators/alcohol-suite.md) ([Web](https://healthvietnam.com/my/tools/alcohol-suite))
 
 ---
 
-## ຂໍ້ປະຕິເສດຄວາມຮັບຜິດຊອບທາງການແພດ
+## Medical Disclaimer
 
-ເນື້ອຫານີ້ແມ່ນເພື່ອໃຫ້ຂໍ້ມູນ ແລະ ການສຶກສາເທົ່ານັ້ນ ບໍ່ສາມາດທົດແທນຄຳແນະນຳ ຫຼື ການປິ່ນປົວຈາກທ່ານໝໍໄດ້.
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[41 ເຄື່ອງມືສຸຂະພາບຟຣີ](./README.md) · [ກັບໄປສາລະບານພາສາລາວ](../README.md) · [ເປີດເຄື່ອງມືຟຣີ](https://healthvietnam.com/lo/tools/alcohol-suite)
+[60 Free Health Calculators](./README.md) · [Back to ພາສາລາວ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/lo/tools/alcohol-suite)

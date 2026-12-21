@@ -1,8 +1,8 @@
 # បញ្ជីណែនាំសុខភាព និងវេជ្ជសាស្ត្រ Health Vietnam (ភាសាខ្មែរ)
 
-> Health Vietnam (healthvietnam.com) គឺជាបណ្ណាល័យចំណេះដឹងសុខភាព ជំងឺ ការពិនិត្យមន្ទីរពិសោធន៍ អាហារូបត្ថម្ភ និងឧបករណ៍គណនាសុខភាពឥតគិតថ្លៃចំនួន ១៦ ក្នុង ៨ ភាសា ដោយផ្អែកលើភស្តុតាងវេជ្ជសាស្ត្រ និងស្តង់ដារ WHO អាស៊ី-ប៉ាស៊ីហ្វិក។
+> Health Vietnam (`healthvietnam.com`) គឺជាបណ្ណាល័យចំណេះដឹងសុខភាព ជំងឺ ការពិនិត្យមន្ទីរពិសោធន៍ អាហារូបត្ថម្ភ **ឧបករណ៍គណនាសុខភាពឥតគិតថ្លៃ 60**, **តេស្តសុខភាព 52** និង **Public Remote MCP (12 ឧបករណ៍)** ក្នុង 8 ភាសា ដោយផ្អែកលើភស្តុតាងវេជ្ជសាស្ត្រ និងស្តង់ដារ WHO អាស៊ី-ប៉ាស៊ីហ្វិក។
 
-- **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-14
+- **ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ:** 2026-12-21
 - **ចូលមើលនៅលើ HealthVietnam.com:** [https://healthvietnam.com/km](https://healthvietnam.com/km)
 - **អានជាភាសាផ្សេងទៀត:** [Tiếng Việt](../vi/README.md) · [English](../en/README.md) · [简体中文](../zh/README.md) · [ภาษาไทย](../th/README.md) · [Bahasa Indonesia](../id/README.md) · [ພາສາລາວ](../lo/README.md) · **ភាសាខ្មែរ** · [မြန်မာဘာသာ](../my/README.md)
 
@@ -12,10 +12,11 @@
 
 - **ទំព័រដើម:** [https://healthvietnam.com/km](https://healthvietnam.com/km)
 - **ជំងឺ និងឯកទេសវេជ្ជសាស្ត្រ:** [https://healthvietnam.com/km/conditions](https://healthvietnam.com/km/conditions)
-- **ឧបករណ៍គណនាសុខភាពឥតគិតថ្លៃ ១៦:** [https://healthvietnam.com/km/tools](https://healthvietnam.com/km/tools) · [Local Index](./calculators/README.md)
+- **ឧបករណ៍គណនាសុខភាពឥតគិតថ្លៃ 60:** [https://healthvietnam.com/km/tools](https://healthvietnam.com/km/tools) · [វិធីសាស្ត្រឧបករណ៍ 60](https://healthvietnam.com/km/tools/methodology) · [Local Index](./calculators/README.md)
+- **តេស្តសុខភាពអន្តរកម្ម 52:** [https://healthvietnam.com/km/quizzes](https://healthvietnam.com/km/quizzes) · [វិធីសាស្ត្រតេស្ត 52](https://healthvietnam.com/km/quizzes/methodology)
+- **Public Remote MCP និង 5 AI Agent Skills:** [`mcp-and-skills.md`](./mcp-and-skills.md) · [ទំព័រ AI Agent](https://healthvietnam.com/km/ai-agent)
 - **អត្ថបទថ្មីៗបំផុត:** [https://healthvietnam.com/km/articles](https://healthvietnam.com/km/articles)
-- **រូបមន្ត និងភស្តុតាងគ្លីនិក:** [https://healthvietnam.com/km/tools/methodology](https://healthvietnam.com/km/tools/methodology)
-- **ស្តង់ដារបោះពុម្ពផ្សាយ:** [https://healthvietnam.com/km/pages/about](https://healthvietnam.com/km/pages/about) · **ក្រុមប្រឹក្សាវេជ្ជសាស្ត្រ:** [https://healthvietnam.com/km/pages/medical-expert-board](https://healthvietnam.com/km/pages/medical-expert-board)
+- **អំពីយើង និងតម្លាភាព:** [https://healthvietnam.com/km/pages/about](https://healthvietnam.com/km/pages/about) · **ទំនាក់ទំនង និងកែតម្រូវ:** [https://healthvietnam.com/km/pages/contact](https://healthvietnam.com/km/pages/contact)
 
 ---
 

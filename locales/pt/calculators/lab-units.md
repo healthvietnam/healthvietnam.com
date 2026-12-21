@@ -1,45 +1,56 @@
-# Conversor de Unidades Laboratoriais (SI mmol/L, µmol/L ↔ mg/dL)
+# Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)
 
-> Converte 9 exames comuns de sangue entre unidades internacionais (SI) e convencionais (mg/dL).
+> Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin.
 
-- **Calcular Online:** [**https://healthvietnam.com/en/tools/lab-units**](https://healthvietnam.com/en/tools/lab-units)
-- **Última revisão médica:** 2026-11-25 · **Versão da fórmula:** `v1.1.0` · **Última atualização:** 2026-12-14
-- **Metodologia Clínica e Fórmulas:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/lab-units**](https://healthvietnam.com/en/tools/lab-units)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "lab-units"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% processado no seu navegador — sem login e sem envio de medições pessoais para servidores externos.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Escopo Clínico e Limitações
+## Clinical Scope & Limitations
 
 Conversion factors depend on molar mass and differ by analyte; always select the exact analyte before converting.
 
 ---
 
-## Referências Clínicas Primárias
+## Primary Clinical References
 
-- [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
-
----
-
-## Calculadoras Clínicas Relacionadas
-
-- [Calculadora de Função Renal eGFR (CKD-EPI 2021)](./egfr.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/egfr)
-- [Índice de Fibrose Hepática FIB-4 e Razão AST/ALT](./fib4.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/fib4)
-- [Interpretação de Hemograma (CBC) e Contagem de Neutrófilos (ANC)](./cbc.md) — [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/cbc)
+- [AMA Manual of Style: SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
 
 ---
 
-## Ler em outros idiomas (15)
+## Frequently Asked Questions
 
-[Tiếng Việt](../../vi/calculators/lab-units.md) · [English](../../en/calculators/lab-units.md) · [简体中文](../../zh/calculators/lab-units.md) · [ភាសាខ្មែរ](../../km/calculators/lab-units.md) · [ພາສາລາວ](../../lo/calculators/lab-units.md) · [မြန်မာဘာသာ](../../my/calculators/lab-units.md) · [ภาษาไทย](../../th/calculators/lab-units.md) · [Bahasa Indonesia](../../id/calculators/lab-units.md) · [Русский](../../ru/calculators/lab-units.md) · **Português** · [Français](../../fr/calculators/lab-units.md) · [Deutsch](../../de/calculators/lab-units.md) · [日本語](../../ja/calculators/lab-units.md) · [한국어](../../ko/calculators/lab-units.md) · [हिन्दी](../../hi/calculators/lab-units.md)
+### Why do Vietnamese labs use mmol/L instead of mg/dL?
 
----
-
-## Aviso Médico
-
-As informações neste diretório e no HealthVietnam.com têm finalidade estritamente educacional e não substituem consulta, diagnóstico ou tratamento médico profissional. Em caso de emergência, procure atendimento imediato.
+Vietnam and Europe follow the International System of Units (SI), whereas the United States uses conventional mass-based units.
 
 ---
 
-[← 41 Calculadoras Clínicas Gratuitas](./README.md) · [Voltar ao Diretório em Português](../README.md) · [Abrir calculadora grátis →](https://healthvietnam.com/en/tools/lab-units)
+## Related Free Clinical Calculators
+
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
+
+---
+
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/lab-units.md) ([Web](https://healthvietnam.com/tools/lab-units)) · [English](../../en/calculators/lab-units.md) ([Web](https://healthvietnam.com/en/tools/lab-units)) · [简体中文](../../zh/calculators/lab-units.md) ([Web](https://healthvietnam.com/zh/tools/lab-units)) · [ภาษาไทย](../../th/calculators/lab-units.md) ([Web](https://healthvietnam.com/th/tools/lab-units)) · [Bahasa Indonesia](../../id/calculators/lab-units.md) ([Web](https://healthvietnam.com/id/tools/lab-units)) · [ພາສາລາວ](../../lo/calculators/lab-units.md) ([Web](https://healthvietnam.com/lo/tools/lab-units)) · [ភាសាខ្មែរ](../../km/calculators/lab-units.md) ([Web](https://healthvietnam.com/km/tools/lab-units)) · [မြန်မာဘာသာ](../../my/calculators/lab-units.md) ([Web](https://healthvietnam.com/my/tools/lab-units))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Português Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/lab-units)

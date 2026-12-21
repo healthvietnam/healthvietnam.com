@@ -93,4 +93,4 @@ Please:
 
 ---
 
-[← Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [Remote MCP Setup](../mcp/README.md)
+[Back to Master Directory](../README.md) · [5 Agent Skills](../skills/README.md) · [Public Remote MCP (12 Tools)](../mcp/README.md) · [Tools Methodology](https://healthvietnam.com/en/tools/methodology) · [Quizzes Methodology](https://healthvietnam.com/en/quizzes/methodology)

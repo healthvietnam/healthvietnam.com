@@ -1,45 +1,56 @@
-# 혈액검사 단위 변환기 (SI mmol/L·µmol/L ↔ mg/dL)
+# Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)
 
-> 혈당, 콜레스테롤, 중성지방, 크레아티닌, 요산, 요소, 빌리루빈, 칼슘, 헤모글로빈 9개 항목을 즉시 변환합니다.
+> Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin.
 
-- **온라인 계산:** [**https://healthvietnam.com/en/tools/lab-units**](https://healthvietnam.com/en/tools/lab-units)
-- **최근 의학 검토일:** 2026-11-25 · **공식 버전:** `v1.1.0` · **최종 업데이트:** 2026-12-14
-- **임상 계산 공식 및 의학적 근거:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/lab-units**](https://healthvietnam.com/en/tools/lab-units)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "lab-units"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 모든 계산은 브라우저에서 100% 로컬 실행됩니다. 회원가입이 필요 없으며 개인 건강 수치가 서버로 전송되지 않습니다.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## 적용 범위 및 의학적 주의사항
+## Clinical Scope & Limitations
 
 Conversion factors depend on molar mass and differ by analyte; always select the exact analyte before converting.
 
 ---
 
-## 주요 임상 가이드라인 및 참고문헌
+## Primary Clinical References
 
-- [AMA Manual of Style — SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
-
----
-
-## 관련 무료 임상 계산기
-
-- [신장기능 eGFR 계산기 (CKD-EPI 2021)](./egfr.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/egfr)
-- [간섬유화 지수 FIB-4 및 AST/ALT 비율 계산기](./fib4.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/fib4)
-- [일반혈액검사(CBC) 기본 해석 및 호중구(ANC) 계산기](./cbc.md) — [무료 계산기 열기 →](https://healthvietnam.com/en/tools/cbc)
+- [AMA Manual of Style: SI Conversion Table](https://academic.oup.com/amamanualofstyle/si-conversion-calculator)
 
 ---
 
-## 다른 언어로 읽기 (15개 언어)
+## Frequently Asked Questions
 
-[Tiếng Việt](../../vi/calculators/lab-units.md) · [English](../../en/calculators/lab-units.md) · [简体中文](../../zh/calculators/lab-units.md) · [ភាសាខ្មែរ](../../km/calculators/lab-units.md) · [ພາສາລາວ](../../lo/calculators/lab-units.md) · [မြန်မာဘာသာ](../../my/calculators/lab-units.md) · [ภาษาไทย](../../th/calculators/lab-units.md) · [Bahasa Indonesia](../../id/calculators/lab-units.md) · [Русский](../../ru/calculators/lab-units.md) · [Português](../../pt/calculators/lab-units.md) · [Français](../../fr/calculators/lab-units.md) · [Deutsch](../../de/calculators/lab-units.md) · [日本語](../../ja/calculators/lab-units.md) · **한국어** · [हिन्दी](../../hi/calculators/lab-units.md)
+### Why do Vietnamese labs use mmol/L instead of mg/dL?
 
----
-
-## 의학적 면책 조항
-
-본 디렉토리 및 HealthVietnam.com의 정보는 건강 교육 및 정보 제공 목적이며 의사의 전문적인 진단이나 치료를 대체할 수 없습니다. 응급 상황에서는 즉시 119 또는 가까운 응급실을 이용하세요.
+Vietnam and Europe follow the International System of Units (SI), whereas the United States uses conventional mass-based units.
 
 ---
 
-[← 무료 임상 건강 계산기 41종](./README.md) · [한국어 디렉토리로 돌아가기](../README.md) · [무료 계산기 열기 →](https://healthvietnam.com/en/tools/lab-units)
+## Related Free Clinical Calculators
+
+- [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) — [Open free calculator](https://healthvietnam.com/en/tools/egfr)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
+
+---
+
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/lab-units.md) ([Web](https://healthvietnam.com/tools/lab-units)) · [English](../../en/calculators/lab-units.md) ([Web](https://healthvietnam.com/en/tools/lab-units)) · [简体中文](../../zh/calculators/lab-units.md) ([Web](https://healthvietnam.com/zh/tools/lab-units)) · [ภาษาไทย](../../th/calculators/lab-units.md) ([Web](https://healthvietnam.com/th/tools/lab-units)) · [Bahasa Indonesia](../../id/calculators/lab-units.md) ([Web](https://healthvietnam.com/id/tools/lab-units)) · [ພາສາລາວ](../../lo/calculators/lab-units.md) ([Web](https://healthvietnam.com/lo/tools/lab-units)) · [ភាសាខ្មែរ](../../km/calculators/lab-units.md) ([Web](https://healthvietnam.com/km/tools/lab-units)) · [မြန်မာဘာသာ](../../my/calculators/lab-units.md) ([Web](https://healthvietnam.com/my/tools/lab-units))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to 한국어 Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/lab-units)

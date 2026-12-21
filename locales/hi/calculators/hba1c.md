@@ -1,46 +1,57 @@
-# HbA1c ↔ औसत ब्लड शुगर (eAG) कनवर्टर
+# HbA1c ↔ Average Blood Glucose (eAG) Converter
 
-> ADAG सूत्र से HbA1c (%), IFCC (mmol/mol) और औसत ग्लूकोज (mg/dL व mmol/L) का द्विदिशात्मक रूपांतरण।
+> Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation.
 
-- **ऑनलाइन गणना करें:** [**https://healthvietnam.com/en/tools/hba1c**](https://healthvietnam.com/en/tools/hba1c)
-- **अंतिम चिकित्सा समीक्षा:** 2026-11-25 · **फॉर्मूला संस्करण:** `v1.2.0` · **अंतिम अपडेट:** 2026-12-14
-- **क्लिनिकल सूत्र और प्रमाण:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/hba1c**](https://healthvietnam.com/en/tools/hba1c)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "hba1c"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% आपके ब्राउज़र में गणना — कोई लॉगिन आवश्यक नहीं और कोई व्यक्तिगत स्वास्थ्य डेटा सर्वर पर नहीं भेजा जाता।
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## चिकित्सीय सीमा और सावधानियां
+## Clinical Scope & Limitations
 
 HbA1c may be unreliable in anemia, recent transfusion, hemoglobinopathies (e.g. thalassemia), advanced CKD, or pregnancy.
 
 ---
 
-## प्राथमिक चिकित्सा दिशानिर्देश और संदर्भ
+## Primary Clinical References
 
 - [ADA ADAG Study (Nathan et al., Diabetes Care 2008)](https://pubmed.ncbi.nlm.nih.gov/18540046/)
 - [CDC A1C Test Reference Ranges](https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html)
 
 ---
 
-## संबंधित निःशुल्क स्वास्थ्य कैलकुलेटर
+## Frequently Asked Questions
 
-- [लिपिड प्रोफाइल विश्लेषक (Non-HDL, TC/HDL और LDL)](./lipid.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/lipid)
-- [ब्लड प्रेशर श्रेणी, MAP और पल्स प्रेशर कैलकुलेटर](./blood-pressure.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/blood-pressure)
-- [इंसुलिन प्रतिरोध कैलकुलेटर (HOMA-IR और TyG सूचकांक)](./homa-ir.md) — [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/homa-ir)
+### Does a single HbA1c ≥ 6.5% diagnose diabetes?
 
----
-
-## अन्य भाषाओं में पढ़ें (15 भाषाएं)
-
-[Tiếng Việt](../../vi/calculators/hba1c.md) · [English](../../en/calculators/hba1c.md) · [简体中文](../../zh/calculators/hba1c.md) · [ភាសាខ្មែរ](../../km/calculators/hba1c.md) · [ພາສາລາວ](../../lo/calculators/hba1c.md) · [မြန်မာဘာသာ](../../my/calculators/hba1c.md) · [ภาษาไทย](../../th/calculators/hba1c.md) · [Bahasa Indonesia](../../id/calculators/hba1c.md) · [Русский](../../ru/calculators/hba1c.md) · [Português](../../pt/calculators/hba1c.md) · [Français](../../fr/calculators/hba1c.md) · [Deutsch](../../de/calculators/hba1c.md) · [日本語](../../ja/calculators/hba1c.md) · [한국어](../../ko/calculators/hba1c.md) · **हिन्दी**
+No single test should be used for self-diagnosis; physicians typically confirm with repeat testing and clinical evaluation.
 
 ---
 
-## चिकित्सा अस्वीकरण
+## Related Free Clinical Calculators
 
-इस निर्देशिका और HealthVietnam.com पर दी गई जानकारी केवल स्वास्थ्य शिक्षा और सामान्य संदर्भ के लिए है। यह किसी योग्य डॉक्टर की सलाह, निदान या उपचार का विकल्प नहीं है। आपातकालीन स्थिति में तुरंत चिकित्सा सहायता लें।
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/en/tools/lipid)
+- [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) — [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/en/tools/homa-ir)
 
 ---
 
-[← 41 निःशुल्क स्वास्थ्य कैलकुलेटर](./README.md) · [हिन्दी निर्देशिका पर वापस जाएं](../README.md) · [निःशुल्क कैलकुलेटर खोलें →](https://healthvietnam.com/en/tools/hba1c)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/hba1c.md) ([Web](https://healthvietnam.com/tools/hba1c)) · [English](../../en/calculators/hba1c.md) ([Web](https://healthvietnam.com/en/tools/hba1c)) · [简体中文](../../zh/calculators/hba1c.md) ([Web](https://healthvietnam.com/zh/tools/hba1c)) · [ภาษาไทย](../../th/calculators/hba1c.md) ([Web](https://healthvietnam.com/th/tools/hba1c)) · [Bahasa Indonesia](../../id/calculators/hba1c.md) ([Web](https://healthvietnam.com/id/tools/hba1c)) · [ພາສາລາວ](../../lo/calculators/hba1c.md) ([Web](https://healthvietnam.com/lo/tools/hba1c)) · [ភាសាខ្មែរ](../../km/calculators/hba1c.md) ([Web](https://healthvietnam.com/km/tools/hba1c)) · [မြန်မာဘာသာ](../../my/calculators/hba1c.md) ([Web](https://healthvietnam.com/my/tools/hba1c))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to हिन्दी Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/hba1c)

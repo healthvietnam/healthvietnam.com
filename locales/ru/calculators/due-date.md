@@ -1,45 +1,56 @@
-# Калькулятор ПДР и срока беременности
+# Pregnancy Due Date & Gestational Age Calculator
 
-> Расчёт предполагаемой даты родов, срока (недели + дни), триместра и ключевых скринингов по ПМ, ЭКО или УЗИ.
+> Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound.
 
-- **Рассчитать онлайн:** [**https://healthvietnam.com/en/tools/due-date**](https://healthvietnam.com/en/tools/due-date)
-- **Последняя мед. проверка:** 2026-11-25 · **Версия формулы:** `v1.1.0` · **Последнее обновление:** 2026-12-14
-- **Клиническая методология и формулы:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/due-date**](https://healthvietnam.com/en/tools/due-date)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lifestyle, Fitness & Maternity
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "due-date"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% вычислений выполняются локально в вашем браузере — без регистрации и без передачи личных медицинских данных на сервер.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Область применения и клинические ограничения
+## Clinical Scope & Limitations
 
 Estimates only. Per ACOG, first-trimester ultrasound (crown-rump length) is the most accurate method for establishing due date.
 
 ---
 
-## Первоисточники и клинические рекомендации
+## Primary Clinical References
 
-- [ACOG Committee Opinion No. 700 — Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
-
----
-
-## Связанные бесплатные калькуляторы
-
-- [Норма воды и 90-минутные циклы сна](./sleep.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/sleep)
-- [Расход калорий (MET 2024) и 5 зон пульса](./exercise-calories.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/exercise-calories)
-- [Калькулятор овуляции и фертильного окна](./ovulation.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/ovulation)
+- [ACOG Committee Opinion No. 700: Estimating the Due Date](https://www.acog.org/clinical/guidance/committee-opinion/2017/05/methods-for-estimating-the-due-date)
 
 ---
 
-## Читать на других языках (15)
+## Frequently Asked Questions
 
-[Tiếng Việt](../../vi/calculators/due-date.md) · [English](../../en/calculators/due-date.md) · [简体中文](../../zh/calculators/due-date.md) · [ភាសាខ្មែរ](../../km/calculators/due-date.md) · [ພາສາລາວ](../../lo/calculators/due-date.md) · [မြန်မာဘာသာ](../../my/calculators/due-date.md) · [ภาษาไทย](../../th/calculators/due-date.md) · [Bahasa Indonesia](../../id/calculators/due-date.md) · **Русский** · [Português](../../pt/calculators/due-date.md) · [Français](../../fr/calculators/due-date.md) · [Deutsch](../../de/calculators/due-date.md) · [日本語](../../ja/calculators/due-date.md) · [한국어](../../ko/calculators/due-date.md) · [हिन्दी](../../hi/calculators/due-date.md)
+### Does a cycle shorter or longer than 28 days affect my due date?
 
----
-
-## Медицинский отказ от ответственности
-
-Материалы данного справочника и сайта HealthVietnam.com носят исключительно информационно-образовательный характер и не заменяют очную консультацию, диагностику или лечение у квалифицированного врача. При неотложных состояниях немедленно вызывайте скорую помощь.
+Yes. Our LMP calculator adjusts for cycles shorter or longer than 28 days, while ultrasound dating uses the exact scan age directly.
 
 ---
 
-[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/due-date)
+## Related Free Clinical Calculators
+
+- [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) — [Open free calculator](https://healthvietnam.com/en/tools/sleep)
+- [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) — [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories)
+- [Ovulation & Fertile Window Calculator](./ovulation.md) — [Open free calculator](https://healthvietnam.com/en/tools/ovulation)
+- [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) — [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia)
+
+---
+
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/due-date.md) ([Web](https://healthvietnam.com/tools/due-date)) · [English](../../en/calculators/due-date.md) ([Web](https://healthvietnam.com/en/tools/due-date)) · [简体中文](../../zh/calculators/due-date.md) ([Web](https://healthvietnam.com/zh/tools/due-date)) · [ภาษาไทย](../../th/calculators/due-date.md) ([Web](https://healthvietnam.com/th/tools/due-date)) · [Bahasa Indonesia](../../id/calculators/due-date.md) ([Web](https://healthvietnam.com/id/tools/due-date)) · [ພາສາລາວ](../../lo/calculators/due-date.md) ([Web](https://healthvietnam.com/lo/tools/due-date)) · [ភាសាខ្មែរ](../../km/calculators/due-date.md) ([Web](https://healthvietnam.com/km/tools/due-date)) · [မြန်မာဘာသာ](../../my/calculators/due-date.md) ([Web](https://healthvietnam.com/my/tools/due-date))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Русский Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/due-date)

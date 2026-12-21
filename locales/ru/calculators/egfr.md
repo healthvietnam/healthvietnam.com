@@ -1,46 +1,57 @@
-# Калькулятор СКФ почек eGFR (CKD-EPI 2021)
+# Kidney Function eGFR Calculator (CKD-EPI 2021)
 
-> Оценка скорости клубочковой фильтрации без расового коэффициента (CKD-EPI 2021) и определение стадии ХБП по KDIGO (G1–G5).
+> Estimate glomerular filtration rate (eGFR) using the 2021 race-free CKD-EPI creatinine equation with KDIGO G1–G5 staging.
 
-- **Рассчитать онлайн:** [**https://healthvietnam.com/en/tools/egfr**](https://healthvietnam.com/en/tools/egfr)
-- **Последняя мед. проверка:** 2026-11-25 · **Версия формулы:** `v1.1.0` · **Последнее обновление:** 2026-12-14
-- **Клиническая методология и формулы:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/en/tools/egfr**](https://healthvietnam.com/en/tools/egfr)
+- **Last medical review:** 2026-11-25 · **Formula version:** `1.1.0` · **Last updated:** 2026-12-21
+- **Category:** Lab Test Interpreters
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "egfr"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> 100% вычислений выполняются локально в вашем браузере — без регистрации и без передачи личных медицинских данных на сервер.
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## Область применения и клинические ограничения
+## Clinical Scope & Limitations
 
 For adults ≥ 18 with stable creatinine. Less accurate in acute kidney injury, pregnancy, or extreme muscle mass. CKD diagnosis requires ≥ 3 months persistence and/or albuminuria.
 
 ---
 
-## Первоисточники и клинические рекомендации
+## Primary Clinical References
 
 - [Inker et al., NEJM 2021 (CKD-EPI 2021)](https://pubmed.ncbi.nlm.nih.gov/34554658/)
 - [KDIGO 2024 CKD Clinical Practice Guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
 
 ---
 
-## Связанные бесплатные калькуляторы
+## Frequently Asked Questions
 
-- [Конвертер единиц анализов (СИ ммоль/л, мкмоль/л ↔ мг/дл)](./lab-units.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/lab-units)
-- [Индекс фиброза печени FIB-4 и соотношение АСТ/АЛТ](./fib4.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/fib4)
-- [Интерпретация общего анализа крови (ОАК) и ANC](./cbc.md) — [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/cbc)
+### Does eGFR < 60 automatically mean chronic kidney disease?
 
----
-
-## Читать на других языках (15)
-
-[Tiếng Việt](../../vi/calculators/egfr.md) · [English](../../en/calculators/egfr.md) · [简体中文](../../zh/calculators/egfr.md) · [ភាសាខ្មែរ](../../km/calculators/egfr.md) · [ພາສາລາວ](../../lo/calculators/egfr.md) · [မြန်မာဘာသာ](../../my/calculators/egfr.md) · [ภาษาไทย](../../th/calculators/egfr.md) · [Bahasa Indonesia](../../id/calculators/egfr.md) · **Русский** · [Português](../../pt/calculators/egfr.md) · [Français](../../fr/calculators/egfr.md) · [Deutsch](../../de/calculators/egfr.md) · [日本語](../../ja/calculators/egfr.md) · [한국어](../../ko/calculators/egfr.md) · [हिन्दी](../../hi/calculators/egfr.md)
+Not from a single test. KDIGO criteria require reduced eGFR or kidney damage markers (such as uACR) persisting for ≥ 3 months.
 
 ---
 
-## Медицинский отказ от ответственности
+## Related Free Clinical Calculators
 
-Материалы данного справочника и сайта HealthVietnam.com носят исключительно информационно-образовательный характер и не заменяют очную консультацию, диагностику или лечение у квалифицированного врача. При неотложных состояниях немедленно вызывайте скорую помощь.
+- [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) — [Open free calculator](https://healthvietnam.com/en/tools/lab-units)
+- [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) — [Open free calculator](https://healthvietnam.com/en/tools/fib4)
+- [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) — [Open free calculator](https://healthvietnam.com/en/tools/cbc)
+- [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) — [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter)
 
 ---
 
-[← 41 бесплатных медицинских калькуляторов](./README.md) · [Назад к русскому справочнику](../README.md) · [Открыть калькулятор бесплатно →](https://healthvietnam.com/en/tools/egfr)
+## Read in other languages
+
+[Tiếng Việt](../../vi/calculators/egfr.md) ([Web](https://healthvietnam.com/tools/egfr)) · [English](../../en/calculators/egfr.md) ([Web](https://healthvietnam.com/en/tools/egfr)) · [简体中文](../../zh/calculators/egfr.md) ([Web](https://healthvietnam.com/zh/tools/egfr)) · [ภาษาไทย](../../th/calculators/egfr.md) ([Web](https://healthvietnam.com/th/tools/egfr)) · [Bahasa Indonesia](../../id/calculators/egfr.md) ([Web](https://healthvietnam.com/id/tools/egfr)) · [ພາສາລາວ](../../lo/calculators/egfr.md) ([Web](https://healthvietnam.com/lo/tools/egfr)) · [ភាសាខ្មែរ](../../km/calculators/egfr.md) ([Web](https://healthvietnam.com/km/tools/egfr)) · [မြန်မာဘာသာ](../../my/calculators/egfr.md) ([Web](https://healthvietnam.com/my/tools/egfr))
+
+---
+
+## Medical Disclaimer
+
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+
+---
+
+[60 Free Health Calculators](./README.md) · [Back to Русский Directory](../README.md) · [Open free calculator](https://healthvietnam.com/en/tools/egfr)

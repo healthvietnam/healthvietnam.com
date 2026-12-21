@@ -1,29 +1,31 @@
-# သွေးပေါင်ချိန်အဆင့်၊ MAP နှင့် သွေးခုန်နှုန်းဖိအား တွက်ချက်ကိရိယာ
+# Blood Pressure Category, MAP & Pulse Pressure Calculator
 
-> VNHA/ESC လမ်းညွှန်ချက်အတိုင်း သွေးပေါင်ချိန်အဆင့်ခွဲခြားပြီး MAP နှင့် သွေးခုန်နှုန်းဖိအား တွက်ချက်ကာ သွေးတိုးအရေးပေါ်အခြေအနေကို သတိပေးပါသည်။
+> Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis.
 
-- **အွန်လိုင်းအသုံးပြုရန်:** [**https://healthvietnam.com/my/tools/blood-pressure**](https://healthvietnam.com/my/tools/blood-pressure)
-- **နောက်ဆုံးစိစစ်မှု:** 2026-11-25 · **ပုံသေနည်းဗားရှင်း:** `v1.1.0` · **နောက်ဆုံးအပ်ဒိတ်:** 2026-12-14
-- **Category:** နှလုံးနှင့် ဇီဝဖြစ်စဉ်
-- **ဆေးပညာနည်းလမ်းနှင့် သက်သေအထောက်အထား:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Calculate Online:** [**https://healthvietnam.com/my/tools/blood-pressure**](https://healthvietnam.com/my/tools/blood-pressure)
+- **Last medical review:** 2026-12-21 · **Formula version:** `1.2.0` · **Last updated:** 2026-12-21
+- **Category:** Heart & Metabolism
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/my/tools/methodology](https://healthvietnam.com/my/tools/methodology)
+- **Remote MCP:** `calculate_health_metric` (`tool: "blood-pressure"`) — [MCP & Skills Guide](../mcp-and-skills.md)
 
-> **Privacy & Speed:** ဘရောက်ဇာအတွင်း 100% အလုပ်လုပ်ပြီး အကောင့်မလိုပါ။
-
----
-
-## အသုံးပြုနိုင်သည့် နယ်ပယ်နှင့် ကန့်သတ်ချက်
-
-လူကြီးများအတွက်သာ။ သွေးပေါင်ချိန် ≥ 180/120 mmHg နှင့်အတူ ရင်ဘတ်အောင့်ခြင်း၊ အသက်ရှူကျပ်ခြင်း၊ ဦးနှောက်အာရုံကြောလက္ခဏာ သို့မဟုတ် အမြင်ဝေဝါးခြင်းရှိပါက အရေးပေါ်ကုသမှု ချက်ချင်းခံယူပါ။
+> **Privacy & Speed:** 100% browser-private — no account required and personal calculations run locally in your browser.
 
 ---
 
-## ဆေးပညာ ကိုးကားချက်များ
+## Clinical Scope & Limitations
+
+Adults only. Readings ≥ 180/120 mmHg with chest pain, shortness of breath, neurological symptoms, or vision changes require emergency care. Note: in pregnancy/postpartum, BP ≥ 160/110 mmHg is severe-range hypertension requiring urgent obstetric evaluation.
+
+---
+
+## Primary Clinical References
 
 - [VSH / VNHA 2022 hypertension guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9532930/)
+- [2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (HBPM)](https://pubmed.ncbi.nlm.nih.gov/39210715/)
 
 ---
 
-## မေးလေ့ရှိသော မေးခွန်းများ
+## Frequently Asked Questions
 
 ### Why does VNHA/ESC use 140/90 vs ACC/AHA 130/80?
 
@@ -31,25 +33,25 @@ VNHA and European ESC guidelines diagnose hypertension at ≥ 140/90 mmHg and cl
 
 ---
 
-## ဆက်စပ် ကျန်းမာရေးကိရိယာများ
+## Related Free Clinical Calculators
 
-- [HbA1c ↔ ပျမ်းမျှသွေးတွင်းသကြားဓာတ် (eAG) ပြောင်းလဲကိရိယာ](./hba1c.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/hba1c)
-- [သွေးတွင်းအဆီဓာတ် စစ်ဆေးကိရိယာ (Non-HDL၊ TC/HDL နှင့် Friedewald LDL)](./lipid.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/lipid)
-- [၁၀ နှစ် နှလုံးသွေးကြောအန္တရာယ် တွက်ချက်ကိရိယာ (AHA PREVENT™ 2024)](./cardio-prevent.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/cardio-prevent)
-- [အင်ဆူလင်ခုခံမှု တွက်ချက်ကိရိယာ (HOMA-IR နှင့် TyG ညွှန်းကိန်း)](./homa-ir.md) — [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/homa-ir)
+- [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) — [Open free calculator](https://healthvietnam.com/my/tools/hba1c)
+- [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) — [Open free calculator](https://healthvietnam.com/my/tools/lipid)
+- [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) — [Open free calculator](https://healthvietnam.com/my/tools/cardio-prevent)
+- [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) — [Open free calculator](https://healthvietnam.com/my/tools/homa-ir)
 
 ---
 
-## အခြားဘာသာစကားဖြင့် ဖတ်ရန်
+## Read in other languages
 
 [Tiếng Việt](../../vi/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/tools/blood-pressure)) · [English](../../en/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/en/tools/blood-pressure)) · [简体中文](../../zh/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/zh/tools/blood-pressure)) · [ภาษาไทย](../../th/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/th/tools/blood-pressure)) · [Bahasa Indonesia](../../id/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/id/tools/blood-pressure)) · [ພາສາລາວ](../../lo/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/lo/tools/blood-pressure)) · [ភាសាខ្មែរ](../../km/calculators/blood-pressure.md) ([Web](https://healthvietnam.com/km/tools/blood-pressure)) · **မြန်မာဘာသာ**
 
 ---
 
-## ဆေးဘက်ဆိုင်ရာ ရှင်းလင်းချက်
+## Medical Disclaimer
 
-ဤအကြောင်းအရာသည် ဗဟုသုတနှင့် ပညာပေးရန်အတွက်သာဖြစ်ပြီး ဆရာဝန်၏ ဆေးဘက်ဆိုင်ရာအကြံဉာဏ်နှင့် ကုသမှုကို အစားမထိုးနိုင်ပါ။
+Content in this directory and on HealthVietnam.com is for informational and educational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
-[အခမဲ့ ကျန်းမာရေးကိရိယာ 41 ခု](./README.md) · [မြန်မာဘာသာ စာရင်းသို့ ပြန်သွားရန်](../README.md) · [ကိရိယာဖွင့်ရန်](https://healthvietnam.com/my/tools/blood-pressure)
+[60 Free Health Calculators](./README.md) · [Back to မြန်မာဘာသာ Directory](../README.md) · [Open free calculator](https://healthvietnam.com/my/tools/blood-pressure)

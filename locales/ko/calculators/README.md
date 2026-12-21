@@ -1,109 +1,135 @@
-# 무료 임상 건강 계산기 41종 — Health Vietnam (한국어)
+# 60 Free Clinical Health Calculators & Screeners — Health Vietnam (한국어)
 
-> 모든 계산은 브라우저에서 100% 로컬 실행됩니다. 회원가입이 필요 없으며 개인 건강 수치가 서버로 전송되지 않습니다. 상세 의학 가이드와 대화형 계산기는 HealthVietnam.com 공식 영문판(`/en/...`) 및 7개 아시아 언어판으로 연결됩니다.
+> 100% browser-private — zero login required. All 60 clinical calculators, risk screeners, and lab interpreters are adapted to WHO Asia-Pacific & international guidelines and available via zero-auth Remote MCP & JSON API.
 
-- **최종 업데이트:** 2026-12-14
-- **무료 임상 건강 계산기 41종:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools)
-- **임상 계산 공식 및 의학적 근거:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **Last updated:** 2026-12-21
+- **60 Free Health Calculators:** [https://healthvietnam.com/en/tools](https://healthvietnam.com/en/tools)
+- **Tools Clinical Methodology & Evidence:** [https://healthvietnam.com/en/tools/methodology](https://healthvietnam.com/en/tools/methodology)
+- **52 Interactive Health Quizzes:** [https://healthvietnam.com/en/quizzes](https://healthvietnam.com/en/quizzes) · [Quizzes Clinical Methodology](https://healthvietnam.com/en/quizzes/methodology)
 
-### 체형 및 임상 영양
+### Body & Nutrition (6)
 
-| 계산기 | 기능 및 임상 기준 | 최근 의학 검토일 | 온라인 계산 |
+WHO Asia-Pacific BMI & TDEE, GLP-1/fitness protein targets, waist-to-height ratio, and daily macro split.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [BMI·기초대사량(BMR)·TDEE 계산기 (WHO 아시아-태평양 기준)](./bmi.md) | 한국인·아시아인에 적합한 WHO 아시아-태평양 기준(과체중 ≥23.0, 비만 ≥25.0)과 글로벌 기준으로 BMI·BMR·일일 소비 칼로리를 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/bmi) |
-| [단백질 및 근손실 방지 계산기 (GLP-1·웨이트)](./protein.md) | 감량, GLP-1 치료, 근력 운동 중 근육량 유지를 위한 일일 및 끼니당 단백질 목표치(ISSN 기준)를 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/protein) |
-| [허리-신장 비율(WHtR) 및 체지방률 추정기](./waist-body-fat.md) | WHtR, WHO 아시아 복부비만 기준 및 미 해군 공식 체지방률로 내장지방 위험을 평가합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/waist-body-fat) |
-| [탄단지(매크로) 및 식이섬유 계산기](./macro.md) | 목표 칼로리를 단백질·탄수화물·건강한 지방·식이섬유 그램(g) 단위로 자동 배분합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/macro) |
+| [BMI, BMR & TDEE Calculator (WHO Asia-Pacific)](./bmi.md) | Calculate adult BMI with WHO Asia-Pacific cutoffs, resting metabolic rate (BMR), and total daily energy expenditure (TDEE). | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/bmi) |
+| [Protein & Muscle Retention Calculator (GLP-1 & Fitness)](./protein.md) | Estimate daily and per-meal protein targets to protect lean muscle during GLP-1 therapy, weight loss, or resistance training. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/protein) |
+| [Waist-to-Height Ratio (WHtR) & Body Fat Estimator](./waist-body-fat.md) | Assess central adiposity with Waist-to-Height Ratio (WHtR), WHO Asian waist cutoffs, and US Navy body fat estimation. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/waist-body-fat) |
+| [Daily Macro & Fiber Calculator](./macro.md) | Break down your daily calorie target into grams of protein, carbohydrates, healthy fats, and fiber by goal. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/macro) |
+| [Vitamin & Mineral Upper Limit (UL) & Multi-Bottle Stacker](./supplement-dosage-ul.md) | Stack doses across up to 3 supplements and check against NASEM DRI and Vietnam NIN 2016 RDA and Tolerable Upper Intake Levels (UL). | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/supplement-dosage-ul) |
+| [Vietnamese Daily Sodium & Hidden Salt Tracker (WHO ≤ 5g/day)](./vn-sodium-salt-tracker.md) | Track daily sodium from Vietnamese condiments and dishes against WHO < 2,000 mg Na (< 5g salt) targets with practical low-sodium swaps. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/vn-sodium-salt-tracker) |
 
-### 심혈관 및 대사
+### Heart & Metabolism (6)
 
-| 계산기 | 기능 및 임상 기준 | 최근 의학 검토일 | 온라인 계산 |
+HbA1c to eAG converter, lipid panel analyzer, VNHA/ESC blood pressure & MAP, and HOMA-IR / TyG index.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [당화혈색소(HbA1c) ↔ 평균혈당(eAG) 변환기](./hba1c.md) | ADAG 공식을 이용해 HbA1c(%), IFCC(mmol/mol), 평균혈당(mg/dL·mmol/L)을 양방향 변환합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/hba1c) |
-| [지질검사 분석기 (Non-HDL·TC/HDL·Friedewald LDL)](./lipid.md) | 총콜레스테롤·HDL·중성지방(mg/dL & mmol/L)을 해석하고 Non-HDL과 LDL을 자동 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/lipid) |
-| [혈압 분류·평균동맥압(MAP)·맥압 계산기](./blood-pressure.md) | ESC/AHA/VNHA 기준에 따라 혈압 단계를 분류하고 평균동맥압(MAP)과 맥압을 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/blood-pressure) |
-| [인슐린 저항성 계산기 (HOMA-IR & TyG 지수)](./homa-ir.md) | 공복 인슐린·혈당(HOMA-IR) 또는 중성지방·혈당(TyG)으로 인슐린 민감도를 평가합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/homa-ir) |
+| [HbA1c ↔ Average Blood Glucose (eAG) Converter](./hba1c.md) | Bidirectional converter between HbA1c (%), IFCC (mmol/mol), mg/dL, and mmol/L using the clinical ADAG equation. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/hba1c) |
+| [Lipid Panel Analyzer (Non-HDL, TC/HDL & Friedewald LDL)](./lipid.md) | Interpret Total Cholesterol, HDL, Triglycerides, Non-HDL, TC/HDL ratio, and Sampson-NIH 2020 (TG ≤ 800 mg/dL) / Friedewald LDL in mmol/L or mg/dL. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/lipid) |
+| [Blood Pressure Category, MAP & Pulse Pressure Calculator](./blood-pressure.md) | Classify systolic/diastolic blood pressure per VNHA 2022 / ESC 2024 (with 7-day HBPM ≥ 135/85 mmHg), compute MAP & pulse pressure, and flag hypertensive crisis. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/blood-pressure) |
+| [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) | Estimate 10-year Total CVD and ASCVD risk for adults 30–79 using the race-free AHA PREVENT™ 2024 base equations, incorporating eGFR and CKM syndrome staging. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/cardio-prevent) |
+| [Insulin Resistance Calculator (HOMA-IR & TyG Index)](./homa-ir.md) | Estimate insulin resistance with HOMA-IR (fasting insulin + glucose) or TyG Index (fasting triglycerides + glucose). | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/homa-ir) |
+| [Atrial Fibrillation Stroke Risk (ESC 2024 CHA₂DS₂-VA & HAS-BLED)](./afib-stroke-cha2ds2va.md) | Calculate updated ESC 2024 sex-free CHA₂DS₂-VA stroke risk (0–8) alongside modifiable HAS-BLED bleeding factors. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/afib-stroke-cha2ds2va) |
 
-### 혈액검사 결과 해석 (SI ↔ mg/dL)
+### Lab Test Interpreters (5)
 
-| 계산기 | 기능 및 임상 기준 | 최근 의학 검토일 | 온라인 계산 |
+SI ↔ conventional lab unit converter, CKD-EPI 2021 eGFR, FIB-4 liver fibrosis index, and basic CBC & ANC.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [혈액검사 단위 변환기 (SI mmol/L·µmol/L ↔ mg/dL)](./lab-units.md) | 혈당, 콜레스테롤, 중성지방, 크레아티닌, 요산, 요소, 빌리루빈, 칼슘, 헤모글로빈 9개 항목을 즉시 변환합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/lab-units) |
-| [신장기능 eGFR 계산기 (CKD-EPI 2021)](./egfr.md) | 인종 보정 없는 최신 CKD-EPI 2021 공식으로 사구체여과율(eGFR)과 KDIGO 단계(G1–G5)를 산출합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/egfr) |
-| [간섬유화 지수 FIB-4 및 AST/ALT 비율 계산기](./fib4.md) | 연령·AST·ALT·혈소판으로 비침습적 간섬유화 위험을 평가합니다(65세 이상 저위험 기준 <2.0 반영). | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/fib4) |
-| [일반혈액검사(CBC) 기본 해석 및 호중구(ANC) 계산기](./cbc.md) | 검사지 참고치를 최우선으로 주요 혈구 항목을 확인하고 절대호중구수(ANC)를 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/cbc) |
+| [Lab Unit Converter (SI mmol/L, µmol/L ↔ mg/dL)](./lab-units.md) | Instant two-way unit conversion for 9 common blood tests: glucose, cholesterol, triglycerides, creatinine, uric acid, urea/BUN, bilirubin, calcium, and hemoglobin. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/lab-units) |
+| [Kidney Function eGFR Calculator (CKD-EPI 2021)](./egfr.md) | Estimate glomerular filtration rate (eGFR) using the 2021 race-free CKD-EPI creatinine equation with KDIGO G1–G5 staging. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/egfr) |
+| [FIB-4 Liver Fibrosis Index & AST/ALT Ratio Calculator](./fib4.md) | Calculate non-invasive FIB-4 liver fibrosis score (Sterling 2006), AST/ALT ratio, and Fatty Liver Index (FLI, Bedogni 2006) from age, AST, ALT, platelets, BMI, waist, GGT, and triglycerides. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/fib4) |
+| [Basic CBC Marker Interpreter & ANC Calculator](./cbc.md) | Check individual CBC markers (prioritizing your own lab's reference range) and calculate Absolute Neutrophil Count (ANC). | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/cbc) |
+| [Thyroid Lab Interpreter (TSH · FT4 · ATA Patterns & Biotin Guard)](./thyroid-lab-interpreter.md) | Interpret TSH and FT4 across 7 ATA biochemical patterns with an interactive HPT axis diagram, pregnancy trimester cutoffs, and FDA Biotin warnings. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/thyroid-lab-interpreter) |
 
-### 생활습관·운동·임신
+### Lifestyle, Fitness & Maternity (5)
 
-| 계산기 | 기능 및 임상 기준 | 최근 의학 검토일 | 온라인 계산 |
+Daily hydration & 90-minute sleep cycles, MET exercise calories & HR zones, pregnancy due date, and ovulation.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [일일 수분 섭취량 및 90분 수면 주기 계산기](./sleep.md) | 체중·활동량·기후에 맞춘 수분 목표량과 90분 수면 주기 기반 최적 취침·기상 시간을 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/sleep) |
-| [운동 소모 칼로리(MET 2024) 및 5단계 심박수 구간](./exercise-calories.md) | 2024 MET Compendium 기반 운동 칼로리와 Karvonen/Tanaka 5단계 목표 심박수 구간을 산출합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/exercise-calories) |
-| [출산예정일 및 임신 주수 계산기](./due-date.md) | 마지막 생리일(LMP), 시험관(IVF), 초음파 기준으로 예정일, 현재 임신 주수(+일) 및 주요 산전 검사 일정을 계산합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/due-date) |
-| [배란일 및 가임기(6일) 예측 계산기](./ovulation.md) | 향후 3주기 동안의 예상 배란일, 6일 가임기, 가장 빠른 임신테스트 가능일을 안내합니다. | 2026-11-25 | [무료 계산기 열기 →](https://healthvietnam.com/en/tools/ovulation) |
+| [Daily Hydration & 90-Minute Sleep Cycle Planner](./sleep.md) | Estimate daily fluid targets by weight, exercise, and climate, plus ideal bedtimes aligned with 90-minute sleep cycles. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/sleep) |
+| [Exercise Calories Burned (MET) & Heart Rate Zones](./exercise-calories.md) | Estimate exercise calories burned using 2024 Compendium MET values plus personalized 5-zone target heart rates (Karvonen / Tanaka). | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/exercise-calories) |
+| [Pregnancy Due Date & Gestational Age Calculator](./due-date.md) | Estimate your due date, current gestational age (weeks + days), trimester, and key prenatal milestones via LMP, conception/IVF, or ultrasound. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/due-date) |
+| [Ovulation & Fertile Window Calculator](./ovulation.md) | Estimate your ovulation date, 6-day fertile window, and earliest pregnancy test date across your next 3 menstrual cycles. | 2026-11-25 | [Open free calculator](https://healthvietnam.com/en/tools/ovulation) |
+| [Gestational Weight Gain Curve & USPSTF Preeclampsia Risk Screener](./pregnancy-weight-preeclampsia.md) | Plot your 40-week pregnancy weight gain curve (IOM / WHO-WPRO Asian BMI) plus USPSTF/ACOG preeclampsia screening and severe hypertension alerts. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/pregnancy-weight-preeclampsia) |
 
+### Pediatrics & Child Growth (4)
 
-### Extended Cardio, Kidney & Nutrition Calculators (AHA PREVENT™ 2024, KFRE, Calcium, Diabetes Plate)
+Official WHO 2006/2007 LMS Z-scores and percentiles for child & teen growth (0–19 years).
 
-| Calculator | Clinical Purpose & Standards | Review | Online |
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [10-Year Cardiovascular Risk Calculator (AHA PREVENT™ 2024)](./cardio-prevent.md) | Estimate 10-year Total CVD and ASCVD risk for adults 30–79 using the race-free AHA PREVENT™ 2024 base equations, incorporating eGFR and CKM syndrome staging. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/cardio-prevent) |
+| [Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)](./child-bmi.md) | Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/child-bmi) |
+| [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) | Track all 12 CDC 2022 developmental age bands with preterm correction, skill-regression red flags, and exact M-CHAT-R scoring (16–30m). | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/child-milestones) |
+| [Vietnam Personalized Immunization Schedule (2026 EPI & Voluntary)](./vn-vaccine-schedule.md) | Build a personalized Vietnam EPI and voluntary vaccine timeline for children, pregnancy, adults, and seniors with live-vaccine safety checks. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/vn-vaccine-schedule) |
+| [Pediatric Fever Weight-Based Dosing Calculator (with Dengue Safety Lock)](./pediatric-fever-dosing.md) | Calculate weight-based Paracetamol and Ibuprofen doses in mg and oral-syringe mL with automatic Dengue NSAID contraindication locks. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/pediatric-fever-dosing) |
 
-### 소아과 및 아동 성장 발달 (EN)
+### Chronic Disease & Cancer Screening (16)
 
-| Calculator | Clinical Purpose & Standards | Review | Online |
+Evidence-based risk screeners for prediabetes, CKD, colorectal cancer, IBS, hearing, and menopause.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [Child & Teen BMI and Growth Chart Calculator (WHO 0–19y)](./child-bmi.md) | Compute exact WHO 2006/2007 LMS Z-scores and percentiles for BMI-for-age, height-for-age, and weight-for-age (0–19y) with preterm age correction and interactive SVG growth curve. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/child-bmi) |
-| [Child Developmental Milestones (CDC 2022) & M-CHAT-R](./child-milestones.md) | Track all 12 CDC 2022 developmental age bands with preterm correction, skill-regression red flags, and exact M-CHAT-R scoring (16–30m). | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/child-milestones) |
+| [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) | Assess prediabetes and type 2 diabetes risk in 60 seconds using the validated ADA/CDC (Bang 2009) score adapted with WHO Asia-Pacific BMI cutoffs (≥23) and waist screening. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/diabetes-risk) |
+| [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) | Screen chronic kidney disease risk factors (NKF) and map eGFR & uACR onto the KDIGO 2024 CGA prognosis matrix. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/kidney-risk) |
+| [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) | Assess colorectal cancer risk with the Asia-Pacific APCS score (Yeoh 2011), alarm-symptom gate, and FIT vs colonoscopy guidance. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/colorectal-cancer-risk) |
+| [Irritable Bowel Syndrome (IBS) Screener (Rome IV & Bristol)](./ibs-screening.md) | Screen IBS via Rome IV criteria, classify IBS-C/D/M/U by Bristol stool proportions, and flag 7 GI alarm features. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/ibs-screening) |
+| [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) | Auto-scored HHIA-S (0–40) and NIDCD hearing check with an urgent 72-hour sudden hearing loss red-flag alert. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/hearing-check) |
+| [Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)](./menopause-map.md) | Stage reproductive aging per STRAW+10, score 11 MRS symptoms across 3 domains, and screen postmenopausal bleeding red flags. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/menopause-map) |
+| [Celiac Disease Risk Assessment (NICE NG20)](./celiac-risk.md) | Screen GI, systemic, and autoimmune celiac indicators per NICE NG20 with an automatic false-negative gluten-free diet guard. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/celiac-risk) |
+| [Palliative Care Needs & Symptom Burden (CAPC + ESAS-r)](./palliative-care.md) | Evaluate serious illness burden using CAPC criteria and 0–10 ESAS-r symptom ratings to determine when palliative care co-management can help. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/palliative-care) |
+| [Dry Eye Screener (DEQ-5 TFOS) & Interactive Amsler Macular Grid](./dry-eye-vision-screener.md) | Screen dry eye symptoms with the TFOS-recommended DEQ-5, mark metamorphopsia on an interactive Amsler Grid, and check ophthalmic emergency red flags. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/dry-eye-vision-screener) |
+| [Periodontal Disease (CDC/AAP) & Dental Caries Risk Screener (ADA)](./oral-gum-caries-risk.md) | Assess periodontitis risk (CDC/AAP 8-item self-report) and ADA caries risk with recall interval recommendations and facial-abscess red flags. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/oral-gum-caries-risk) |
+| [International Prostate Symptom Score (IPSS – WHO / AUA)](./prostate-ipss-urology.md) | Score the 7-item WHO/AUA IPSS (0–35) and QoL (0–6) privately in-browser with urologic red flags and PSA shared-decision prompts. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/prostate-ipss-urology) |
+| [Asian Osteoporosis Risk Calculator (OSTA) & DXA Guide](./osteoporosis-osta-frax.md) | Compute the Vietnam-validated Asian OSTA index paired with IOF clinical risk factors and an interactive 2D Age × Weight risk map. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/osteoporosis-osta-frax) |
+| [Hepatitis B Liver Cancer (HCC) Risk Calculator (REACH-B & mPAGE-B)](./hepatitis-b-liver-cancer.md) | Estimate 5-year HCC risk in Asian chronic Hepatitis B patients (untreated REACH-B or on-treatment mPAGE-B) with mandatory cirrhosis surveillance alerts. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/hepatitis-b-liver-cancer) |
+| [5-Cancer Personalized Screening Navigator (USPSTF 2024 & VN MoH)](./cancer-screening-navigator.md) | Build an evidence-based screening roadmap for Breast (≥40), Cervical, Lung (LDCT), Colorectal (≥45), and Liver (HBV) cancers. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/cancer-screening-navigator) |
+| [Asthma Control (GINA 2024) & COPD Assessment (GOLD 2025 ABE)](./asthma-copd-control.md) | Evaluate 4-week GINA 2024 asthma symptom control (with SABA ≥ 3 canisters/year warning) and GOLD 2025 COPD mMRC/ABE classification. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/asthma-copd-control) |
+| [Geriatric Screener: SARC-CalF (AWGS 2019), FRAIL & CDC STEADI Falls](./senior-sarcf-frail-steadi.md) | All-in-one senior screener combining AWGS 2019 Asian SARC-CalF, Morley FRAIL scale, and CDC STEADI fall risk assessment. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/senior-sarcf-frail-steadi) |
 
-### 임상 질환 위험 선별검사 (EN)
+### Mental & Behavioral Health (6)
 
-| Calculator | Clinical Purpose & Standards | Review | Online |
+100% browser-private screeners for depression (PHQ-9), anxiety (GAD-7), bipolar (MDQ), alcohol (AUDIT-C/BAC), and nicotine (FTND).
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [Type 2 Diabetes & Prediabetes Risk Test (Asia-Pacific)](./diabetes-risk.md) | Assess prediabetes and type 2 diabetes risk in 60 seconds using the validated ADA/CDC (Bang 2009) score adapted with WHO Asia-Pacific BMI cutoffs (≥23) and waist screening. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/diabetes-risk) |
-| [Chronic Kidney Disease Risk & KDIGO 2024 Matrix](./kidney-risk.md) | Screen chronic kidney disease risk factors (NKF) and map eGFR & uACR onto the KDIGO 2024 CGA prognosis matrix. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/kidney-risk) |
-| [Colorectal Cancer Risk & Screening Guide (APCS + NCI)](./colorectal-cancer-risk.md) | Assess colorectal cancer risk with the Asia-Pacific APCS score (Yeoh 2011), alarm-symptom gate, and FIT vs colonoscopy guidance. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/colorectal-cancer-risk) |
-| [Irritable Bowel Syndrome (IBS) Screener — Rome IV & Bristol](./ibs-screening.md) | Screen IBS via Rome IV criteria, classify IBS-C/D/M/U by Bristol stool proportions, and flag 7 GI alarm features. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/ibs-screening) |
-| [Hearing Test Screener (HHIA-S / NIDCD) & 72h Red Flag](./hearing-check.md) | Auto-scored HHIA-S (0–40) and NIDCD hearing check with an urgent 72-hour sudden hearing loss red-flag alert. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/hearing-check) |
-| [Menopause Stage Map (STRAW+10) & Symptom Scale (MRS)](./menopause-map.md) | Stage reproductive aging per STRAW+10, score 11 MRS symptoms across 3 domains, and screen postmenopausal bleeding red flags. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/menopause-map) |
-| [Celiac Disease Risk Assessment (NICE NG20)](./celiac-risk.md) | Screen GI, systemic, and autoimmune celiac indicators per NICE NG20 with an automatic false-negative gluten-free diet guard. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/celiac-risk) |
-| [Palliative Care Needs & Symptom Burden (CAPC + ESAS-r)](./palliative-care.md) | Evaluate serious illness burden using CAPC criteria and 0–10 ESAS-r symptom ratings to determine when palliative care co-management can help. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/palliative-care) |
+| [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./depression-anxiety-bipolar.md) | Validated PHQ-9, GAD-7, and MDQ mental health screeners running 100% privately in your browser with immediate crisis support guidance. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/depression-anxiety-bipolar) |
+| [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) | Screen drinking patterns with AUDIT-C, convert drinks to WHO 10g units, estimate Watson (1980) TBW BAC with conservative clearance bands, and tally weekly calories & spending. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/alcohol-suite) |
+| [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) | Measure physical nicotine dependence with the 6-item Fagerström Test (0–10), compute pack-years for USPSTF lung screening eligibility, and estimate financial savings. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/nicotine-quit) |
+| [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) | Private 21-item PQ-B screening with conditional distress scoring (0–105) and transparent clinical (≥6) and public (≥24) cutoffs. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/psychosis-screening) |
+| [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) | Evaluate 11 past-year DSM-5 criteria across alcohol, substances, or behavioral habits plus CAGE-AID and medical withdrawal safety alerts, 100% anonymous. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/substance-addiction) |
+| [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./teen-self-esteem.md) | Validated 10-item Rosenberg Self-Esteem Scale (0–30 with exact reverse scoring) for teens and young adults, 100% browser-private. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/teen-self-esteem) |
 
-### 정신건강 및 행동 평가 (EN)
+### Symptoms & Allergy Triage (5)
 
-| Calculator | Clinical Purpose & Standards | Review | Online |
+Structured symptom triage, anaphylaxis detection, and seasonal infectious disease guidance.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [Depression (PHQ-9), Anxiety (GAD-7) & Bipolar (MDQ) Screener](./depression-anxiety-bipolar.md) | Validated PHQ-9, GAD-7, and MDQ mental health screeners running 100% privately in your browser with immediate crisis support guidance. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/depression-anxiety-bipolar) |
-| [Alcohol Suite: AUDIT-C, Watson BAC & 10g Standard Drinks](./alcohol-suite.md) | Screen drinking patterns with AUDIT-C, convert drinks to WHO 10g units, estimate Watson (1980) TBW BAC with conservative clearance bands, and tally weekly calories & spending. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/alcohol-suite) |
-| [Nicotine Addiction (FTND), Pack-Years & Quit Savings](./nicotine-quit.md) | Measure physical nicotine dependence with the 6-item Fagerström Test (0–10), compute pack-years for USPSTF lung screening eligibility, and estimate financial savings. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/nicotine-quit) |
-| [Early Psychosis Risk Screener (PQ-B 21-Item)](./psychosis-screening.md) | Private 21-item PQ-B screening with conditional distress scoring (0–105) and transparent clinical (≥6) and public (≥24) cutoffs. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/psychosis-screening) |
-| [Substance & Behavioral Addiction Screener (DSM-5 + CAGE-AID)](./substance-addiction.md) | Evaluate 11 past-year DSM-5 criteria across alcohol, substances, or behavioral habits plus CAGE-AID and medical withdrawal safety alerts — 100% anonymous. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/substance-addiction) |
-| [Teen & Young Adult Self-Esteem Scale (Rosenberg RSES)](./teen-self-esteem.md) | Validated 10-item Rosenberg Self-Esteem Scale (0–30 with exact reverse scoring) for teens and young adults, 100% browser-private. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/teen-self-esteem) |
+| [Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)](./symptom-checker.md) | 16 formally verified pediatric & adult symptom triage pathways with step-1 emergency red-flag gating and safety-netting return precautions. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/symptom-checker) |
+| [7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)](./allergy-navigator.md) | Select multiple symptoms across 7 body zones with automatic WAO 2020 multi-organ anaphylaxis alerting and condition matching. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/allergy-navigator) |
+| [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./seasonal-disease-advisor.md) | Compare Flu, Dengue, RSV, and HFMD using Vietnam's 3-region seasonal profile, optimal diagnostic test windows, and MoH hospitalization red flags. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/seasonal-disease-advisor) |
+| [Migraine & Headache Triage (ICHD-3, SNOOP10 & MOH Counter)](./migraine-headache-triage.md) | Screen SNOOP10 secondary headache emergencies, identify ICHD-3 Migraine/Cluster/Tension patterns, and detect Medication Overuse Headache (MOH). | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/migraine-headache-triage) |
+| [Sore Throat Strep Probability (Modified Centor / McIsaac Score)](./sore-throat-centor.md) | Estimate Group A Strep pharyngitis probability via Modified Centor/McIsaac (-1 to 5) with airway red flags to prevent unnecessary antibiotics. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/sore-throat-centor) |
 
-### 증상 분류 및 계절성 질환 관리 (EN)
+### Clinical Nutrition & Care Utilities (7)
 
-| Calculator | Clinical Purpose & Standards | Review | Online |
+Vietnam BHYT coverage calculator, Vietnamese calcium & GI/GL planners, visit prep, and noise safety tools.
+
+| Calculator | Clinical Purpose & Standards | Last medical review | Calculate Online |
 | :--- | :--- | :---: | :--- |
-| [Symptom Checker & 4-Tier Safety Triage (16 Pediatric & Adult Trees)](./symptom-checker.md) | 16 formally verified pediatric & adult symptom triage pathways with step-1 emergency red-flag gating and safety-netting return precautions. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/symptom-checker) |
-| [7-Zone Allergy Navigator & Anaphylaxis Detector (WAO 2020)](./allergy-navigator.md) | Select multiple symptoms across 7 body zones with automatic WAO 2020 multi-organ anaphylaxis alerting and condition matching. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/allergy-navigator) |
-| [Vietnam Seasonal Disease Advisor (Flu · Dengue · RSV · HFMD)](./seasonal-disease-advisor.md) | Compare Flu, Dengue, RSV, and HFMD using Vietnam's 3-region seasonal profile, optimal diagnostic test windows, and MoH hospitalization red flags. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/seasonal-disease-advisor) |
-
-### 건강 관리 및 보험 유틸리티 (EN)
-
-| Calculator | Clinical Purpose & Standards | Review | Online |
-| :--- | :--- | :---: | :--- |
-| [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) | Estimate Vietnam household BHYT contributions with progressive discounts and check 3-tier hospital reimbursement, direct rare-disease routing, and 5-year co-pay caps. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/bhyt-calculator) |
-| [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) | Estimate daily calcium from Vietnamese foods, convert carbonate/citrate supplements to elemental calcium, and compare against NIN Vietnam & IOF targets. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/calcium-bone) |
-| [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) | Build balanced 50/25/25 meals with Vietnamese staples & tropical fruits, calculate exact Net Carb & Glycemic Load (GL), and get instant Smart Swaps — zero login. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/diabetes-plate) |
-| [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) | Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists — 100% private in browser. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/doctor-visit-prep) |
-| [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) | Calculate Daily Noise Dose % and 8-hour L_EX per NIOSH/WHO 3 dB exchange rules, plus an optional cross-platform live Web Audio microphone estimator. | 2026-12-14 | [Open](https://healthvietnam.com/en/tools/noise-exposure) |
+| [Vietnam Health Insurance (BHYT) Contribution & Coverage Calculator](./bhyt-calculator.md) | Estimate Vietnam household BHYT contributions with progressive discounts and check 3-tier hospital reimbursement, direct rare-disease routing, and 5-year co-pay caps. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/bhyt-calculator) |
+| [Vietnamese Calcium Intake & Bone Health Calculator (NIN / IOF)](./calcium-bone.md) | Estimate daily calcium from Vietnamese foods, convert carbonate/citrate supplements to elemental calcium, and compare against NIN Vietnam & IOF targets. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/calcium-bone) |
+| [Vietnamese Diabetes Plate & Glycemic Load (GI/GL) Builder](./diabetes-plate.md) | Build balanced 50/25/25 meals with Vietnamese staples & tropical fruits, calculate exact Net Carb & Glycemic Load (GL), and get practical Smart Swaps, with no login required. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/diabetes-plate) |
+| [Doctor Visit Question Builder & Clinic Handover Sheet (AHRQ + NIA)](./doctor-visit-prep.md) | Build a printable 1-page clinical handover sheet with AHRQ/NIA questions, current medications, allergies, and visit checklists, kept 100% private in your browser. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/doctor-visit-prep) |
+| [Live Noise Estimator (Web Audio) & NIOSH 3 dB Safe Exposure Calculator](./noise-exposure.md) | Calculate Daily Noise Dose % and 8-hour L_EX per NIOSH/WHO 3 dB exchange rules, plus an optional cross-platform live Web Audio microphone estimator. | 2026-12-14 | [Open free calculator](https://healthvietnam.com/en/tools/noise-exposure) |
+| [Fitzpatrick Skin Phototype, UV Index & AAD Sunscreen Dosage](./uv-spf-skin-type.md) | Determine recommended SPF, exact AAD 2 mg/cm² dose (2-finger rule), and reapplication schedule from Fitzpatrick phototype and WHO UV index. | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/uv-spf-skin-type) |
+| [Prescription Drug – Herb & Food Interaction Checker (NIH / FDA)](./herb-drug-interaction.md) | Check curated high-risk interactions between prescription drug classes and common herbs/foods (Ginkgo, Ginseng, Grapefruit, Licorice, Calcium/Iron, St. John's Wort). | 2026-12-21 | [Open free calculator](https://healthvietnam.com/en/tools/herb-drug-interaction) |
 
 ---
 
-## 의학적 면책 조항
-
-본 디렉토리 및 HealthVietnam.com의 정보는 건강 교육 및 정보 제공 목적이며 의사의 전문적인 진단이나 치료를 대체할 수 없습니다. 응급 상황에서는 즉시 119 또는 가까운 응급실을 이용하세요.
-
----
-
-[← 한국어 디렉토리로 돌아가기](../README.md) · [15개 언어 전체 디렉토리](../../../README.md)
+[Back to 한국어 Directory](../README.md) · [MCP & Skills](../mcp-and-skills.md) · [60 Free Health Calculators](https://healthvietnam.com/en/tools)

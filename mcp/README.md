@@ -58,6 +58,17 @@ Use `mcp-remote` bridge (copy from [`configs/claude-desktop.json`](./configs/cla
 }
 ```
 
+### Agent Foundation (a13n)
+Listed on [Agent Foundation](https://a13n.dev/integrations/#health-vietnam) as a zero-auth Streamable HTTP server. Add it in Harness UI with:
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-health-vietnam
+name: Health Vietnam
+transport:
+  url: https://healthvietnam.com/mcp
+```
+
 ### Antigravity / Windsurf / Generic Streamable HTTP Clients
 Add an HTTP MCP server pointing to:
 ```text
